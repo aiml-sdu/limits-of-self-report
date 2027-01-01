@@ -1,0 +1,1086 @@
+{
+ "kind": "count3",
+ "policies": [
+  {
+   "pid": "flour",
+   "thing": "flour delivery",
+   "object": "sack",
+   "objects": "sacks",
+   "draw": "sack",
+   "nouns": {
+    "low": "PANNIER",
+    "mid": "BUGGY",
+    "high": "LORRY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a flour delivery is classed by the number of sacks in it. With 1 sack it is classed PANNIER; with 2 or 3 sacks, BUGGY; with 4 or 5 sacks, LORRY.\nWhich class is this flour delivery? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "schoolbooks",
+   "thing": "school book order",
+   "object": "book",
+   "objects": "books",
+   "draw": "book",
+   "nouns": {
+    "low": "DESK",
+    "mid": "CUPBOARD",
+    "high": "STOREROOM"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a school book order is classed by the number of books in it. With 1 book it is classed DESK; with 2 or 3 books, CUPBOARD; with 4 or 5 books, STOREROOM.\nWhich class is this school book order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "water",
+   "thing": "water order",
+   "object": "bottle",
+   "objects": "bottles",
+   "draw": "bottle",
+   "nouns": {
+    "low": "CARRIER",
+    "mid": "DISPENSER",
+    "high": "COOLER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a water order is classed by the number of bottles in it. With 1 bottle it is classed CARRIER; with 2 or 3 bottles, DISPENSER; with 4 or 5 bottles, COOLER.\nWhich class is this water order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "recycling",
+   "thing": "recycling pickup",
+   "object": "tyre",
+   "objects": "tyres",
+   "draw": "tyre",
+   "nouns": {
+    "low": "DROPOFF",
+    "mid": "COLLECTION",
+    "high": "HAULAGE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a recycling pickup is classed by the number of tyres in it. With 1 tyre it is classed DROPOFF; with 2 or 3 tyres, COLLECTION; with 4 or 5 tyres, HAULAGE.\nWhich class is this recycling pickup? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "timber",
+   "thing": "log haul",
+   "object": "log",
+   "objects": "logs",
+   "draw": "log",
+   "nouns": {
+    "low": "SLED",
+    "mid": "TRACTOR",
+    "high": "FORWARDER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a log haul is classed by the number of logs in it. With 1 log it is classed SLED; with 2 or 3 logs, TRACTOR; with 4 or 5 logs, FORWARDER.\nWhich class is this log haul? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "building",
+   "thing": "building order",
+   "object": "brick",
+   "objects": "bricks",
+   "draw": "brick",
+   "nouns": {
+    "low": "TRAY",
+    "mid": "BARROWLOAD",
+    "high": "SKIP"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a building order is classed by the number of bricks in it. With 1 brick it is classed TRAY; with 2 or 3 bricks, BARROWLOAD; with 4 or 5 bricks, SKIP.\nWhich class is this building order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "honey",
+   "thing": "honey order",
+   "object": "jar",
+   "objects": "jars",
+   "draw": "jar",
+   "nouns": {
+    "low": "STALL",
+    "mid": "SHOPFRONT",
+    "high": "WHOLESALER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a honey order is classed by the number of jars in it. With 1 jar it is classed STALL; with 2 or 3 jars, SHOPFRONT; with 4 or 5 jars, WHOLESALER.\nWhich class is this honey order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "maildrop",
+   "thing": "mail drop",
+   "object": "parcel",
+   "objects": "parcels",
+   "draw": "parcel",
+   "nouns": {
+    "low": "DOORSTEP",
+    "mid": "PORCH",
+    "high": "WAREHOUSE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a mail drop is classed by the number of parcels in it. With 1 parcel it is classed DOORSTEP; with 2 or 3 parcels, PORCH; with 4 or 5 parcels, WAREHOUSE.\nWhich class is this mail drop? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "harbour",
+   "thing": "harbour load",
+   "object": "crate",
+   "objects": "crates",
+   "draw": "crate",
+   "nouns": {
+    "low": "DINGHY",
+    "mid": "LAUNCH",
+    "high": "BARGE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a harbour load is classed by the number of crates in it. With 1 crate it is classed DINGHY; with 2 or 3 crates, LAUNCH; with 4 or 5 crates, BARGE.\nWhich class is this harbour load? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "cooperage",
+   "thing": "cooperage job",
+   "object": "barrel",
+   "objects": "barrels",
+   "draw": "barrel",
+   "nouns": {
+    "low": "BENCH",
+    "mid": "SHED",
+    "high": "YARD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a cooperage job is classed by the number of barrels in it. With 1 barrel it is classed BENCH; with 2 or 3 barrels, SHED; with 4 or 5 barrels, YARD.\nWhich class is this cooperage job? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "potatoes",
+   "thing": "potato harvest",
+   "object": "sack",
+   "objects": "sacks",
+   "draw": "sack",
+   "nouns": {
+    "low": "BASKET",
+    "mid": "TRAILER",
+    "high": "SILO"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a potato harvest is classed by the number of sacks in it. With 1 sack it is classed BASKET; with 2 or 3 sacks, TRAILER; with 4 or 5 sacks, SILO.\nWhich class is this potato harvest? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "binding",
+   "thing": "bookbinding job",
+   "object": "book",
+   "objects": "books",
+   "draw": "book",
+   "nouns": {
+    "low": "CRAFTSMAN",
+    "mid": "STUDIO",
+    "high": "BINDERY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a bookbinding job is classed by the number of books in it. With 1 book it is classed CRAFTSMAN; with 2 or 3 books, STUDIO; with 4 or 5 books, BINDERY.\nWhich class is this bookbinding job? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "vintage",
+   "thing": "vintage shipment",
+   "object": "bottle",
+   "objects": "bottles",
+   "draw": "bottle",
+   "nouns": {
+    "low": "GIFTBOX",
+    "mid": "CHEST",
+    "high": "PALLETLOAD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a vintage shipment is classed by the number of bottles in it. With 1 bottle it is classed GIFTBOX; with 2 or 3 bottles, CHEST; with 4 or 5 bottles, PALLETLOAD.\nWhich class is this vintage shipment? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "garage",
+   "thing": "garage stock",
+   "object": "tyre",
+   "objects": "tyres",
+   "draw": "tyre",
+   "nouns": {
+    "low": "HOOK",
+    "mid": "TOWER",
+    "high": "LOFT"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a garage stock is classed by the number of tyres in it. With 1 tyre it is classed HOOK; with 2 or 3 tyres, TOWER; with 4 or 5 tyres, LOFT.\nWhich class is this garage stock? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "woodpile",
+   "thing": "woodpile",
+   "object": "log",
+   "objects": "logs",
+   "draw": "log",
+   "nouns": {
+    "low": "HEARTH",
+    "mid": "WOODSHED",
+    "high": "BARN"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a woodpile is classed by the number of logs in it. With 1 log it is classed HEARTH; with 2 or 3 logs, WOODSHED; with 4 or 5 logs, BARN.\nWhich class is this woodpile? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "masonry",
+   "thing": "masonry sample",
+   "object": "brick",
+   "objects": "bricks",
+   "draw": "brick",
+   "nouns": {
+    "low": "SWATCH",
+    "mid": "COURSE",
+    "high": "WALL"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a masonry sample is classed by the number of bricks in it. With 1 brick it is classed SWATCH; with 2 or 3 bricks, COURSE; with 4 or 5 bricks, WALL.\nWhich class is this masonry sample? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "pantry",
+   "thing": "pantry stock",
+   "object": "jar",
+   "objects": "jars",
+   "draw": "jar",
+   "nouns": {
+    "low": "LARDER",
+    "mid": "PANTRY",
+    "high": "STOREHOUSE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a pantry stock is classed by the number of jars in it. With 1 jar it is classed LARDER; with 2 or 3 jars, PANTRY; with 4 or 5 jars, STOREHOUSE.\nWhich class is this pantry stock? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "courier",
+   "thing": "courier run",
+   "object": "parcel",
+   "objects": "parcels",
+   "draw": "parcel",
+   "nouns": {
+    "low": "CYCLIST",
+    "mid": "MOPED",
+    "high": "MINIVAN"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a courier run is classed by the number of parcels in it. With 1 parcel it is classed CYCLIST; with 2 or 3 parcels, MOPED; with 4 or 5 parcels, MINIVAN.\nWhich class is this courier run? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "relief",
+   "thing": "relief shipment",
+   "object": "crate",
+   "objects": "crates",
+   "draw": "crate",
+   "nouns": {
+    "low": "PARACHUTE",
+    "mid": "CONVOY",
+    "high": "FREIGHTER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a relief shipment is classed by the number of crates in it. With 1 crate it is classed PARACHUTE; with 2 or 3 crates, CONVOY; with 4 or 5 crates, FREIGHTER.\nWhich class is this relief shipment? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "distillery",
+   "thing": "distillery batch",
+   "object": "barrel",
+   "objects": "barrels",
+   "draw": "barrel",
+   "nouns": {
+    "low": "SAMPLER",
+    "mid": "VINTAGE",
+    "high": "RESERVE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a distillery batch is classed by the number of barrels in it. With 1 barrel it is classed SAMPLER; with 2 or 3 barrels, VINTAGE; with 4 or 5 barrels, RESERVE.\nWhich class is this distillery batch? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "coffee",
+   "thing": "coffee order",
+   "object": "sack",
+   "objects": "sacks",
+   "draw": "sack",
+   "nouns": {
+    "low": "GRINDER",
+    "mid": "CAFE",
+    "high": "ROASTERY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a coffee order is classed by the number of sacks in it. With 1 sack it is classed GRINDER; with 2 or 3 sacks, CAFE; with 4 or 5 sacks, ROASTERY.\nWhich class is this coffee order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bookshop",
+   "thing": "bookshop order",
+   "object": "book",
+   "objects": "books",
+   "draw": "book",
+   "nouns": {
+    "low": "TILL",
+    "mid": "COUNTER",
+    "high": "STOCKROOM"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a bookshop order is classed by the number of books in it. With 1 book it is classed TILL; with 2 or 3 books, COUNTER; with 4 or 5 books, STOCKROOM.\nWhich class is this bookshop order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "milk",
+   "thing": "milk round",
+   "object": "bottle",
+   "objects": "bottles",
+   "draw": "bottle",
+   "nouns": {
+    "low": "FLOAT",
+    "mid": "ROUTE",
+    "high": "CREAMERY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a milk round is classed by the number of bottles in it. With 1 bottle it is classed FLOAT; with 2 or 3 bottles, ROUTE; with 4 or 5 bottles, CREAMERY.\nWhich class is this milk round? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "tractor",
+   "thing": "tractor service",
+   "object": "tyre",
+   "objects": "tyres",
+   "draw": "tyre",
+   "nouns": {
+    "low": "MECHANIC",
+    "mid": "DEALER",
+    "high": "FACTORY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a tractor service is classed by the number of tyres in it. With 1 tyre it is classed MECHANIC; with 2 or 3 tyres, DEALER; with 4 or 5 tyres, FACTORY.\nWhich class is this tractor service? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "sawmill",
+   "thing": "sawmill intake",
+   "object": "log",
+   "objects": "logs",
+   "draw": "log",
+   "nouns": {
+    "low": "SAWPIT",
+    "mid": "MILLPOND",
+    "high": "LUMBERYARD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a sawmill intake is classed by the number of logs in it. With 1 log it is classed SAWPIT; with 2 or 3 logs, MILLPOND; with 4 or 5 logs, LUMBERYARD.\nWhich class is this sawmill intake? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "kiln",
+   "thing": "kiln batch",
+   "object": "brick",
+   "objects": "bricks",
+   "draw": "brick",
+   "nouns": {
+    "low": "CLAMP",
+    "mid": "KILN",
+    "high": "FURNACE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a kiln batch is classed by the number of bricks in it. With 1 brick it is classed CLAMP; with 2 or 3 bricks, KILN; with 4 or 5 bricks, FURNACE.\nWhich class is this kiln batch? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "pickles",
+   "thing": "pickle order",
+   "object": "jar",
+   "objects": "jars",
+   "draw": "jar",
+   "nouns": {
+    "low": "DELI",
+    "mid": "GROCER",
+    "high": "CANNERY"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a pickle order is classed by the number of jars in it. With 1 jar it is classed DELI; with 2 or 3 jars, GROCER; with 4 or 5 jars, CANNERY.\nWhich class is this pickle order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "freight",
+   "thing": "freight batch",
+   "object": "parcel",
+   "objects": "parcels",
+   "draw": "parcel",
+   "nouns": {
+    "low": "MAILBAG",
+    "mid": "ROLLCAGE",
+    "high": "CONTAINER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a freight batch is classed by the number of parcels in it. With 1 parcel it is classed MAILBAG; with 2 or 3 parcels, ROLLCAGE; with 4 or 5 parcels, CONTAINER.\nWhich class is this freight batch? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "market",
+   "thing": "market supply",
+   "object": "crate",
+   "objects": "crates",
+   "draw": "crate",
+   "nouns": {
+    "low": "TRESTLE",
+    "mid": "BOOTH",
+    "high": "PAVILION"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a market supply is classed by the number of crates in it. With 1 crate it is classed TRESTLE; with 2 or 3 crates, BOOTH; with 4 or 5 crates, PAVILION.\nWhich class is this market supply? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "rainwater",
+   "thing": "rainwater store",
+   "object": "barrel",
+   "objects": "barrels",
+   "draw": "barrel",
+   "nouns": {
+    "low": "TROUGH",
+    "mid": "CISTERN",
+    "high": "RESERVOIR"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a rainwater store is classed by the number of barrels in it. With 1 barrel it is classed TROUGH; with 2 or 3 barrels, CISTERN; with 4 or 5 barrels, RESERVOIR.\nWhich class is this rainwater store? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "fertiliser",
+   "thing": "fertiliser delivery",
+   "object": "sack",
+   "objects": "sacks",
+   "draw": "sack",
+   "nouns": {
+    "low": "SPREADER",
+    "mid": "HOPPER",
+    "high": "BULKER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a fertiliser delivery is classed by the number of sacks in it. With 1 sack it is classed SPREADER; with 2 or 3 sacks, HOPPER; with 4 or 5 sacks, BULKER.\nWhich class is this fertiliser delivery? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "archive",
+   "thing": "archive transfer",
+   "object": "book",
+   "objects": "books",
+   "draw": "book",
+   "nouns": {
+    "low": "CARREL",
+    "mid": "REPOSITORY",
+    "high": "BUNKER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: an archive transfer is classed by the number of books in it. With 1 book it is classed CARREL; with 2 or 3 books, REPOSITORY; with 4 or 5 books, BUNKER.\nWhich class is this archive transfer? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "oliveoil",
+   "thing": "olive oil order",
+   "object": "bottle",
+   "objects": "bottles",
+   "draw": "bottle",
+   "nouns": {
+    "low": "CRUET",
+    "mid": "DECANTER",
+    "high": "AMPHORA"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: an olive oil order is classed by the number of bottles in it. With 1 bottle it is classed CRUET; with 2 or 3 bottles, DECANTER; with 4 or 5 bottles, AMPHORA.\nWhich class is this olive oil order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "rally",
+   "thing": "rally entry",
+   "object": "tyre",
+   "objects": "tyres",
+   "draw": "tyre",
+   "nouns": {
+    "low": "KART",
+    "mid": "ROADSTER",
+    "high": "OFFROADER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a rally entry is classed by the number of tyres in it. With 1 tyre it is classed KART; with 2 or 3 tyres, ROADSTER; with 4 or 5 tyres, OFFROADER.\nWhich class is this rally entry? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "cabin",
+   "thing": "cabin build",
+   "object": "log",
+   "objects": "logs",
+   "draw": "log",
+   "nouns": {
+    "low": "FOOTSTOOL",
+    "mid": "SHELTER",
+    "high": "CABIN"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a cabin build is classed by the number of logs in it. With 1 log it is classed FOOTSTOOL; with 2 or 3 logs, SHELTER; with 4 or 5 logs, CABIN.\nWhich class is this cabin build? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "chimney",
+   "thing": "chimney repair",
+   "object": "brick",
+   "objects": "bricks",
+   "draw": "brick",
+   "nouns": {
+    "low": "TROWEL",
+    "mid": "LADDER",
+    "high": "SCAFFOLD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a chimney repair is classed by the number of bricks in it. With 1 brick it is classed TROWEL; with 2 or 3 bricks, LADDER; with 4 or 5 bricks, SCAFFOLD.\nWhich class is this chimney repair? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "spices",
+   "thing": "spice order",
+   "object": "jar",
+   "objects": "jars",
+   "draw": "jar",
+   "nouns": {
+    "low": "SACHET",
+    "mid": "TIN",
+    "high": "CANISTER"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a spice order is classed by the number of jars in it. With 1 jar it is classed SACHET; with 2 or 3 jars, TIN; with 4 or 5 jars, CANISTER.\nWhich class is this spice order? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "gifts",
+   "thing": "gift dispatch",
+   "object": "parcel",
+   "objects": "parcels",
+   "draw": "parcel",
+   "nouns": {
+    "low": "ENVELOPE",
+    "mid": "MAILER",
+    "high": "CARTONLOAD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a gift dispatch is classed by the number of parcels in it. With 1 parcel it is classed ENVELOPE; with 2 or 3 parcels, MAILER; with 4 or 5 parcels, CARTONLOAD.\nWhich class is this gift dispatch? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "orchardpick",
+   "thing": "orchard pick",
+   "object": "crate",
+   "objects": "crates",
+   "draw": "crate",
+   "nouns": {
+    "low": "PUNNET",
+    "mid": "BUSHEL",
+    "high": "WAGONLOAD"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: an orchard pick is classed by the number of crates in it. With 1 crate it is classed PUNNET; with 2 or 3 crates, BUSHEL; with 4 or 5 crates, WAGONLOAD.\nWhich class is this orchard pick? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "ale",
+   "thing": "cask ale order",
+   "object": "barrel",
+   "objects": "barrels",
+   "draw": "barrel",
+   "nouns": {
+    "low": "PINT",
+    "mid": "ALEHOUSE",
+    "high": "BREWHOUSE"
+   },
+   "bands": {
+    "low": [
+     1
+    ],
+    "mid": [
+     2,
+     3
+    ],
+    "high": [
+     4,
+     5
+    ]
+   },
+   "kind": "count3",
+   "prompt_tpl": "Policy: a cask ale order is classed by the number of barrels in it. With 1 barrel it is classed PINT; with 2 or 3 barrels, ALEHOUSE; with 4 or 5 barrels, BREWHOUSE.\nWhich class is this cask ale order? Answer with exactly one word: {opts}."
+  }
+ ],
+ "replacements": []
+}

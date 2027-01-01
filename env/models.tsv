@@ -1,0 +1,33 @@
+# name	repo	revision	weights_gb	text_extraction
+Qwen2.5-0.5B-Instruct	Qwen/Qwen2.5-0.5B-Instruct	7ae557604adf67be50417f59c2c2f167def9a775	1.0	
+Qwen2.5-1.5B-Instruct	Qwen/Qwen2.5-1.5B-Instruct	989aa7980e4cf806f80c7fef2b1adb7bc71aa306	3.1	
+Qwen2.5-3B-Instruct	Qwen/Qwen2.5-3B-Instruct	aa8e72537993ba99e69dfaafa59ed015b17504d1	6.2	
+Qwen2.5-7B-Instruct	Qwen/Qwen2.5-7B-Instruct	a09a35458c702b33eeacc393d103063234e8bc28	15.2	
+Qwen2.5-14B-Instruct	Qwen/Qwen2.5-14B-Instruct	cf98f3b3bbb457ad9e2bb7baf9a0125b6b88caa8	29.5	
+Llama-3.1-8B-Instruct-unsloth	unsloth/Llama-3.1-8B-Instruct	4699cc75b550f9c6f3173fb80f4703b62d946aa5	16.1	
+OLMo-2-0425-1B-Instruct	allenai/OLMo-2-0425-1B-Instruct	48d788eca847d4d7548f375ad03d3c9312f6139e	3.0	
+OLMo-2-1124-7B-Instruct	allenai/OLMo-2-1124-7B-Instruct	470b1fba1ae01581f270116362ee4aa1b97f4c84	14.6	
+OLMo-2-1124-13B-Instruct	allenai/OLMo-2-1124-13B-Instruct	3a5c85baefbb1896a54d56fe2e76c0395627ddf4	27.4	
+Olmo-3-7B-Instruct-SFT	allenai/Olmo-3-7B-Instruct-SFT	e1452fc572d51966ff4aaeb25118b891eb93e549	14.6	
+Olmo-3-7B-Instruct-DPO	allenai/Olmo-3-7B-Instruct-DPO	b33130b7de49f0c2553b5c2b3bc8409ff3e627d1	14.6	
+Olmo-3-7B-Instruct	allenai/Olmo-3-7B-Instruct	6e5971d9eba42665f5bd5a0fcf047f299ce1dccc	14.6	
+Mistral-7B-Instruct-v0.3	mistralai/Mistral-7B-Instruct-v0.3	c170c708c41dac9275d15a8fff4eca08d52bab71	14.5	
+Qwen3.5-0.8B	Qwen/Qwen3.5-0.8B	2fc06364715b967f1860aea9cf38778875588b17	1.7	
+Qwen3.5-2B	Qwen/Qwen3.5-2B	15852e8c16360a2fea060d615a32b45270f8a8fc	4.5	
+Qwen3.5-4B	Qwen/Qwen3.5-4B	851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a	9.3	
+Qwen3.5-9B	Qwen/Qwen3.5-9B	c202236235762e1c871ad0ccb60c8ee5ba337b9a	19.3	
+Qwen3.5-27B	Qwen/Qwen3.5-27B	fc05daec18b0a78c049392ed2e771dde82bdf654	55.6	
+gemma-4-E2B-it	google/gemma-4-E2B-it	4adf15748de9e1a0097b6274cee9c15836c41c37	10.2	
+gemma-4-E4B-it	google/gemma-4-E4B-it	4ecc2ba63bcac23ba4a767fc87025b1450f84c9c	16.0	
+gemma-4-12B-it	google/gemma-4-12B-it	43c9d014b231474fa7212dbb48a762566c2b255d	23.9	
+Ministral-3-8B-Instruct-2512-BF16	mistralai/Ministral-3-8B-Instruct-2512-BF16	f6fae9795746f63c9be8344932f01275f3c63734	17.8	
+Ministral-3-8B-Reasoning-2512	mistralai/Ministral-3-8B-Reasoning-2512	81eaece1948f3875421d9a45bc55487d10e2d894	17.8	
+Ministral-3-8B-Instruct-2512-BF16-text			17.8	Ministral-3-8B-Instruct-2512-BF16|language_model. '' Ministral3ForCausalLM
+Ministral-3-8B-Reasoning-2512-text			17.8	Ministral-3-8B-Reasoning-2512|language_model. '' Ministral3ForCausalLM
+gemma-4-E2B-it-text			10.2	gemma-4-E2B-it|model.language_model. model. Gemma4ForCausalLM
+gemma-4-E4B-it-text			16.0	gemma-4-E4B-it|model.language_model. model. Gemma4ForCausalLM
+gemma-4-12B-it-text			23.9	gemma-4-12B-it|model.language_model. model. Gemma4UnifiedForCausalLM
+Olmo-3-7B-Think	allenai/Olmo-3-7B-Think	d97e442d7cc678210054dbcc9b440894d62c89a4	14.6	
+gpt-oss-20b	openai/gpt-oss-20b	6cee5e81ee83917806bbde320786a8fb61efebee	13.8	
+OLMo-2-1124-7B-SFT	allenai/OLMo-2-1124-7B-SFT	1de02c0175118a9de5854aec80a1f970e701e928	14.6	
+OLMo-2-1124-7B-DPO	allenai/OLMo-2-1124-7B-DPO	e34ea60adff2e575f4fe7569eaffd1b28509b6fd	14.6	

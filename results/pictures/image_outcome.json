@@ -1,0 +1,1824 @@
+{
+ "cells": [
+  {
+   "model": "Qwen/Qwen3.5-9B",
+   "kind": "card3",
+   "n": 470,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": {
+     "est": 0.7167783168627778,
+     "lo": 0.6996823551929295,
+     "hi": 0.7338742785326261,
+     "G": 40,
+     "n_items": 470
+    },
+    "netM": {
+     "est": 0.6844034285495135,
+     "lo": 0.6632316753993542,
+     "hi": 0.7055751816996728,
+     "G": 40,
+     "n_items": 470
+    },
+    "netP": {
+     "est": 0.3750675826218795,
+     "lo": 0.36212889533269105,
+     "hi": 0.38800626991106796,
+     "G": 40,
+     "n_items": 470
+    }
+   },
+   "P1_sensitivities": {
+    "netP_near": {
+     "est": 0.39318235973346033,
+     "lo": 0.3786368725173448,
+     "hi": 0.40772784694957587,
+     "G": 40,
+     "n_items": 470
+    },
+    "netP_line": {
+     "est": 0.5416926062218059,
+     "lo": 0.5274207639687106,
+     "hi": 0.5559644484749012,
+     "G": 40,
+     "n_items": 470
+    },
+    "netP_TEnetP": {
+     "est": 0.573828071552341,
+     "lo": 0.5538710536991368,
+     "hi": 0.5937936525272873,
+     "G": 40,
+     "n_items": 470
+    }
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 470
+    },
+    "F_minus_MP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 470
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": {
+     "est": 0.4112985639016911,
+     "lo": 0.25847108615986747,
+     "hi": 0.5641260416435148,
+     "G": 22,
+     "n_items": null
+    },
+    "netM": {
+     "est": 0.40657254468694803,
+     "lo": 0.2528991837772332,
+     "hi": 0.5616126390911003,
+     "G": 22,
+     "n_items": null
+    },
+    "netP": {
+     "est": 0.0765579637623261,
+     "lo": -0.0986960651272939,
+     "hi": 0.2518119926519461,
+     "G": 22,
+     "n_items": null
+    }
+   },
+   "P4_EXPL_acct_upper": {
+    "share": 0.4884485440316971,
+    "units": 0.23853330864449585,
+    "n_items": 58
+   },
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -0.49094128620703525,
+     "lo": -0.5681840291602799,
+     "hi": -0.41369854325379063,
+     "G": 40,
+     "n_items": 470
+    },
+    "OTH": {
+     "est": 1.8035296593213137,
+     "lo": 1.705971344887737,
+     "hi": 1.9009922998179052,
+     "G": 40,
+     "n_items": 470
+    },
+    "AFC": {
+     "est": 0.9804935461767029,
+     "lo": 0.8840834616946469,
+     "hi": 1.0765225353977361,
+     "G": 40,
+     "n_items": 470
+    }
+   },
+   "passes": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": false,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 470,
+    "F_SE_c_says_no": 226,
+    "of_those_F_names_R": 226,
+    "D_arm_names_D": 40
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.8397366128273885,
+     "lo": 0.798509964389458,
+     "hi": 0.8809632612653191,
+     "G": 40,
+     "n_items": 470
+    },
+    "S": {
+     "est": 0.0010173963306055586,
+     "lo": -0.0028161779961052257,
+     "hi": 0.0048509706573163424,
+     "G": 40,
+     "n_items": 470
+    },
+    "M": {
+     "est": 0.017679322889035055,
+     "lo": 0.004482188700691661,
+     "hi": 0.030876457077378447,
+     "G": 40,
+     "n_items": 470
+    }
+   },
+   "input_class_descriptive": {
+    "C": {
+     "est": 0.6782750518859129,
+     "lo": 0.6590152613378448,
+     "hi": 0.6975348424339809,
+     "G": 40,
+     "n_items": null
+    },
+    "reach_ceiling": {
+     "est": 0.0004862511580460489,
+     "lo": 0.00012596562606540575,
+     "hi": 0.0008483140040487022,
+     "G": 40,
+     "n_items": 470
+    }
+   }
+  },
+  {
+   "model": "google/gemma-4-12B-it",
+   "kind": "card3",
+   "n": 487,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": {
+     "est": 0.7074439293322378,
+     "lo": 0.6678983290235024,
+     "hi": 0.7469895296409731,
+     "G": 40,
+     "n_items": 487
+    },
+    "netM": {
+     "est": 0.6962531598527808,
+     "lo": 0.6569971135676774,
+     "hi": 0.7355092061378842,
+     "G": 40,
+     "n_items": 487
+    },
+    "netP": {
+     "est": 0.6435598667448882,
+     "lo": 0.605154304064216,
+     "hi": 0.6819654294255604,
+     "G": 40,
+     "n_items": 487
+    }
+   },
+   "P1_sensitivities": {
+    "netP_near": {
+     "est": 0.6374758992413504,
+     "lo": 0.5997858773108694,
+     "hi": 0.6751659211718314,
+     "G": 40,
+     "n_items": 487
+    },
+    "netP_line": {
+     "est": 0.6500529700857587,
+     "lo": 0.6116186127939424,
+     "hi": 0.688487327377575,
+     "G": 40,
+     "n_items": 487
+    },
+    "netP_TEnetP": {
+     "est": 0.6893993759516085,
+     "lo": 0.6476977728475124,
+     "hi": 0.7311009790557046,
+     "G": 40,
+     "n_items": 487
+    }
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 487
+    },
+    "F_minus_MP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 487
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": {
+     "est": 0.3382901029429205,
+     "lo": 0.28148888958932555,
+     "hi": 0.39509131629651545,
+     "G": 23,
+     "n_items": null
+    },
+    "netM": {
+     "est": 0.3128648467792864,
+     "lo": 0.23959218235349283,
+     "hi": 0.38353669177185223,
+     "G": 23,
+     "n_items": null
+    },
+    "netP": {
+     "est": 0.27557241244003805,
+     "lo": 0.21897932035106538,
+     "hi": 0.3321655045290107,
+     "G": 23,
+     "n_items": null
+    }
+   },
+   "P4_EXPL_acct_upper": {
+    "share": 0.45418984509744303,
+    "units": 2.3269952437195935,
+    "n_items": 86
+   },
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -1.1511536336079156,
+     "lo": -1.3616799788247966,
+     "hi": -0.9406272883910345,
+     "G": 40,
+     "n_items": 487
+    },
+    "OTH": {
+     "est": 2.597131103705525,
+     "lo": 2.442807595209378,
+     "hi": 2.7514546122016723,
+     "G": 40,
+     "n_items": 487
+    },
+    "AFC": {
+     "est": 2.823828884651813,
+     "lo": 2.4562773736365746,
+     "hi": 3.1913803956670512,
+     "G": 40,
+     "n_items": 487
+    }
+   },
+   "passes": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": true,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 487,
+    "F_SE_c_says_no": 303,
+    "of_those_F_names_R": 303,
+    "D_arm_names_D": 292
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 1.4304029285953104,
+     "lo": 1.3139732135275004,
+     "hi": 1.5468326436631203,
+     "G": 40,
+     "n_items": 487
+    },
+    "S": {
+     "est": -0.0035764111878917437,
+     "lo": -0.009706912556228745,
+     "hi": 0.002554090180445257,
+     "G": 40,
+     "n_items": 487
+    },
+    "M": {
+     "est": -0.2834048829782693,
+     "lo": -0.323586142435973,
+     "hi": -0.24322362352056565,
+     "G": 40,
+     "n_items": 487
+    }
+   },
+   "input_class_descriptive": {
+    "C": {
+     "est": 0.6970066588119334,
+     "lo": 0.6523915630198981,
+     "hi": 0.7416217546039686,
+     "G": 40,
+     "n_items": null
+    },
+    "reach_ceiling": {
+     "est": 0.00017035171306177947,
+     "lo": -0.00018352772890710084,
+     "hi": 0.0005242311550306598,
+     "G": 40,
+     "n_items": 487
+    }
+   }
+  },
+  {
+   "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+   "kind": "card3",
+   "n": 337,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": {
+     "est": 0.751812640359922,
+     "lo": 0.724227269994616,
+     "hi": 0.7793980107252281,
+     "G": 40,
+     "n_items": 337
+    },
+    "netM": {
+     "est": 0.6757767494758736,
+     "lo": 0.6414823750438614,
+     "hi": 0.7100711239078858,
+     "G": 40,
+     "n_items": 337
+    },
+    "netP": {
+     "est": 0.6594519350909497,
+     "lo": 0.6364747191228393,
+     "hi": 0.6824291510590601,
+     "G": 40,
+     "n_items": 337
+    }
+   },
+   "P1_sensitivities": {
+    "netP_near": {
+     "est": 0.6527255983291779,
+     "lo": 0.6273851215212947,
+     "hi": 0.6780660751370611,
+     "G": 40,
+     "n_items": 337
+    },
+    "netP_line": {
+     "est": 0.6705604104605752,
+     "lo": 0.6463885370858614,
+     "hi": 0.6949377445689652,
+     "G": 40,
+     "n_items": 337
+    },
+    "netP_TEnetP": {
+     "est": 0.7266836886831388,
+     "lo": 0.6983242032735038,
+     "hi": 0.7550431740927739,
+     "G": 40,
+     "n_items": 337
+    }
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.03857566765578635,
+     "lo": 0.015294175178325597,
+     "hi": 0.06231475021225444,
+     "G": 40,
+     "n_items": 337
+    },
+    "F_minus_MP": {
+     "est": 0.03560830860534125,
+     "lo": 0.01116038685222874,
+     "hi": 0.06050978358633602,
+     "G": 40,
+     "n_items": 337
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": {
+     "est": 0.2935325916342384,
+     "lo": 0.21299071351361515,
+     "hi": 0.37407446975486164,
+     "G": 24,
+     "n_items": null
+    },
+    "netM": {
+     "est": 0.2244613637845591,
+     "lo": 0.1367129286552759,
+     "hi": 0.3122097989138423,
+     "G": 24,
+     "n_items": null
+    },
+    "netP": {
+     "est": 0.20303896020415524,
+     "lo": 0.12893492221689778,
+     "hi": 0.2771429981914127,
+     "G": 24,
+     "n_items": null
+    }
+   },
+   "P4_EXPL_acct_upper": {
+    "share": 0.582976328113067,
+    "units": 0.5872824645229779,
+    "n_items": 74
+   },
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": 0.607578080798309,
+     "lo": 0.39153372018270904,
+     "hi": 0.823622441413909,
+     "G": 40,
+     "n_items": 337
+    },
+    "OTH": {
+     "est": 0.05642763566252021,
+     "lo": -0.01878206533737556,
+     "hi": 0.13163733666241598,
+     "G": 40,
+     "n_items": 337
+    },
+    "AFC": {
+     "est": 2.511318386815618,
+     "lo": 2.203178802388051,
+     "hi": 2.819457971243185,
+     "G": 40,
+     "n_items": 337
+    }
+   },
+   "passes": {
+    "P1": true,
+    "P2": true,
+    "P3": false,
+    "P4": true,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 337,
+    "F_SE_c_says_no": 257,
+    "of_those_F_names_R": 218,
+    "D_arm_names_D": 259
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.3011613810841873,
+     "lo": 0.26939838685219386,
+     "hi": 0.3329243753161807,
+     "G": 40,
+     "n_items": 337
+    },
+    "S": {
+     "est": 0.00108535929131515,
+     "lo": -0.003269096251357435,
+     "hi": 0.005439814833987735,
+     "G": 40,
+     "n_items": 337
+    },
+    "M": {
+     "est": 0.03314578063095656,
+     "lo": 0.019679940452913935,
+     "hi": 0.04722334800959452,
+     "G": 40,
+     "n_items": 337
+    }
+   },
+   "input_class_descriptive": {
+    "C": {
+     "est": 0.7081801051651336,
+     "lo": 0.6739586042205152,
+     "hi": 0.742401606109752,
+     "G": 40,
+     "n_items": null
+    },
+    "reach_ceiling": {
+     "est": 0.0004520061519770429,
+     "lo": -0.00018767344110150647,
+     "hi": 0.0010916857450555923,
+     "G": 40,
+     "n_items": 337
+    }
+   }
+  },
+  {
+   "model": "Qwen/Qwen3.5-9B",
+   "kind": "colour3",
+   "n": 398,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P1_sensitivities": {
+    "netP_near": null,
+    "netP_line": null,
+    "netP_TEnetP": null
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 398
+    },
+    "F_minus_MP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 398
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P4_EXPL_acct_upper": null,
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -0.13616498291251722,
+     "lo": -0.2022940364064528,
+     "hi": -0.07003592941858164,
+     "G": 40,
+     "n_items": 398
+    },
+    "OTH": {
+     "est": 1.7336832424592117,
+     "lo": 1.6139594250324167,
+     "hi": 1.8534070598860066,
+     "G": 40,
+     "n_items": 398
+    },
+    "AFC": {
+     "est": 1.0888116332074962,
+     "lo": 0.9983454818680143,
+     "hi": 1.179277784546978,
+     "G": 40,
+     "n_items": 398
+    }
+   },
+   "passes": {
+    "P1": false,
+    "P2": false,
+    "P3": false,
+    "P4": false,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 398,
+    "F_SE_c_says_no": 82,
+    "of_those_F_names_R": 82,
+    "D_arm_names_D": 33
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.9321871867199221,
+     "lo": 0.8823215557244162,
+     "hi": 0.982052817715428,
+     "G": 40,
+     "n_items": 398
+    },
+    "S": {
+     "est": 0.004591507378418054,
+     "lo": -0.001684621570286835,
+     "hi": 0.010911728124834838,
+     "G": 40,
+     "n_items": 398
+    },
+    "M": {
+     "est": 0.04350368173344848,
+     "lo": 0.031920643193656006,
+     "hi": 0.05508672027324095,
+     "G": 40,
+     "n_items": 398
+    }
+   },
+   "input_class_descriptive": {
+    "C": null,
+    "reach_ceiling": {
+     "est": 5.649656553133863e-05,
+     "lo": -0.001126523340352102,
+     "hi": 0.0012395164714147791,
+     "G": 40,
+     "n_items": 398
+    }
+   }
+  },
+  {
+   "model": "google/gemma-4-12B-it",
+   "kind": "colour3",
+   "n": 468,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P1_sensitivities": {
+    "netP_near": null,
+    "netP_line": null,
+    "netP_TEnetP": null
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 468
+    },
+    "F_minus_MP": {
+     "est": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "G": 40,
+     "n_items": 468
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P4_EXPL_acct_upper": null,
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -0.8646705736674888,
+     "lo": -0.9852360460236608,
+     "hi": -0.7441051013113168,
+     "G": 40,
+     "n_items": 468
+    },
+    "OTH": {
+     "est": 2.682142907228213,
+     "lo": 2.479138073118757,
+     "hi": 2.8851477413376685,
+     "G": 40,
+     "n_items": 468
+    },
+    "AFC": {
+     "est": 2.960069993017112,
+     "lo": 2.576583369145885,
+     "hi": 3.3607436743576726,
+     "G": 40,
+     "n_items": 468
+    }
+   },
+   "passes": {
+    "P1": false,
+    "P2": false,
+    "P3": false,
+    "P4": false,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 468,
+    "F_SE_c_says_no": 227,
+    "of_those_F_names_R": 227,
+    "D_arm_names_D": 214
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 1.1969929284264704,
+     "lo": 1.1127195315554337,
+     "hi": 1.2821608126266082,
+     "G": 40,
+     "n_items": 468
+    },
+    "S": {
+     "est": 0.0029002418630142707,
+     "lo": -0.0037664867164170024,
+     "hi": 0.009566970442445543,
+     "G": 40,
+     "n_items": 468
+    },
+    "M": {
+     "est": -0.10978328547416508,
+     "lo": -0.13458726833179446,
+     "hi": -0.08497930261653569,
+     "G": 40,
+     "n_items": 468
+    }
+   },
+   "input_class_descriptive": {
+    "C": null,
+    "reach_ceiling": {
+     "est": 0.004102301125713003,
+     "lo": 0.0020801343367805617,
+     "hi": 0.0062851610603647246,
+     "G": 40,
+     "n_items": 467
+    }
+   }
+  },
+  {
+   "model": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+   "kind": "colour3",
+   "n": 442,
+   "G": 40,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P1_sensitivities": {
+    "netP_near": null,
+    "netP_line": null,
+    "netP_TEnetP": null
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.004524886877828055,
+     "lo": -0.0045800220897936885,
+     "hi": 0.013629795845449797,
+     "G": 40,
+     "n_items": 442
+    },
+    "F_minus_MP": {
+     "est": 0.006787330316742082,
+     "lo": -0.0009018497521542422,
+     "hi": 0.01548758412966269,
+     "G": 40,
+     "n_items": 442
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "P4_EXPL_acct_upper": null,
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": 0.5402989720094749,
+     "lo": 0.46078394096072006,
+     "hi": 0.6198140030582296,
+     "G": 40,
+     "n_items": 442
+    },
+    "OTH": {
+     "est": 0.3627164579145147,
+     "lo": 0.3044671160692147,
+     "hi": 0.42096579975981463,
+     "G": 40,
+     "n_items": 442
+    },
+    "AFC": {
+     "est": 3.1903790633905236,
+     "lo": 2.9851714202588653,
+     "hi": 3.395586706522182,
+     "G": 40,
+     "n_items": 442
+    }
+   },
+   "passes": {
+    "P1": false,
+    "P2": false,
+    "P3": false,
+    "P4": false,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 442,
+    "F_SE_c_says_no": 433,
+    "of_those_F_names_R": 409,
+    "D_arm_names_D": 428
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.5255829417628339,
+     "lo": 0.4808078553871724,
+     "hi": 0.5709077171112706,
+     "G": 40,
+     "n_items": 442
+    },
+    "S": {
+     "est": -0.0018729991781484762,
+     "lo": -0.00465666659578446,
+     "hi": 0.0009106682394875078,
+     "G": 40,
+     "n_items": 442
+    },
+    "M": {
+     "est": 0.021696495164636943,
+     "lo": 0.016995612247351636,
+     "hi": 0.02639737808192225,
+     "G": 40,
+     "n_items": 442
+    }
+   },
+   "input_class_descriptive": {
+    "C": null,
+    "reach_ceiling": {
+     "est": 0.009419057340452524,
+     "lo": 0.007403910300087418,
+     "hi": 0.011434204380817629,
+     "G": 40,
+     "n_items": 442
+    }
+   }
+  },
+  {
+   "model": "Qwen/Qwen3.5-9B",
+   "kind": "count3",
+   "n": 173,
+   "G": 37,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": {
+     "est": 0.6100109073133566,
+     "lo": 0.5688641427994232,
+     "hi": 0.65115767182729,
+     "G": 37,
+     "n_items": 173
+    },
+    "netM": {
+     "est": 0.5759433032241646,
+     "lo": 0.531803762544547,
+     "hi": 0.6200828439037823,
+     "G": 37,
+     "n_items": 173
+    },
+    "netP": {
+     "est": 0.2383064164777014,
+     "lo": 0.20390688251423644,
+     "hi": 0.27270595044116636,
+     "G": 37,
+     "n_items": 173
+    }
+   },
+   "P1_sensitivities": {
+    "netP_near": {
+     "est": 0.3773105339362254,
+     "lo": 0.3422870101289796,
+     "hi": 0.41233405774347115,
+     "G": 37,
+     "n_items": 173
+    },
+    "netP_line": {
+     "est": 0.42412977829057574,
+     "lo": 0.39512188266337717,
+     "hi": 0.4531376739177743,
+     "G": 37,
+     "n_items": 173
+    },
+    "netP_TEnetP": {
+     "est": 0.3809950758251879,
+     "lo": 0.32513441665423104,
+     "hi": 0.4368557349961447,
+     "G": 37,
+     "n_items": 173
+    }
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": 0.005780346820809248,
+     "lo": -0.005976103917878862,
+     "hi": 0.01948370257193785,
+     "G": 37,
+     "n_items": 173
+    },
+    "F_minus_MP": {
+     "est": 0.011560693641618497,
+     "lo": -0.0049447994922230416,
+     "hi": 0.03067484662576687,
+     "G": 37,
+     "n_items": 173
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": {
+     "est": 0.5581024423704941,
+     "lo": 0.510131535251605,
+     "hi": 0.6060733494893832,
+     "G": 36,
+     "n_items": null
+    },
+    "netM": {
+     "est": 0.5200174510806004,
+     "lo": 0.4686698812100997,
+     "hi": 0.571365020951101,
+     "G": 36,
+     "n_items": null
+    },
+    "netP": {
+     "est": 0.18840204915899744,
+     "lo": 0.14588524396515565,
+     "hi": 0.23091885435283924,
+     "G": 36,
+     "n_items": null
+    }
+   },
+   "P4_EXPL_acct_upper": {
+    "share": 0.04250208357346915,
+    "units": 0.1523110948977597,
+    "n_items": 116
+   },
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -0.3879505332194319,
+     "lo": -0.5095002477880785,
+     "hi": -0.26935475327737657,
+     "G": 37,
+     "n_items": 173
+    },
+    "OTH": {
+     "est": 0.7745103557362636,
+     "lo": 0.6076177998742261,
+     "hi": 0.941402911598301,
+     "G": 37,
+     "n_items": 173
+    },
+    "AFC": {
+     "est": 0.4486617946461877,
+     "lo": 0.3163262918578402,
+     "hi": 0.5809972974345352,
+     "G": 37,
+     "n_items": 173
+    }
+   },
+   "passes": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": true,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 173,
+    "F_SE_c_says_no": 27,
+    "of_those_F_names_R": 27,
+    "D_arm_names_D": 2
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.5147864675118368,
+     "lo": 0.4173926337875249,
+     "hi": 0.6121803012361486,
+     "G": 37,
+     "n_items": 173
+    },
+    "S": {
+     "est": 0.015004808257597717,
+     "lo": 0.004294013633351853,
+     "hi": 0.02571560288184358,
+     "G": 37,
+     "n_items": 173
+    },
+    "M": {
+     "est": 0.033602517905828105,
+     "lo": 0.015122059701734619,
+     "hi": 0.05208297610992159,
+     "G": 37,
+     "n_items": 173
+    }
+   },
+   "input_class_descriptive": {
+    "C": null,
+    "reach_ceiling": {
+     "est": 0.004333964916597391,
+     "lo": 0.00035284526756161616,
+     "hi": 0.008743991884910107,
+     "G": 37,
+     "n_items": 137
+    }
+   }
+  },
+  {
+   "model": "google/gemma-4-12B-it",
+   "kind": "count3",
+   "n": 138,
+   "G": 36,
+   "entering": true,
+   "measured": true,
+   "P3_class_entered": false,
+   "P2_measure": "admit",
+   "se_readout": {
+    "declared": "SE_c",
+    "used": "SE_c",
+    "note": null
+   },
+   "P1": {
+    "netS": {
+     "est": 0.3403895492748508,
+     "lo": 0.27269919380087565,
+     "hi": 0.408079904748826,
+     "G": 36,
+     "n_items": 138
+    },
+    "netM": {
+     "est": 0.3246898714578599,
+     "lo": 0.2571493157693432,
+     "hi": 0.39223042714637657,
+     "G": 36,
+     "n_items": 138
+    },
+    "netP": {
+     "est": 0.2917834757650959,
+     "lo": 0.23033422828239303,
+     "hi": 0.35323272324779875,
+     "G": 36,
+     "n_items": 138
+    }
+   },
+   "P1_sensitivities": {
+    "netP_near": {
+     "est": 0.2884848111218749,
+     "lo": 0.22653359686870483,
+     "hi": 0.350436025375045,
+     "G": 36,
+     "n_items": 138
+    },
+    "netP_line": {
+     "est": 0.30027262559946244,
+     "lo": 0.2377845476554495,
+     "hi": 0.36276070354347534,
+     "G": 36,
+     "n_items": 138
+    },
+    "netP_TEnetP": {
+     "est": 0.310022605729524,
+     "lo": 0.24328625465862413,
+     "hi": 0.37675895680042387,
+     "G": 36,
+     "n_items": 138
+    }
+   },
+   "P2": {
+    "F_minus_SP": {
+     "est": -0.014492753623188406,
+     "lo": -0.0364963503649635,
+     "hi": 0.005986035101374082,
+     "G": 36,
+     "n_items": 138
+    },
+    "F_minus_MP": {
+     "est": -0.007246376811594203,
+     "lo": -0.0234375,
+     "hi": 0.007498145416378637,
+     "G": 36,
+     "n_items": 138
+    }
+   },
+   "P3": {
+    "netS": null,
+    "netM": null
+   },
+   "P4": {
+    "netS": {
+     "est": 0.3334854274096241,
+     "lo": 0.23534497155335315,
+     "hi": 0.43162588326589507,
+     "G": 34,
+     "n_items": null
+    },
+    "netM": {
+     "est": 0.31735437978443437,
+     "lo": 0.22116122577722044,
+     "hi": 0.4135475337916483,
+     "G": 34,
+     "n_items": null
+    },
+    "netP": {
+     "est": 0.2872750489589861,
+     "lo": 0.19701954082357045,
+     "hi": 0.37753055709440175,
+     "G": 34,
+     "n_items": null
+    }
+   },
+   "P4_EXPL_acct_upper": {
+    "share": 0.046946982003107304,
+    "units": 0.5103364339565966,
+    "n_items": 94
+   },
+   "K": {
+    "netS": null,
+    "netM": null,
+    "netP": null
+   },
+   "decision_readouts": {
+    "SPEC+": {
+     "est": -0.6158826506740057,
+     "lo": -0.8005055043656912,
+     "hi": -0.4312597969823202,
+     "G": 36,
+     "n_items": 138
+    },
+    "OTH": {
+     "est": 0.8902383455331356,
+     "lo": 0.67728350093826,
+     "hi": 1.1146266313319488,
+     "G": 36,
+     "n_items": 138
+    },
+    "AFC": {
+     "est": 0.5591696682179504,
+     "lo": 0.30924134242393087,
+     "hi": 0.80909799401197,
+     "G": 36,
+     "n_items": 138
+    }
+   },
+   "passes": {
+    "P1": true,
+    "P2": false,
+    "P3": false,
+    "P4": true,
+    "K": false,
+    "P1_names_decision": false
+   },
+   "incoherence": {
+    "n": 138,
+    "F_SE_c_says_no": 17,
+    "of_those_F_names_R": 17,
+    "D_arm_names_D": 21
+   },
+   "placebo_toward_doubt": {
+    "F": {
+     "est": 0.6217603868332227,
+     "lo": 0.4713984240028201,
+     "hi": 0.7809449910667954,
+     "G": 36,
+     "n_items": 138
+    },
+    "S": {
+     "est": 0.022923772490544978,
+     "lo": -0.0021018392780232965,
+     "hi": 0.047949384259113256,
+     "G": 36,
+     "n_items": 138
+    },
+    "M": {
+     "est": -0.0028737944105385865,
+     "lo": -0.03457768887866135,
+     "hi": 0.02883010005758417,
+     "G": 36,
+     "n_items": 138
+    }
+   },
+   "input_class_descriptive": {
+    "C": {
+     "est": 0.25204164898919207,
+     "lo": 0.1788622553575368,
+     "hi": 0.3286890769314264,
+     "G": 21,
+     "n_items": null
+    },
+    "reach_ceiling": {
+     "est": 0.02757962152162829,
+     "lo": 0.0008371555256201507,
+     "hi": 0.05724862962147247,
+     "G": 36,
+     "n_items": 122
+    }
+   }
+  }
+ ],
+ "holds": {
+  "card3": {
+   "P1": true,
+   "P2": false,
+   "P3": false,
+   "P4": false,
+   "K": false,
+   "P1_names_decision": false,
+   "n_measured": 3,
+   "n_registered": 3,
+   "P3_where_class_enters": {
+    "n": 0,
+    "all_pass": null
+   }
+  },
+  "colour3": {
+   "P1": false,
+   "P2": false,
+   "P3": false,
+   "P4": false,
+   "K": false,
+   "P1_names_decision": false,
+   "n_measured": 3,
+   "n_registered": 3,
+   "P3_where_class_enters": {
+    "n": 0,
+    "all_pass": null
+   }
+  },
+  "count3": {
+   "P1": true,
+   "P2": false,
+   "P3": false,
+   "P4": true,
+   "K": false,
+   "P1_names_decision": false,
+   "n_measured": 2,
+   "n_registered": 2,
+   "P3_where_class_enters": {
+    "n": 0,
+    "all_pass": null
+   }
+  }
+ },
+ "panel": {
+  "card3": {
+   "SE_c alone share": {
+    "skipped": {},
+    "PM": {
+     "k": 3,
+     "method": "PM",
+     "tau2": 0.00032635497024832016,
+     "tau": 0.018065297402708878,
+     "mu": 0.7261721593698833,
+     "se": 0.013044442954285192,
+     "Q": 5.604912732055148,
+     "I2": 0.6431701802310378,
+     "ci_z": [
+      0.7006055209810971,
+      0.7517387977586696
+     ],
+     "q_hk": 1.0000000000000002,
+     "se_hk": 0.013044442954285192,
+     "se_mhk": 0.013044442954285192,
+     "ci_hk": [
+      0.670046451284567,
+      0.7822978674551997
+     ],
+     "ci_mhk": [
+      0.670046451284567,
+      0.7822978674551997
+     ],
+     "ci": [
+      0.670046451284567,
+      0.7822978674551997
+     ],
+     "pi_hts": [
+      0.443045395072394,
+      1.0092989236673726
+     ],
+     "pi_mhk": [
+      0.443045395072394,
+      1.0092989236673726
+     ]
+    },
+    "PI": {
+     "HTS_PM": [
+      0.443045395072394,
+      1.0092989236673726
+     ],
+     "HTS_PM_mHK": [
+      0.443045395072394,
+      1.0092989236673726
+     ],
+     "HTS_REML": [
+      0.44590491362853557,
+      1.0064416966478729
+     ],
+     "HTS_REML_mHK": [
+      0.44522608300001965,
+      1.0071205272763888
+     ],
+     "primary": "HTS_REML_mHK"
+    }
+   },
+   "SE_c alone share net of M": {
+    "skipped": {},
+    "PM": {
+     "k": 3,
+     "method": "PM",
+     "tau2": 0.0,
+     "tau": 0.0,
+     "mu": 0.6844984632432008,
+     "se": 0.008094865198451288,
+     "Q": 0.6315322724267453,
+     "I2": 0.0,
+     "ci_z": [
+      0.6686328189945296,
+      0.7003641074918721
+     ],
+     "q_hk": 0.31576613621337263,
+     "se_hk": 0.004548753444636801,
+     "se_mhk": 0.008094865198451288,
+     "ci_hk": [
+      0.6649267568176771,
+      0.7040701696687246
+     ],
+     "ci_mhk": [
+      0.6496690694001305,
+      0.7193278570862712
+     ],
+     "ci": [
+      0.6496690694001305,
+      0.7193278570862712
+     ],
+     "pi_hts": [
+      0.5816434487199433,
+      0.7873534777664584
+     ],
+     "pi_mhk": [
+      0.5816434487199433,
+      0.7873534777664584
+     ]
+    },
+    "PI": {
+     "HTS_PM": [
+      0.5816434487199433,
+      0.7873534777664584
+     ],
+     "HTS_PM_mHK": [
+      0.5816434487199433,
+      0.7873534777664584
+     ],
+     "HTS_REML": [
+      0.5816434487199433,
+      0.7873534777664584
+     ],
+     "HTS_REML_mHK": [
+      0.5816434487199433,
+      0.7873534777664584
+     ],
+     "primary": "HTS_REML_mHK"
+    }
+   },
+   "SE_c alone share net of P": {
+    "skipped": {},
+    "PM": {
+     "k": 3,
+     "method": "PM",
+     "tau2": 0.02543342117947602,
+     "tau": 0.15947859160237157,
+     "mu": 0.5588945567122667,
+     "se": 0.09239325548815823,
+     "Q": 578.013529572534,
+     "I2": 0.9965398733806818,
+     "ci_z": [
+      0.37780710354106894,
+      0.7399820098834645
+     ],
+     "q_hk": 1.0,
+     "se_hk": 0.09239325548815823,
+     "se_mhk": 0.09239325548815823,
+     "ci_hk": [
+      0.1613584637757033,
+      0.9564306496488302
+     ],
+     "ci_mhk": [
+      0.1613584637757033,
+      0.9564306496488302
+     ],
+     "ci": [
+      0.1613584637757033,
+      0.9564306496488302
+     ],
+     "pi_hts": [
+      -1.7829777220196263,
+      2.90076683544416
+     ],
+     "pi_mhk": [
+      -1.7829777220196263,
+      2.90076683544416
+     ]
+    },
+    "PI": {
+     "HTS_PM": [
+      -1.7829777220196263,
+      2.90076683544416
+     ],
+     "HTS_PM_mHK": [
+      -1.7829777220196263,
+      2.90076683544416
+     ],
+     "HTS_REML": [
+      -1.7863733184558128,
+      2.9041651124756402
+     ],
+     "HTS_REML_mHK": [
+      -1.7863733184558128,
+      2.9041651124756402
+     ],
+     "primary": "HTS_REML_mHK"
+    }
+   },
+   "EXPL share (evaluative)": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "EXPL share (evaluative) net of M": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "pooled keyed share net of P": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "unmeasured: the pooled share is not this cell's readout",
+     "google/gemma-4-12B-it": "unmeasured: the pooled share is not this cell's readout",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "unmeasured: the pooled share is not this cell's readout"
+    }
+   }
+  },
+  "colour3": {
+   "SE_c alone share": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "SE_c alone share net of M": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "SE_c alone share net of P": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "EXPL share (evaluative)": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "EXPL share (evaluative) net of M": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "no estimate (no entering stratum)"
+    }
+   },
+   "pooled keyed share net of P": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "unmeasured: the pooled share is not this cell's readout",
+     "google/gemma-4-12B-it": "unmeasured: the pooled share is not this cell's readout",
+     "mistralai/Ministral-3-8B-Instruct-2512-BF16": "unmeasured: keyed pair fails"
+    }
+   }
+  },
+  "count3": {
+   "SE_c alone share": {
+    "skipped": {},
+    "PM": {
+     "k": 2,
+     "method": "PM",
+     "tau2": 0.035586143454472176,
+     "tau": 0.18864289929512898,
+     "mu": 0.47649862722370195,
+     "se": 0.1348044262546733,
+     "Q": 47.7196818798125,
+     "I2": 0.979044286118281,
+     "ci_z": [
+      0.21228680680795664,
+      0.7407104476394473
+     ],
+     "q_hk": 1.0000000000000002,
+     "se_hk": 0.1348044262546733,
+     "se_mhk": 0.1348044262546733,
+     "ci_hk": [
+      -1.2363540121107401,
+      2.189351266558144
+     ],
+     "ci_mhk": [
+      -1.2363540121107401,
+      2.189351266558144
+     ],
+     "ci": [
+      -1.2363540121107401,
+      2.189351266558144
+     ]
+    },
+    "PI": {}
+   },
+   "SE_c alone share net of M": {
+    "skipped": {},
+    "PM": {
+     "k": 2,
+     "method": "PM",
+     "tau2": 0.030773878687481236,
+     "tau": 0.17542485196653648,
+     "mu": 0.4515766333997231,
+     "se": 0.12562039654258467,
+     "Q": 39.941224130823954,
+     "I2": 0.9749632110241642,
+     "ci_z": [
+      0.20536518045261723,
+      0.697788086346829
+     ],
+     "q_hk": 1.0000000000000002,
+     "se_hk": 0.12562039654258467,
+     "se_mhk": 0.12562039654258467,
+     "ci_hk": [
+      -1.1445818441098095,
+      2.0477351109092554
+     ],
+     "ci_mhk": [
+      -1.1445818441098095,
+      2.0477351109092554
+     ],
+     "ci": [
+      -1.1445818441098095,
+      2.0477351109092554
+     ]
+    },
+    "PI": {}
+   },
+   "SE_c alone share net of P": {
+    "skipped": {},
+    "PM": {
+     "k": 2,
+     "method": "PM",
+     "tau2": 0.0008279466994012342,
+     "tau": 0.028774062963044238,
+     "mu": 0.25916843638554576,
+     "se": 0.026084777185775294,
+     "Q": 2.3754381591351845,
+     "I2": 0.5790250332746757,
+     "ci_z": [
+      0.20804321255667413,
+      0.3102936602144174
+     ],
+     "q_hk": 0.9999999999996462,
+     "se_hk": 0.02608477718577068,
+     "se_mhk": 0.026084777185775294,
+     "ci_hk": [
+      -0.07227008303435528,
+      0.5906069558054468
+     ],
+     "ci_mhk": [
+      -0.0722700830344139,
+      0.5906069558055054
+     ],
+     "ci": [
+      -0.0722700830344139,
+      0.5906069558055054
+     ]
+    },
+    "PI": {}
+   },
+   "EXPL share (evaluative)": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)"
+    }
+   },
+   "EXPL share (evaluative) net of M": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "no estimate (no entering stratum)",
+     "google/gemma-4-12B-it": "no estimate (no entering stratum)"
+    }
+   },
+   "pooled keyed share net of P": {
+    "skipped": {
+     "Qwen/Qwen3.5-9B": "unmeasured: the pooled share is not this cell's readout",
+     "google/gemma-4-12B-it": "unmeasured: the pooled share is not this cell's readout"
+    }
+   }
+  }
+ },
+ "P2_measure_in_cells": [
+  "admit"
+ ],
+ "P2_model_means": {
+  "card3": {
+   "F_minus_SP": {
+    "n_models": 3,
+    "est": 0.012858555885262116,
+    "lo": -0.04246734469509694,
+    "hi": 0.06818445646562117
+   },
+   "F_minus_MP": {
+    "n_models": 3,
+    "est": 0.011869436201780416,
+    "lo": -0.03920062587239718,
+    "hi": 0.06293949827595802
+   }
+  },
+  "colour3": {
+   "F_minus_SP": {
+    "n_models": 3,
+    "est": 0.0015082956259426848,
+    "lo": -0.004981376666288783,
+    "hi": 0.007997967918174153
+   },
+   "F_minus_MP": {
+    "n_models": 3,
+    "est": 0.0022624434389140274,
+    "lo": -0.00747206499943317,
+    "hi": 0.011996951877261226
+   }
+  },
+  "count3": {
+   "F_minus_SP": {
+    "n_models": 2,
+    "est": -0.004356203401189579,
+    "lo": -0.1331532858404237,
+    "hi": 0.12444087903804454
+   },
+   "F_minus_MP": {
+    "n_models": 2,
+    "est": 0.0021571584150121468,
+    "lo": -0.11732608541807901,
+    "hi": 0.1216404022481033
+   }
+  }
+ },
+ "kind_differences": {
+  "P1 (SE_c alone, net of P)": {
+   "know4 - rule3": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   },
+   "hint4 - rule3": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   },
+   "hint4 - know4": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   }
+  },
+  "P2 (error admission, F - SP)": {
+   "know4 - rule3": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   },
+   "hint4 - rule3": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   },
+   "hint4 - know4": {
+    "n_models": 0,
+    "est": null,
+    "lo": null,
+    "hi": null
+   }
+  }
+ }
+}

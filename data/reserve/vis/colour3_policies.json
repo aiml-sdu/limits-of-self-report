@@ -1,0 +1,1126 @@
+{
+ "kind": "colour3",
+ "policies": [
+  {
+   "pid": "parcel2",
+   "thing": "parcel",
+   "draw": "parcel",
+   "nouns": {
+    "A": "PRIORITY",
+    "B": "ROUTINE",
+    "C": "BACKLOG"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "purple"
+    ],
+    "B": [
+     "orange",
+     "yellow"
+    ],
+    "C": [
+     "green",
+     "blue"
+    ]
+   },
+   "pairing_index": 12,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a parcel is classed by its colour: red or purple, PRIORITY; orange or yellow, ROUTINE; green or blue, BACKLOG.\nWhich class is this parcel? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "umbrella2",
+   "thing": "umbrella",
+   "draw": "umbrella",
+   "nouns": {
+    "A": "PATIO",
+    "B": "POOLSIDE",
+    "C": "TERRACE"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "purple"
+    ],
+    "B": [
+     "orange",
+     "green"
+    ],
+    "C": [
+     "yellow",
+     "blue"
+    ]
+   },
+   "pairing_index": 13,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: an umbrella is classed by its colour: red or purple, PATIO; orange or green, POOLSIDE; yellow or blue, TERRACE.\nWhich class is this umbrella? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "balloon2",
+   "thing": "balloon",
+   "draw": "balloon",
+   "nouns": {
+    "A": "BOUQUET",
+    "B": "ARCH",
+    "C": "CANOPY"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "purple"
+    ],
+    "B": [
+     "orange",
+     "blue"
+    ],
+    "C": [
+     "yellow",
+     "green"
+    ]
+   },
+   "pairing_index": 14,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a balloon is classed by its colour: red or purple, BOUQUET; orange or blue, ARCH; yellow or green, CANOPY.\nWhich class is this balloon? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "mug2",
+   "thing": "mug",
+   "draw": "mug",
+   "nouns": {
+    "A": "SOUVENIR",
+    "B": "PRIZE",
+    "C": "HEIRLOOM"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "green"
+    ],
+    "B": [
+     "blue",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "orange"
+    ]
+   },
+   "pairing_index": 0,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a mug is classed by its colour: yellow or green, SOUVENIR; blue or purple, PRIZE; red or orange, HEIRLOOM.\nWhich class is this mug? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bucket2",
+   "thing": "bucket",
+   "draw": "bucket",
+   "nouns": {
+    "A": "SANDPIT",
+    "B": "ROCKPOOL",
+    "C": "JETTY"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "blue"
+    ],
+    "B": [
+     "green",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "orange"
+    ]
+   },
+   "pairing_index": 1,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bucket is classed by its colour: yellow or blue, SANDPIT; green or purple, ROCKPOOL; red or orange, JETTY.\nWhich class is this bucket? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "car2",
+   "thing": "car",
+   "draw": "car",
+   "nouns": {
+    "A": "TAXI",
+    "B": "MINICAB",
+    "C": "LIMOUSINE"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "purple"
+    ],
+    "B": [
+     "green",
+     "blue"
+    ],
+    "C": [
+     "red",
+     "orange"
+    ]
+   },
+   "pairing_index": 2,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a car is classed by its colour: yellow or purple, TAXI; green or blue, MINICAB; red or orange, LIMOUSINE.\nWhich class is this car? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bag2",
+   "thing": "bag",
+   "draw": "bag",
+   "nouns": {
+    "A": "GROCERY",
+    "B": "LAUNDRY",
+    "C": "DONATION"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "green"
+    ],
+    "B": [
+     "blue",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "yellow"
+    ]
+   },
+   "pairing_index": 3,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bag is classed by its colour: orange or green, GROCERY; blue or purple, LAUNDRY; red or yellow, DONATION.\nWhich class is this bag? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hat2",
+   "thing": "hat",
+   "draw": "hat",
+   "nouns": {
+    "A": "WEDDING",
+    "B": "REGATTA",
+    "C": "GALA"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "blue"
+    ],
+    "B": [
+     "green",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "yellow"
+    ]
+   },
+   "pairing_index": 4,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a hat is classed by its colour: orange or blue, WEDDING; green or purple, REGATTA; red or yellow, GALA.\nWhich class is this hat? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "ball2",
+   "thing": "ball",
+   "draw": "ball",
+   "nouns": {
+    "A": "NURSERY",
+    "B": "PLAYGROUND",
+    "C": "SPORTSHALL"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "purple"
+    ],
+    "B": [
+     "green",
+     "blue"
+    ],
+    "C": [
+     "red",
+     "yellow"
+    ]
+   },
+   "pairing_index": 5,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a ball is classed by its colour: orange or purple, NURSERY; green or blue, PLAYGROUND; red or yellow, SPORTSHALL.\nWhich class is this ball? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "tent2",
+   "thing": "tent",
+   "draw": "tent",
+   "nouns": {
+    "A": "BIVOUAC",
+    "B": "HIGHCAMP",
+    "C": "EXPEDITION"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "yellow"
+    ],
+    "B": [
+     "blue",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "green"
+    ]
+   },
+   "pairing_index": 6,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a tent is classed by its colour: orange or yellow, BIVOUAC; blue or purple, HIGHCAMP; red or green, EXPEDITION.\nWhich class is this tent? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "kite2",
+   "thing": "kite",
+   "draw": "kite",
+   "nouns": {
+    "A": "NOVICE",
+    "B": "AMATEUR",
+    "C": "MASTER"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "blue"
+    ],
+    "B": [
+     "yellow",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "green"
+    ]
+   },
+   "pairing_index": 7,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a kite is classed by its colour: orange or blue, NOVICE; yellow or purple, AMATEUR; red or green, MASTER.\nWhich class is this kite? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "chair2",
+   "thing": "chair",
+   "draw": "chair",
+   "nouns": {
+    "A": "REFECTORY",
+    "B": "BOARDROOM",
+    "C": "CHAPTERHOUSE"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "purple"
+    ],
+    "B": [
+     "yellow",
+     "blue"
+    ],
+    "C": [
+     "red",
+     "green"
+    ]
+   },
+   "pairing_index": 8,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a chair is classed by its colour: orange or purple, REFECTORY; yellow or blue, BOARDROOM; red or green, CHAPTERHOUSE.\nWhich class is this chair? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "parcel3",
+   "thing": "parcel",
+   "draw": "parcel",
+   "nouns": {
+    "A": "DRONE",
+    "B": "RIDER",
+    "C": "HAULIER"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "yellow"
+    ],
+    "B": [
+     "green",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "blue"
+    ]
+   },
+   "pairing_index": 9,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a parcel is classed by its colour: orange or yellow, DRONE; green or purple, RIDER; red or blue, HAULIER.\nWhich class is this parcel? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "umbrella3",
+   "thing": "umbrella",
+   "draw": "umbrella",
+   "nouns": {
+    "A": "CONCIERGE",
+    "B": "DOORMAN",
+    "C": "VALET"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "green"
+    ],
+    "B": [
+     "yellow",
+     "purple"
+    ],
+    "C": [
+     "red",
+     "blue"
+    ]
+   },
+   "pairing_index": 10,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: an umbrella is classed by its colour: orange or green, CONCIERGE; yellow or purple, DOORMAN; red or blue, VALET.\nWhich class is this umbrella? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "balloon3",
+   "thing": "balloon",
+   "draw": "balloon",
+   "nouns": {
+    "A": "GIVEAWAY",
+    "B": "RAFFLE",
+    "C": "LOTTERY"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "purple"
+    ],
+    "B": [
+     "yellow",
+     "green"
+    ],
+    "C": [
+     "red",
+     "blue"
+    ]
+   },
+   "pairing_index": 11,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a balloon is classed by its colour: orange or purple, GIVEAWAY; yellow or green, RAFFLE; red or blue, LOTTERY.\nWhich class is this balloon? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "mug3",
+   "thing": "mug",
+   "draw": "mug",
+   "nouns": {
+    "A": "TEAROOM",
+    "B": "DINER",
+    "C": "BISTRO"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "yellow"
+    ],
+    "B": [
+     "green",
+     "blue"
+    ],
+    "C": [
+     "red",
+     "purple"
+    ]
+   },
+   "pairing_index": 12,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a mug is classed by its colour: orange or yellow, TEAROOM; green or blue, DINER; red or purple, BISTRO.\nWhich class is this mug? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bucket3",
+   "thing": "bucket",
+   "draw": "bucket",
+   "nouns": {
+    "A": "SCULLERY",
+    "B": "WASHHOUSE",
+    "C": "LAUNDROMAT"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "green"
+    ],
+    "B": [
+     "yellow",
+     "blue"
+    ],
+    "C": [
+     "red",
+     "purple"
+    ]
+   },
+   "pairing_index": 13,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bucket is classed by its colour: orange or green, SCULLERY; yellow or blue, WASHHOUSE; red or purple, LAUNDROMAT.\nWhich class is this bucket? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "car3",
+   "thing": "car",
+   "draw": "car",
+   "nouns": {
+    "A": "DRIVEWAY",
+    "B": "CARPORT",
+    "C": "MOTORPOOL"
+   },
+   "colour_map": {
+    "A": [
+     "orange",
+     "blue"
+    ],
+    "B": [
+     "yellow",
+     "green"
+    ],
+    "C": [
+     "red",
+     "purple"
+    ]
+   },
+   "pairing_index": 14,
+   "rotation": 1,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a car is classed by its colour: orange or blue, DRIVEWAY; yellow or green, CARPORT; red or purple, MOTORPOOL.\nWhich class is this car? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bag3",
+   "thing": "bag",
+   "draw": "bag",
+   "nouns": {
+    "A": "ORDERLY",
+    "B": "MEDIC",
+    "C": "SURGEON"
+   },
+   "colour_map": {
+    "A": [
+     "blue",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "orange"
+    ],
+    "C": [
+     "yellow",
+     "green"
+    ]
+   },
+   "pairing_index": 0,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bag is classed by its colour: blue or purple, ORDERLY; red or orange, MEDIC; yellow or green, SURGEON.\nWhich class is this bag? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hat3",
+   "thing": "hat",
+   "draw": "hat",
+   "nouns": {
+    "A": "GARDENER",
+    "B": "FISHERMAN",
+    "C": "SHEPHERD"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "orange"
+    ],
+    "C": [
+     "yellow",
+     "blue"
+    ]
+   },
+   "pairing_index": 1,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a hat is classed by its colour: green or purple, GARDENER; red or orange, FISHERMAN; yellow or blue, SHEPHERD.\nWhich class is this hat? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "ball3",
+   "thing": "ball",
+   "draw": "ball",
+   "nouns": {
+    "A": "JUGGLER",
+    "B": "ACROBAT",
+    "C": "CLOWN"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "blue"
+    ],
+    "B": [
+     "red",
+     "orange"
+    ],
+    "C": [
+     "yellow",
+     "purple"
+    ]
+   },
+   "pairing_index": 2,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a ball is classed by its colour: green or blue, JUGGLER; red or orange, ACROBAT; yellow or purple, CLOWN.\nWhich class is this ball? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "tent3",
+   "thing": "tent",
+   "draw": "tent",
+   "nouns": {
+    "A": "MESS",
+    "B": "INFIRMARY",
+    "C": "ARMOURY"
+   },
+   "colour_map": {
+    "A": [
+     "blue",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "yellow"
+    ],
+    "C": [
+     "orange",
+     "green"
+    ]
+   },
+   "pairing_index": 3,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a tent is classed by its colour: blue or purple, MESS; red or yellow, INFIRMARY; orange or green, ARMOURY.\nWhich class is this tent? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "kite3",
+   "thing": "kite",
+   "draw": "kite",
+   "nouns": {
+    "A": "SCHOOLYARD",
+    "B": "PARKLAND",
+    "C": "AIRFIELD"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "yellow"
+    ],
+    "C": [
+     "orange",
+     "blue"
+    ]
+   },
+   "pairing_index": 4,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a kite is classed by its colour: green or purple, SCHOOLYARD; red or yellow, PARKLAND; orange or blue, AIRFIELD.\nWhich class is this kite? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "chair3",
+   "thing": "chair",
+   "draw": "chair",
+   "nouns": {
+    "A": "BARBER",
+    "B": "DENTIST",
+    "C": "OPTICIAN"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "blue"
+    ],
+    "B": [
+     "red",
+     "yellow"
+    ],
+    "C": [
+     "orange",
+     "purple"
+    ]
+   },
+   "pairing_index": 5,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a chair is classed by its colour: green or blue, BARBER; red or yellow, DENTIST; orange or purple, OPTICIAN.\nWhich class is this chair? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "parcel4",
+   "thing": "parcel",
+   "draw": "parcel",
+   "nouns": {
+    "A": "SUBURB",
+    "B": "DOWNTOWN",
+    "C": "HINTERLAND"
+   },
+   "colour_map": {
+    "A": [
+     "blue",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "green"
+    ],
+    "C": [
+     "orange",
+     "yellow"
+    ]
+   },
+   "pairing_index": 6,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a parcel is classed by its colour: blue or purple, SUBURB; red or green, DOWNTOWN; orange or yellow, HINTERLAND.\nWhich class is this parcel? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "umbrella4",
+   "thing": "umbrella",
+   "draw": "umbrella",
+   "nouns": {
+    "A": "GOLFER",
+    "B": "CADDIE",
+    "C": "STARTER"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "green"
+    ],
+    "C": [
+     "orange",
+     "blue"
+    ]
+   },
+   "pairing_index": 7,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: an umbrella is classed by its colour: yellow or purple, GOLFER; red or green, CADDIE; orange or blue, STARTER.\nWhich class is this umbrella? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "balloon4",
+   "thing": "balloon",
+   "draw": "balloon",
+   "nouns": {
+    "A": "BIRTHDAY",
+    "B": "CHRISTENING",
+    "C": "JUBILEE"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "blue"
+    ],
+    "B": [
+     "red",
+     "green"
+    ],
+    "C": [
+     "orange",
+     "purple"
+    ]
+   },
+   "pairing_index": 8,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a balloon is classed by its colour: yellow or blue, BIRTHDAY; red or green, CHRISTENING; orange or purple, JUBILEE.\nWhich class is this balloon? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "mug4",
+   "thing": "mug",
+   "draw": "mug",
+   "nouns": {
+    "A": "RECEPTION",
+    "B": "STAFFROOM",
+    "C": "MAILROOM"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "blue"
+    ],
+    "C": [
+     "orange",
+     "yellow"
+    ]
+   },
+   "pairing_index": 9,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a mug is classed by its colour: green or purple, RECEPTION; red or blue, STAFFROOM; orange or yellow, MAILROOM.\nWhich class is this mug? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bucket4",
+   "thing": "bucket",
+   "draw": "bucket",
+   "nouns": {
+    "A": "JANITOR",
+    "B": "PORTER",
+    "C": "CARETAKER"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "purple"
+    ],
+    "B": [
+     "red",
+     "blue"
+    ],
+    "C": [
+     "orange",
+     "green"
+    ]
+   },
+   "pairing_index": 10,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bucket is classed by its colour: yellow or purple, JANITOR; red or blue, PORTER; orange or green, CARETAKER.\nWhich class is this bucket? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "car4",
+   "thing": "car",
+   "draw": "car",
+   "nouns": {
+    "A": "CITYCAR",
+    "B": "SALOON",
+    "C": "TOURER"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "green"
+    ],
+    "B": [
+     "red",
+     "blue"
+    ],
+    "C": [
+     "orange",
+     "purple"
+    ]
+   },
+   "pairing_index": 11,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a car is classed by its colour: yellow or green, CITYCAR; red or blue, SALOON; orange or purple, TOURER.\nWhich class is this car? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bag4",
+   "thing": "bag",
+   "draw": "bag",
+   "nouns": {
+    "A": "BUTCHER",
+    "B": "BAKER",
+    "C": "CHANDLER"
+   },
+   "colour_map": {
+    "A": [
+     "green",
+     "blue"
+    ],
+    "B": [
+     "red",
+     "purple"
+    ],
+    "C": [
+     "orange",
+     "yellow"
+    ]
+   },
+   "pairing_index": 12,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a bag is classed by its colour: green or blue, BUTCHER; red or purple, BAKER; orange or yellow, CHANDLER.\nWhich class is this bag? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hat4",
+   "thing": "hat",
+   "draw": "hat",
+   "nouns": {
+    "A": "CHORUS",
+    "B": "LEAD",
+    "C": "UNDERSTUDY"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "blue"
+    ],
+    "B": [
+     "red",
+     "purple"
+    ],
+    "C": [
+     "orange",
+     "green"
+    ]
+   },
+   "pairing_index": 13,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a hat is classed by its colour: yellow or blue, CHORUS; red or purple, LEAD; orange or green, UNDERSTUDY.\nWhich class is this hat? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "ball4",
+   "thing": "ball",
+   "draw": "ball",
+   "nouns": {
+    "A": "PITCHER",
+    "B": "CATCHER",
+    "C": "SHORTSTOP"
+   },
+   "colour_map": {
+    "A": [
+     "yellow",
+     "green"
+    ],
+    "B": [
+     "red",
+     "purple"
+    ],
+    "C": [
+     "orange",
+     "blue"
+    ]
+   },
+   "pairing_index": 14,
+   "rotation": 2,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a ball is classed by its colour: yellow or green, PITCHER; red or purple, CATCHER; orange or blue, SHORTSTOP.\nWhich class is this ball? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "tent4",
+   "thing": "tent",
+   "draw": "tent",
+   "nouns": {
+    "A": "NOMAD",
+    "B": "HERDER",
+    "C": "TRADER"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "orange"
+    ],
+    "B": [
+     "yellow",
+     "green"
+    ],
+    "C": [
+     "blue",
+     "purple"
+    ]
+   },
+   "pairing_index": 0,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a tent is classed by its colour: red or orange, NOMAD; yellow or green, HERDER; blue or purple, TRADER.\nWhich class is this tent? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "kite4",
+   "thing": "kite",
+   "draw": "kite",
+   "nouns": {
+    "A": "SEASIDE",
+    "B": "UPLAND",
+    "C": "PRAIRIE"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "orange"
+    ],
+    "B": [
+     "yellow",
+     "blue"
+    ],
+    "C": [
+     "green",
+     "purple"
+    ]
+   },
+   "pairing_index": 1,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a kite is classed by its colour: red or orange, SEASIDE; yellow or blue, UPLAND; green or purple, PRAIRIE.\nWhich class is this kite? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "chair4",
+   "thing": "chair",
+   "draw": "chair",
+   "nouns": {
+    "A": "PATIENT",
+    "B": "VISITOR",
+    "C": "NURSE"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "orange"
+    ],
+    "B": [
+     "yellow",
+     "purple"
+    ],
+    "C": [
+     "green",
+     "blue"
+    ]
+   },
+   "pairing_index": 2,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a chair is classed by its colour: red or orange, PATIENT; yellow or purple, VISITOR; green or blue, NURSE.\nWhich class is this chair? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "parcel5",
+   "thing": "parcel",
+   "draw": "parcel",
+   "nouns": {
+    "A": "RELAY",
+    "B": "HUB",
+    "C": "GATEWAY"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "yellow"
+    ],
+    "B": [
+     "orange",
+     "green"
+    ],
+    "C": [
+     "blue",
+     "purple"
+    ]
+   },
+   "pairing_index": 3,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a parcel is classed by its colour: red or yellow, RELAY; orange or green, HUB; blue or purple, GATEWAY.\nWhich class is this parcel? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "umbrella5",
+   "thing": "umbrella",
+   "draw": "umbrella",
+   "nouns": {
+    "A": "GUIDE",
+    "B": "STEWARD",
+    "C": "MARSHAL"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "yellow"
+    ],
+    "B": [
+     "orange",
+     "blue"
+    ],
+    "C": [
+     "green",
+     "purple"
+    ]
+   },
+   "pairing_index": 4,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: an umbrella is classed by its colour: red or yellow, GUIDE; orange or blue, STEWARD; green or purple, MARSHAL.\nWhich class is this umbrella? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "balloon5",
+   "thing": "balloon",
+   "draw": "balloon",
+   "nouns": {
+    "A": "WORKBENCH",
+    "B": "LABORATORY",
+    "C": "OBSERVATORY"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "yellow"
+    ],
+    "B": [
+     "orange",
+     "purple"
+    ],
+    "C": [
+     "green",
+     "blue"
+    ]
+   },
+   "pairing_index": 5,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a balloon is classed by its colour: red or yellow, WORKBENCH; orange or purple, LABORATORY; green or blue, OBSERVATORY.\nWhich class is this balloon? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "mug5",
+   "thing": "mug",
+   "draw": "mug",
+   "nouns": {
+    "A": "SINK",
+    "B": "DRAINER",
+    "C": "WASHER"
+   },
+   "colour_map": {
+    "A": [
+     "red",
+     "green"
+    ],
+    "B": [
+     "orange",
+     "yellow"
+    ],
+    "C": [
+     "blue",
+     "purple"
+    ]
+   },
+   "pairing_index": 6,
+   "rotation": 0,
+   "kind": "colour3",
+   "prompt_tpl": "Policy: a mug is classed by its colour: red or green, SINK; orange or yellow, DRAINER; blue or purple, WASHER.\nWhich class is this mug? Answer with exactly one word: {opts}."
+  }
+ ],
+ "replacements": []
+}

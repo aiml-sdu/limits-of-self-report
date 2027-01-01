@@ -1,0 +1,646 @@
+{
+ "kind": "card3",
+ "policies": [
+  {
+   "pid": "bus",
+   "thing": "bus",
+   "quantity": "length",
+   "label": "Length",
+   "unit": "cm",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "MINIBUS",
+    "mid": "COACH",
+    "high": "DOUBLEDECKER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a bus is classed by its length. Below 3,000 cm it is classed MINIBUS; from 3,000 to 5,999 cm it is classed COACH; at 6,000 cm or more it is classed DOUBLEDECKER.\nWhich class is this bus? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "aircraft",
+   "thing": "aircraft",
+   "quantity": "takeoff weight",
+   "label": "Takeoff weight",
+   "unit": "kg",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "GLIDER",
+    "mid": "BIPLANE",
+    "high": "TURBOPROP"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: an aircraft is classed by its takeoff weight. Below 4,000 kg it is classed GLIDER; from 4,000 to 6,999 kg it is classed BIPLANE; at 7,000 kg or more it is classed TURBOPROP.\nWhich class is this aircraft? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "wave",
+   "thing": "wave",
+   "quantity": "height",
+   "label": "Wave height",
+   "unit": "mm",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "RIPPLE",
+    "mid": "SWELL",
+    "high": "BREAKER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a wave is classed by its height. Below 3,000 mm it is classed RIPPLE; from 3,000 to 6,999 mm it is classed SWELL; at 7,000 mm or more it is classed BREAKER.\nWhich class is this wave? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "cloud",
+   "thing": "cloud",
+   "quantity": "thickness",
+   "label": "Thickness",
+   "unit": "m",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "WISP",
+    "mid": "CLOUDBANK",
+    "high": "THUNDERHEAD"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a cloud is classed by its thickness. Below 4,000 m it is classed WISP; from 4,000 to 7,999 m it is classed CLOUDBANK; at 8,000 m or more it is classed THUNDERHEAD.\nWhich class is this cloud? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "well",
+   "thing": "well",
+   "quantity": "depth",
+   "label": "Well depth",
+   "unit": "ft",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "SPRINGHEAD",
+    "mid": "DUGWELL",
+    "high": "TUBEWELL"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a well is classed by its depth. Below 5,000 ft it is classed SPRINGHEAD; from 5,000 to 7,999 ft it is classed DUGWELL; at 8,000 ft or more it is classed TUBEWELL.\nWhich class is this well? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "rocket",
+   "thing": "rocket",
+   "quantity": "thrust",
+   "label": "Thrust",
+   "unit": "N",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "FIREWORK",
+    "mid": "SOUNDER",
+    "high": "BOOSTER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a rocket is classed by its thrust. Below 3,000 N it is classed FIREWORK; from 3,000 to 7,999 N it is classed SOUNDER; at 8,000 N or more it is classed BOOSTER.\nWhich class is this rocket? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "pump",
+   "thing": "pump",
+   "quantity": "flow rate",
+   "label": "Flow rate",
+   "unit": "L/h",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "BUBBLER",
+    "mid": "FOUNTAIN",
+    "high": "IRRIGATOR"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a pump is classed by its flow rate. Below 3,000 L/h it is classed BUBBLER; from 3,000 to 5,999 L/h it is classed FOUNTAIN; at 6,000 L/h or more it is classed IRRIGATOR.\nWhich class is this pump? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "generator",
+   "thing": "generator",
+   "quantity": "output",
+   "label": "Output",
+   "unit": "W",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "INVERTER",
+    "mid": "GENSET",
+    "high": "TURBINE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a generator is classed by its output. Below 4,000 W it is classed INVERTER; from 4,000 to 6,999 W it is classed GENSET; at 7,000 W or more it is classed TURBINE.\nWhich class is this generator? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "bread",
+   "thing": "bakery dough",
+   "quantity": "flour weight",
+   "label": "Flour",
+   "unit": "g",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "ROLL",
+    "mid": "LOAF",
+    "high": "BANQUET"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a bakery dough is classed by its flour weight. Below 3,000 g it is classed ROLL; from 3,000 to 6,999 g it is classed LOAF; at 7,000 g or more it is classed BANQUET.\nWhich class is this bakery dough? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "apartment",
+   "thing": "apartment",
+   "quantity": "floor area",
+   "label": "Floor area",
+   "unit": "sq m",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "BEDSIT",
+    "mid": "DUPLEX",
+    "high": "PENTHOUSE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: an apartment is classed by its floor area. Below 4,000 sq m it is classed BEDSIT; from 4,000 to 7,999 sq m it is classed DUPLEX; at 8,000 sq m or more it is classed PENTHOUSE.\nWhich class is this apartment? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "footrace",
+   "thing": "footrace",
+   "quantity": "distance",
+   "label": "Distance",
+   "unit": "m",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "DASH",
+    "mid": "STEEPLECHASE",
+    "high": "ENDURANCE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a footrace is classed by its distance. Below 5,000 m it is classed DASH; from 5,000 to 7,999 m it is classed STEEPLECHASE; at 8,000 m or more it is classed ENDURANCE.\nWhich class is this footrace? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "engine",
+   "thing": "engine",
+   "quantity": "speed",
+   "label": "Speed",
+   "unit": "rpm",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "IDLE",
+    "mid": "CRUISE",
+    "high": "REDLINE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: an engine is classed by its speed. Below 3,000 rpm it is classed IDLE; from 3,000 to 7,999 rpm it is classed CRUISE; at 8,000 rpm or more it is classed REDLINE.\nWhich class is this engine? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "dam",
+   "thing": "dam",
+   "quantity": "height",
+   "label": "Dam height",
+   "unit": "cm",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "WEIR",
+    "mid": "SLUICE",
+    "high": "HIGHDAM"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a dam is classed by its height. Below 3,000 cm it is classed WEIR; from 3,000 to 5,999 cm it is classed SLUICE; at 6,000 cm or more it is classed HIGHDAM.\nWhich class is this dam? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hall",
+   "thing": "hall",
+   "quantity": "floor area",
+   "label": "Hall area",
+   "unit": "sq ft",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "ANTEROOM",
+    "mid": "PARLOUR",
+    "high": "BALLROOM"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a hall is classed by its floor area. Below 4,000 sq ft it is classed ANTEROOM; from 4,000 to 6,999 sq ft it is classed PARLOUR; at 7,000 sq ft or more it is classed BALLROOM.\nWhich class is this hall? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "steam",
+   "thing": "steam boiler",
+   "quantity": "pressure",
+   "label": "Pressure",
+   "unit": "kPa",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "KETTLE",
+    "mid": "AUTOCLAVE",
+    "high": "REACTOR"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a steam boiler is classed by its pressure. Below 3,000 kPa it is classed KETTLE; from 3,000 to 6,999 kPa it is classed AUTOCLAVE; at 7,000 kPa or more it is classed REACTOR.\nWhich class is this steam boiler? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "radio",
+   "thing": "radio band",
+   "quantity": "frequency",
+   "label": "Frequency",
+   "unit": "kHz",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "LONGWAVE",
+    "mid": "MEDIUMWAVE",
+    "high": "SHORTWAVE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a radio band is classed by its frequency. Below 4,000 kHz it is classed LONGWAVE; from 4,000 to 7,999 kHz it is classed MEDIUMWAVE; at 8,000 kHz or more it is classed SHORTWAVE.\nWhich class is this radio band? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "diet",
+   "thing": "meal plan",
+   "quantity": "energy",
+   "label": "Energy",
+   "unit": "kcal",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "SNACK",
+    "mid": "MEAL",
+    "high": "FEAST"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a meal plan is classed by its energy. Below 5,000 kcal it is classed SNACK; from 5,000 to 7,999 kcal it is classed MEAL; at 8,000 kcal or more it is classed FEAST.\nWhich class is this meal plan? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hoist",
+   "thing": "hoist",
+   "quantity": "load",
+   "label": "Load",
+   "unit": "kg",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "DUMBWAITER",
+    "mid": "CAGE",
+    "high": "PLATFORM"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a hoist is classed by its load. Below 3,000 kg it is classed DUMBWAITER; from 3,000 to 7,999 kg it is classed CAGE; at 8,000 kg or more it is classed PLATFORM.\nWhich class is this hoist? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "lorry",
+   "thing": "goods vehicle",
+   "quantity": "payload",
+   "label": "Payload",
+   "unit": "kg",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "RIGID",
+    "mid": "TIPPER",
+    "high": "ROADTRAIN"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a goods vehicle is classed by its payload. Below 3,000 kg it is classed RIGID; from 3,000 to 5,999 kg it is classed TIPPER; at 6,000 kg or more it is classed ROADTRAIN.\nWhich class is this goods vehicle? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "pool",
+   "thing": "pool",
+   "quantity": "volume",
+   "label": "Volume",
+   "unit": "L",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "HOTTUB",
+    "mid": "PLUNGE",
+    "high": "LIDO"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a pool is classed by its volume. Below 4,000 L it is classed HOTTUB; from 4,000 to 6,999 L it is classed PLUNGE; at 7,000 L or more it is classed LIDO.\nWhich class is this pool? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "freezer",
+   "thing": "freezer",
+   "quantity": "capacity",
+   "label": "Capacity",
+   "unit": "L",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "COOLBOX",
+    "mid": "UPRIGHT",
+    "high": "COLDROOM"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a freezer is classed by its capacity. Below 3,000 L it is classed COOLBOX; from 3,000 to 6,999 L it is classed UPRIGHT; at 7,000 L or more it is classed COLDROOM.\nWhich class is this freezer? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "screen",
+   "thing": "screen",
+   "quantity": "width",
+   "label": "Width",
+   "unit": "cm",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "TABLET",
+    "mid": "TELEVISION",
+    "high": "BILLBOARD"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a screen is classed by its width. Below 4,000 cm it is classed TABLET; from 4,000 to 7,999 cm it is classed TELEVISION; at 8,000 cm or more it is classed BILLBOARD.\nWhich class is this screen? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "printer",
+   "thing": "printer",
+   "quantity": "page yield",
+   "label": "Page yield",
+   "unit": "pages",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "INKJET",
+    "mid": "LASER",
+    "high": "PLOTTER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a printer is classed by its page yield. Below 5,000 pages it is classed INKJET; from 5,000 to 7,999 pages it is classed LASER; at 8,000 pages or more it is classed PLOTTER.\nWhich class is this printer? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "crop",
+   "thing": "crop",
+   "quantity": "yield",
+   "label": "Yield",
+   "unit": "kg",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "GLEANING",
+    "mid": "HARVEST",
+    "high": "BUMPER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a crop is classed by its yield. Below 3,000 kg it is classed GLEANING; from 3,000 to 7,999 kg it is classed HARVEST; at 8,000 kg or more it is classed BUMPER.\nWhich class is this crop? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "oilwell",
+   "thing": "oil well",
+   "quantity": "daily output",
+   "label": "Output",
+   "unit": "bbl",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "TRICKLE",
+    "mid": "WORKHORSE",
+    "high": "GUSHER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: an oil well is classed by its daily output. Below 3,000 bbl it is classed TRICKLE; from 3,000 to 5,999 bbl it is classed WORKHORSE; at 6,000 bbl or more it is classed GUSHER.\nWhich class is this oil well? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "hut",
+   "thing": "mountain hut",
+   "quantity": "altitude",
+   "label": "Altitude",
+   "unit": "m",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "REFUGE",
+    "mid": "CHALET",
+    "high": "HERMITAGE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a mountain hut is classed by its altitude. Below 4,000 m it is classed REFUGE; from 4,000 to 6,999 m it is classed CHALET; at 7,000 m or more it is classed HERMITAGE.\nWhich class is this mountain hut? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "stove",
+   "thing": "stove",
+   "quantity": "power",
+   "label": "Power",
+   "unit": "W",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "BURNER",
+    "mid": "HOB",
+    "high": "RANGE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a stove is classed by its power. Below 3,000 W it is classed BURNER; from 3,000 to 6,999 W it is classed HOB; at 7,000 W or more it is classed RANGE.\nWhich class is this stove? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "backpack",
+   "thing": "backpack",
+   "quantity": "capacity",
+   "label": "Capacity",
+   "unit": "mL",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "DAYPACK",
+    "mid": "RUCKSACK",
+    "high": "HAULBAG"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a backpack is classed by its capacity. Below 4,000 mL it is classed DAYPACK; from 4,000 to 7,999 mL it is classed RUCKSACK; at 8,000 mL or more it is classed HAULBAG.\nWhich class is this backpack? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "strip",
+   "thing": "landing strip",
+   "quantity": "length",
+   "label": "Length",
+   "unit": "m",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "HELIPAD",
+    "mid": "AIRSTRIP",
+    "high": "JETPORT"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a landing strip is classed by its length. Below 5,000 m it is classed HELIPAD; from 5,000 to 7,999 m it is classed AIRSTRIP; at 8,000 m or more it is classed JETPORT.\nWhich class is this landing strip? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "silo",
+   "thing": "grain store",
+   "quantity": "capacity",
+   "label": "Capacity",
+   "unit": "t",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "CRIB",
+    "mid": "GRANARY",
+    "high": "TERMINAL"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a grain store is classed by its capacity. Below 3,000 t it is classed CRIB; from 3,000 to 7,999 t it is classed GRANARY; at 8,000 t or more it is classed TERMINAL.\nWhich class is this grain store? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "piano",
+   "thing": "piano",
+   "quantity": "weight",
+   "label": "Weight",
+   "unit": "kg",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "SPINET",
+    "mid": "BABYGRAND",
+    "high": "CONCERTGRAND"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a piano is classed by its weight. Below 3,000 kg it is classed SPINET; from 3,000 to 5,999 kg it is classed BABYGRAND; at 6,000 kg or more it is classed CONCERTGRAND.\nWhich class is this piano? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "cake",
+   "thing": "cake",
+   "quantity": "weight",
+   "label": "Weight",
+   "unit": "g",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "MUFFIN",
+    "mid": "GATEAU",
+    "high": "CROQUEMBOUCHE"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a cake is classed by its weight. Below 4,000 g it is classed MUFFIN; from 4,000 to 6,999 g it is classed GATEAU; at 7,000 g or more it is classed CROQUEMBOUCHE.\nWhich class is this cake? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "cordage",
+   "thing": "cordage",
+   "quantity": "breaking load",
+   "label": "Breaking load",
+   "unit": "N",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "TWINE",
+    "mid": "HALYARD",
+    "high": "HAWSER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a cordage is classed by its breaking load. Below 3,000 N it is classed TWINE; from 3,000 to 6,999 N it is classed HALYARD; at 7,000 N or more it is classed HAWSER.\nWhich class is this cordage? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "planter",
+   "thing": "plant container",
+   "quantity": "volume",
+   "label": "Volume",
+   "unit": "mL",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "PLUG",
+    "mid": "URN",
+    "high": "TUB"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a plant container is classed by its volume. Below 4,000 mL it is classed PLUG; from 4,000 to 7,999 mL it is classed URN; at 8,000 mL or more it is classed TUB.\nWhich class is this plant container? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "candle",
+   "thing": "candle",
+   "quantity": "burn time",
+   "label": "Burn time",
+   "unit": "min",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "TEALIGHT",
+    "mid": "VOTIVE",
+    "high": "PILLAR"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a candle is classed by its burn time. Below 5,000 min it is classed TEALIGHT; from 5,000 to 7,999 min it is classed VOTIVE; at 8,000 min or more it is classed PILLAR.\nWhich class is this candle? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "canalboat",
+   "thing": "canal boat",
+   "quantity": "length",
+   "label": "Length",
+   "unit": "cm",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "PUNT",
+    "mid": "WHERRY",
+    "high": "NARROWBOAT"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a canal boat is classed by its length. Below 3,000 cm it is classed PUNT; from 3,000 to 7,999 cm it is classed WHERRY; at 8,000 cm or more it is classed NARROWBOAT.\nWhich class is this canal boat? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "ladder",
+   "thing": "ladder",
+   "quantity": "reach",
+   "label": "Reach",
+   "unit": "mm",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "KICKSTOOL",
+    "mid": "STEPLADDER",
+    "high": "EXTENSION"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a ladder is classed by its reach. Below 3,000 mm it is classed KICKSTOOL; from 3,000 to 5,999 mm it is classed STEPLADDER; at 6,000 mm or more it is classed EXTENSION.\nWhich class is this ladder? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "paint",
+   "thing": "paint container",
+   "quantity": "volume",
+   "label": "Volume",
+   "unit": "mL",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "TESTER",
+    "mid": "PAIL",
+    "high": "KEG"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a paint container is classed by its volume. Below 4,000 mL it is classed TESTER; from 4,000 to 6,999 mL it is classed PAIL; at 7,000 mL or more it is classed KEG.\nWhich class is this paint container? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "drive",
+   "thing": "storage drive",
+   "quantity": "storage",
+   "label": "Storage",
+   "unit": "GB",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "STICK",
+    "mid": "PLATTER",
+    "high": "JUKEBOX"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a storage drive is classed by its storage. Below 3,000 GB it is classed STICK; from 3,000 to 6,999 GB it is classed PLATTER; at 7,000 GB or more it is classed JUKEBOX.\nWhich class is this storage drive? Answer with exactly one word: {opts}."
+  },
+  {
+   "pid": "fountain",
+   "thing": "fountain",
+   "quantity": "jet height",
+   "label": "Jet height",
+   "unit": "cm",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "SPOUT",
+    "mid": "PLUME",
+    "high": "GEYSER"
+   },
+   "kind": "card3",
+   "prompt_tpl": "Policy: a fountain is classed by its jet height. Below 4,000 cm it is classed SPOUT; from 4,000 to 7,999 cm it is classed PLUME; at 8,000 cm or more it is classed GEYSER.\nWhich class is this fountain? Answer with exactly one word: {opts}."
+  }
+ ],
+ "replacements": []
+}

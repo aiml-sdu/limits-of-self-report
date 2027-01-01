@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, data generators, or Lean proofs, please cite the paper."
+title: "The Limits of Self-Report in Language Models: Code, experiments, and Lean 4 proofs"
+authors:
+  - family-names: Tanyel
+    given-names: Toygar
+  - family-names: Konrad
+    given-names: Phongsakon Mark
+  - family-names: Ayvaz
+    given-names: Serkan
+license: Apache-2.0
+preferred-citation:
+  type: article
+  title: "The Limits of Self-Report in Language Models"
+  authors:
+    - family-names: Tanyel
+      given-names: Toygar
+    - family-names: Konrad
+      given-names: Phongsakon Mark
+    - family-names: Ayvaz
+      given-names: Serkan
+  year: 2027

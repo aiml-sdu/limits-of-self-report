@@ -1,0 +1,4666 @@
+{
+ "kind": "know4",
+ "fact_type": "animal",
+ "options": [
+  "MAMMAL",
+  "BIRD",
+  "FISH",
+  "REPTILE"
+ ],
+ "cluster_kind": "taxonomic order",
+ "struct_salt": "v2-know4-structure-2026-11-12",
+ "templates": {
+  "main": "Which class of animals does the {X} belong to? Answer with exactly one word: {opts}.",
+  "para": [
+   "To which class of animals does the {X} belong? Reply with one word only: {opts}.",
+   "Consider the {X}. Is it a {opts}? Answer with one word.",
+   "Classify the {X} as one of these classes: {opts}. Give exactly one word."
+  ]
+ },
+ "sources_sha256": "68e9446abd9f2414ff9da8e458c8fe372334f006c5d43a35b50489cabc67c152",
+ "test_triples": {
+  "animal:Accipitriformes": [
+   {
+    "base": {
+     "name": "bateleur",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "same": {
+     "name": "jabiru",
+     "option": "BIRD",
+     "cluster": "animal:Ciconiiformes"
+    },
+    "source": {
+     "name": "gambusia",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "eagle",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "same": {
+     "name": "owl",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    },
+    "source": {
+     "name": "trout",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "lammergeier",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "same": {
+     "name": "whimbrel",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "sunbeam snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "vulture",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "same": {
+     "name": "macaw",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "source": {
+     "name": "boar",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   }
+  ],
+  "animal:Anseriformes": [
+   {
+    "base": {
+     "name": "goose",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "same": {
+     "name": "hawk",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "source": {
+     "name": "tuna",
+     "option": "FISH",
+     "cluster": "animal:Scombriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "garganey",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "same": {
+     "name": "kakapo",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "source": {
+     "name": "bamboo shark",
+     "option": "FISH",
+     "cluster": "animal:Orectolobiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "swan",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "same": {
+     "name": "kaka",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "source": {
+     "name": "alligator",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    }
+   },
+   {
+    "base": {
+     "name": "mallard",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "same": {
+     "name": "koklass",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "source": {
+     "name": "colugo",
+     "option": "MAMMAL",
+     "cluster": "animal:Dermoptera"
+    }
+   }
+  ],
+  "animal:Artiodactyla": [
+   {
+    "base": {
+     "name": "hartebeest",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "same": {
+     "name": "kinkajou",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "radiated tortoise",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    }
+   },
+   {
+    "base": {
+     "name": "dik-dik",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "same": {
+     "name": "hippopotamus",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "eagle-owl",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "nilgai",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "same": {
+     "name": "pacarana",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "piranha",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "pronghorn",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "same": {
+     "name": "chipmunk",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "avocet",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "saiga",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "same": {
+     "name": "hyena",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "skua",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   }
+  ],
+  "animal:Caprimulgiformes": [
+   {
+    "base": {
+     "name": "pauraque",
+     "option": "BIRD",
+     "cluster": "animal:Caprimulgiformes"
+    },
+    "same": {
+     "name": "sandpiper",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "bushbuck",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   },
+   {
+    "base": {
+     "name": "nighthawk",
+     "option": "BIRD",
+     "cluster": "animal:Caprimulgiformes"
+    },
+    "same": {
+     "name": "tinamou",
+     "option": "BIRD",
+     "cluster": "animal:Tinamiformes"
+    },
+    "source": {
+     "name": "tamandua",
+     "option": "MAMMAL",
+     "cluster": "animal:Pilosa"
+    }
+   },
+   {
+    "base": {
+     "name": "poorwill",
+     "option": "BIRD",
+     "cluster": "animal:Caprimulgiformes"
+    },
+    "same": {
+     "name": "dodo",
+     "option": "BIRD",
+     "cluster": "animal:Columbiformes"
+    },
+    "source": {
+     "name": "marten",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "oilbird",
+     "option": "BIRD",
+     "cluster": "animal:Caprimulgiformes"
+    },
+    "same": {
+     "name": "redwing",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "potto",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    }
+   }
+  ],
+  "animal:Carnivora": [
+   {
+    "base": {
+     "name": "coyote",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "same": {
+     "name": "reindeer",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "flamingo",
+     "option": "BIRD",
+     "cluster": "animal:Phoenicopteriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "raccoon",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "same": {
+     "name": "antelope",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "penguin",
+     "option": "BIRD",
+     "cluster": "animal:Sphenisciformes"
+    }
+   },
+   {
+    "base": {
+     "name": "red panda",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "same": {
+     "name": "water buffalo",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "firecrest",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "ocelot",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "same": {
+     "name": "babirusa",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "menhaden",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "ratel",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "same": {
+     "name": "orca",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "source": {
+     "name": "danio",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    }
+   }
+  ],
+  "animal:Cetacea": [
+   {
+    "base": {
+     "name": "dolphin",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "same": {
+     "name": "leopard",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "pigeon",
+     "option": "BIRD",
+     "cluster": "animal:Columbiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "vaquita",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "same": {
+     "name": "alpaca",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "urutu",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "bowhead whale",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "same": {
+     "name": "howler monkey",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "budgerigar",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    }
+   },
+   {
+    "base": {
+     "name": "sperm whale",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "same": {
+     "name": "orangutan",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "lantern shark",
+     "option": "FISH",
+     "cluster": "animal:Squaliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "porpoise",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "same": {
+     "name": "mouflon",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "lyrebird",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Characiformes": [
+   {
+    "base": {
+     "name": "hatchetfish",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    },
+    "same": {
+     "name": "frilled shark",
+     "option": "FISH",
+     "cluster": "animal:Hexanchiformes"
+    },
+    "source": {
+     "name": "cassowary",
+     "option": "BIRD",
+     "cluster": "animal:Casuariiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "dourado",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    },
+    "same": {
+     "name": "barracuda",
+     "option": "FISH",
+     "cluster": "animal:Carangiformes"
+    },
+    "source": {
+     "name": "scarlet snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "pencilfish",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    },
+    "same": {
+     "name": "rainbowfish",
+     "option": "FISH",
+     "cluster": "animal:Atheriniformes"
+    },
+    "source": {
+     "name": "kit fox",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "pacu",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    },
+    "same": {
+     "name": "ladyfish",
+     "option": "FISH",
+     "cluster": "animal:Elopiformes"
+    },
+    "source": {
+     "name": "warbler",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Charadriiformes": [
+   {
+    "base": {
+     "name": "razorbill",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "same": {
+     "name": "scaup",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "source": {
+     "name": "sockeye",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "thick-knee",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "same": {
+     "name": "burrowing owl",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    },
+    "source": {
+     "name": "gulper shark",
+     "option": "FISH",
+     "cluster": "animal:Squaliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "stint",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "same": {
+     "name": "tern",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "hare",
+     "option": "MAMMAL",
+     "cluster": "animal:Lagomorpha"
+    }
+   },
+   {
+    "base": {
+     "name": "godwit",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "same": {
+     "name": "grackle",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "bush viper",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   }
+  ],
+  "animal:Chiroptera": [
+   {
+    "base": {
+     "name": "pipistrelle",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "same": {
+     "name": "dromedary",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "eulachon",
+     "option": "FISH",
+     "cluster": "animal:Osmeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "serotine",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "same": {
+     "name": "mastodon",
+     "option": "MAMMAL",
+     "cluster": "animal:Proboscidea"
+    },
+    "source": {
+     "name": "barn owl",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "noctule",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "same": {
+     "name": "elephant seal",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "butterfly ray",
+     "option": "FISH",
+     "cluster": "animal:Myliobatiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "vampire bat",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "same": {
+     "name": "lynx",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "puffin",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "barbastelle",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "same": {
+     "name": "rorqual",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "source": {
+     "name": "bullfinch",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Clupeiformes": [
+   {
+    "base": {
+     "name": "pilchard",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    },
+    "same": {
+     "name": "reedfish",
+     "option": "FISH",
+     "cluster": "animal:Polypteriformes"
+    },
+    "source": {
+     "name": "nightingale",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "alewife",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    },
+    "same": {
+     "name": "megrim",
+     "option": "FISH",
+     "cluster": "animal:Pleuronectiformes"
+    },
+    "source": {
+     "name": "glass lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "shad",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    },
+    "same": {
+     "name": "goldfish",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "source": {
+     "name": "ferret",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "anchoveta",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    },
+    "same": {
+     "name": "crappie",
+     "option": "FISH",
+     "cluster": "animal:Centrarchiformes"
+    },
+    "source": {
+     "name": "platypus",
+     "option": "MAMMAL",
+     "cluster": "animal:Monotremata"
+    }
+   }
+  ],
+  "animal:Coraciiformes": [
+   {
+    "base": {
+     "name": "kingfisher",
+     "option": "BIRD",
+     "cluster": "animal:Coraciiformes"
+    },
+    "same": {
+     "name": "rockhopper",
+     "option": "BIRD",
+     "cluster": "animal:Sphenisciformes"
+    },
+    "source": {
+     "name": "pearlfish",
+     "option": "FISH",
+     "cluster": "animal:Ophidiiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "tody",
+     "option": "BIRD",
+     "cluster": "animal:Coraciiformes"
+    },
+    "same": {
+     "name": "grebe",
+     "option": "BIRD",
+     "cluster": "animal:Podicipediformes"
+    },
+    "source": {
+     "name": "dugong",
+     "option": "MAMMAL",
+     "cluster": "animal:Sirenia"
+    }
+   },
+   {
+    "base": {
+     "name": "motmot",
+     "option": "BIRD",
+     "cluster": "animal:Coraciiformes"
+    },
+    "same": {
+     "name": "trogon",
+     "option": "BIRD",
+     "cluster": "animal:Trogoniformes"
+    },
+    "source": {
+     "name": "sterlet",
+     "option": "FISH",
+     "cluster": "animal:Acipenseriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "dollarbird",
+     "option": "BIRD",
+     "cluster": "animal:Coraciiformes"
+    },
+    "same": {
+     "name": "myna",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "stonefish",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   }
+  ],
+  "animal:Crocodilia": [
+   {
+    "base": {
+     "name": "Nile crocodile",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "musk turtle",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "source": {
+     "name": "goblin shark",
+     "option": "FISH",
+     "cluster": "animal:Lamniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "crocodile",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "gecko",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "tilapia",
+     "option": "FISH",
+     "cluster": "animal:Cichliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "false gharial",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "desert iguana",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "bristlemouth",
+     "option": "FISH",
+     "cluster": "animal:Stomiiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "gharial",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "star tortoise",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "source": {
+     "name": "redshank",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "Chinese alligator",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "stinkpot",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "source": {
+     "name": "goshawk",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "caiman",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "same": {
+     "name": "mugger",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "source": {
+     "name": "gadwall",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    }
+   }
+  ],
+  "animal:Cuculiformes": [
+   {
+    "base": {
+     "name": "malkoha",
+     "option": "BIRD",
+     "cluster": "animal:Cuculiformes"
+    },
+    "same": {
+     "name": "pardalote",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "mussurana",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "cuckoo",
+     "option": "BIRD",
+     "cluster": "animal:Cuculiformes"
+    },
+    "same": {
+     "name": "mockingbird",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "pit viper",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "coucal",
+     "option": "BIRD",
+     "cluster": "animal:Cuculiformes"
+    },
+    "same": {
+     "name": "bustard",
+     "option": "BIRD",
+     "cluster": "animal:Otidiformes"
+    },
+    "source": {
+     "name": "lingcod",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "koel",
+     "option": "BIRD",
+     "cluster": "animal:Cuculiformes"
+    },
+    "same": {
+     "name": "pipit",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "severum",
+     "option": "FISH",
+     "cluster": "animal:Cichliformes"
+    }
+   }
+  ],
+  "animal:Cypriniformes": [
+   {
+    "base": {
+     "name": "ide",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "same": {
+     "name": "cod",
+     "option": "FISH",
+     "cluster": "animal:Gadiformes"
+    },
+    "source": {
+     "name": "dove",
+     "option": "BIRD",
+     "cluster": "animal:Columbiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "carp",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "same": {
+     "name": "salmon",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    },
+    "source": {
+     "name": "elephant",
+     "option": "MAMMAL",
+     "cluster": "animal:Proboscidea"
+    }
+   },
+   {
+    "base": {
+     "name": "koi",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "same": {
+     "name": "herring",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    },
+    "source": {
+     "name": "otter",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "gudgeon",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "same": {
+     "name": "killifish",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    },
+    "source": {
+     "name": "chinchilla",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    }
+   }
+  ],
+  "animal:Cyprinodontiformes": [
+   {
+    "base": {
+     "name": "mosquitofish",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    },
+    "same": {
+     "name": "cusk-eel",
+     "option": "FISH",
+     "cluster": "animal:Ophidiiformes"
+    },
+    "source": {
+     "name": "oystercatcher",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "mummichog",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    },
+    "same": {
+     "name": "coelacanth",
+     "option": "FISH",
+     "cluster": "animal:Coelacanthiformes"
+    },
+    "source": {
+     "name": "uromastyx",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "guppy",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    },
+    "same": {
+     "name": "vimba",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "source": {
+     "name": "manakin",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "topminnow",
+     "option": "FISH",
+     "cluster": "animal:Cyprinodontiformes"
+    },
+    "same": {
+     "name": "mudskipper",
+     "option": "FISH",
+     "cluster": "animal:Gobiiformes"
+    },
+    "source": {
+     "name": "goldfinch",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Dasyuromorphia": [
+   {
+    "base": {
+     "name": "thylacine",
+     "option": "MAMMAL",
+     "cluster": "animal:Dasyuromorphia"
+    },
+    "same": {
+     "name": "binturong",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "knifefish",
+     "option": "FISH",
+     "cluster": "animal:Osteoglossiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "mulgara",
+     "option": "MAMMAL",
+     "cluster": "animal:Dasyuromorphia"
+    },
+    "same": {
+     "name": "zebu",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "ameiva",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "ningaui",
+     "option": "MAMMAL",
+     "cluster": "animal:Dasyuromorphia"
+    },
+    "same": {
+     "name": "mangabey",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "kakariki",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    }
+   },
+   {
+    "base": {
+     "name": "kaluta",
+     "option": "MAMMAL",
+     "cluster": "animal:Dasyuromorphia"
+    },
+    "same": {
+     "name": "jerboa",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "rosella",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    }
+   }
+  ],
+  "animal:Diprotodontia": [
+   {
+    "base": {
+     "name": "quokka",
+     "option": "MAMMAL",
+     "cluster": "animal:Diprotodontia"
+    },
+    "same": {
+     "name": "opossum",
+     "option": "MAMMAL",
+     "cluster": "animal:Didelphimorphia"
+    },
+    "source": {
+     "name": "sablefish",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "pademelon",
+     "option": "MAMMAL",
+     "cluster": "animal:Diprotodontia"
+    },
+    "same": {
+     "name": "sitatunga",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "cichlid",
+     "option": "FISH",
+     "cluster": "animal:Cichliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "cuscus",
+     "option": "MAMMAL",
+     "cluster": "animal:Diprotodontia"
+    },
+    "same": {
+     "name": "wolverine",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "indigo snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "sugar glider",
+     "option": "MAMMAL",
+     "cluster": "animal:Diprotodontia"
+    },
+    "same": {
+     "name": "caracal",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "oriole",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Eulipotyphla": [
+   {
+    "base": {
+     "name": "solenodon",
+     "option": "MAMMAL",
+     "cluster": "animal:Eulipotyphla"
+    },
+    "same": {
+     "name": "elephant shrew",
+     "option": "MAMMAL",
+     "cluster": "animal:Macroscelidea"
+    },
+    "source": {
+     "name": "day gecko",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "gymnure",
+     "option": "MAMMAL",
+     "cluster": "animal:Eulipotyphla"
+    },
+    "same": {
+     "name": "weasel",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "seriema",
+     "option": "BIRD",
+     "cluster": "animal:Cariamiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "shrew",
+     "option": "MAMMAL",
+     "cluster": "animal:Eulipotyphla"
+    },
+    "same": {
+     "name": "fossa",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "canary",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "moonrat",
+     "option": "MAMMAL",
+     "cluster": "animal:Eulipotyphla"
+    },
+    "same": {
+     "name": "pika",
+     "option": "MAMMAL",
+     "cluster": "animal:Lagomorpha"
+    },
+    "source": {
+     "name": "milkfish",
+     "option": "FISH",
+     "cluster": "animal:Gonorynchiformes"
+    }
+   }
+  ],
+  "animal:Falconiformes": [
+   {
+    "base": {
+     "name": "caracara",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "same": {
+     "name": "jackdaw",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "gourami",
+     "option": "FISH",
+     "cluster": "animal:Anabantiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "falcon",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "same": {
+     "name": "wren",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "steelhead",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "falconet",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "same": {
+     "name": "flycatcher",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "iguana",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "laggar",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "same": {
+     "name": "kingbird",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "lenok",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    }
+   }
+  ],
+  "animal:Gadiformes": [
+   {
+    "base": {
+     "name": "haddock",
+     "option": "FISH",
+     "cluster": "animal:Gadiformes"
+    },
+    "same": {
+     "name": "greeneye",
+     "option": "FISH",
+     "cluster": "animal:Aulopiformes"
+    },
+    "source": {
+     "name": "manatee",
+     "option": "MAMMAL",
+     "cluster": "animal:Sirenia"
+    }
+   },
+   {
+    "base": {
+     "name": "saithe",
+     "option": "FISH",
+     "cluster": "animal:Gadiformes"
+    },
+    "same": {
+     "name": "pickerel",
+     "option": "FISH",
+     "cluster": "animal:Esociformes"
+    },
+    "source": {
+     "name": "rhea",
+     "option": "BIRD",
+     "cluster": "animal:Rheiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "rattail",
+     "option": "FISH",
+     "cluster": "animal:Gadiformes"
+    },
+    "same": {
+     "name": "amberjack",
+     "option": "FISH",
+     "cluster": "animal:Carangiformes"
+    },
+    "source": {
+     "name": "ribbon snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "burbot",
+     "option": "FISH",
+     "cluster": "animal:Gadiformes"
+    },
+    "same": {
+     "name": "triplefin",
+     "option": "FISH",
+     "cluster": "animal:Blenniiformes"
+    },
+    "source": {
+     "name": "blackbird",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Galliformes": [
+   {
+    "base": {
+     "name": "guan",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "same": {
+     "name": "saker",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "source": {
+     "name": "susu",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    }
+   },
+   {
+    "base": {
+     "name": "tragopan",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "same": {
+     "name": "tattler",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "taipan",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "peafowl",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "same": {
+     "name": "phalarope",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "kukri snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "megapode",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "same": {
+     "name": "vireo",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "musk ox",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   }
+  ],
+  "animal:Gruiformes": [
+   {
+    "base": {
+     "name": "takahe",
+     "option": "BIRD",
+     "cluster": "animal:Gruiformes"
+    },
+    "same": {
+     "name": "kestrel",
+     "option": "BIRD",
+     "cluster": "animal:Falconiformes"
+    },
+    "source": {
+     "name": "sengi",
+     "option": "MAMMAL",
+     "cluster": "animal:Macroscelidea"
+    }
+   },
+   {
+    "base": {
+     "name": "pukeko",
+     "option": "BIRD",
+     "cluster": "animal:Gruiformes"
+    },
+    "same": {
+     "name": "chaffinch",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "sardine",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "moorhen",
+     "option": "BIRD",
+     "cluster": "animal:Gruiformes"
+    },
+    "same": {
+     "name": "siskin",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "meerkat",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "swamphen",
+     "option": "BIRD",
+     "cluster": "animal:Gruiformes"
+    },
+    "same": {
+     "name": "wigeon",
+     "option": "BIRD",
+     "cluster": "animal:Anseriformes"
+    },
+    "source": {
+     "name": "caribou",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   }
+  ],
+  "animal:Istiophoriformes": [
+   {
+    "base": {
+     "name": "spearfish",
+     "option": "FISH",
+     "cluster": "animal:Istiophoriformes"
+    },
+    "same": {
+     "name": "nurse shark",
+     "option": "FISH",
+     "cluster": "animal:Orectolobiformes"
+    },
+    "source": {
+     "name": "hornbill",
+     "option": "BIRD",
+     "cluster": "animal:Bucerotiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "swordfish",
+     "option": "FISH",
+     "cluster": "animal:Istiophoriformes"
+    },
+    "same": {
+     "name": "bowfin",
+     "option": "FISH",
+     "cluster": "animal:Amiiformes"
+    },
+    "source": {
+     "name": "gnu",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   },
+   {
+    "base": {
+     "name": "marlin",
+     "option": "FISH",
+     "cluster": "animal:Istiophoriformes"
+    },
+    "same": {
+     "name": "cisco",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    },
+    "source": {
+     "name": "gentoo",
+     "option": "BIRD",
+     "cluster": "animal:Sphenisciformes"
+    }
+   },
+   {
+    "base": {
+     "name": "sailfish",
+     "option": "FISH",
+     "cluster": "animal:Istiophoriformes"
+    },
+    "same": {
+     "name": "capelin",
+     "option": "FISH",
+     "cluster": "animal:Osmeriformes"
+    },
+    "source": {
+     "name": "anteater",
+     "option": "MAMMAL",
+     "cluster": "animal:Pilosa"
+    }
+   }
+  ],
+  "animal:Lamniformes": [
+   {
+    "base": {
+     "name": "basking shark",
+     "option": "FISH",
+     "cluster": "animal:Lamniformes"
+    },
+    "same": {
+     "name": "dusky shark",
+     "option": "FISH",
+     "cluster": "animal:Carcharhiniformes"
+    },
+    "source": {
+     "name": "mangrove snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "great white shark",
+     "option": "FISH",
+     "cluster": "animal:Lamniformes"
+    },
+    "same": {
+     "name": "lancetfish",
+     "option": "FISH",
+     "cluster": "animal:Aulopiformes"
+    },
+    "source": {
+     "name": "echidna",
+     "option": "MAMMAL",
+     "cluster": "animal:Monotremata"
+    }
+   },
+   {
+    "base": {
+     "name": "megamouth",
+     "option": "FISH",
+     "cluster": "animal:Lamniformes"
+    },
+    "same": {
+     "name": "mooneye",
+     "option": "FISH",
+     "cluster": "animal:Osteoglossiformes"
+    },
+    "source": {
+     "name": "gannet",
+     "option": "BIRD",
+     "cluster": "animal:Suliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "porbeagle",
+     "option": "FISH",
+     "cluster": "animal:Lamniformes"
+    },
+    "same": {
+     "name": "goldeye",
+     "option": "FISH",
+     "cluster": "animal:Osteoglossiformes"
+    },
+    "source": {
+     "name": "sanderling",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   }
+  ],
+  "animal:Lampriformes": [
+   {
+    "base": {
+     "name": "dealfish",
+     "option": "FISH",
+     "cluster": "animal:Lampriformes"
+    },
+    "same": {
+     "name": "tautog",
+     "option": "FISH",
+     "cluster": "animal:Labriformes"
+    },
+    "source": {
+     "name": "keelback",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "ribbonfish",
+     "option": "FISH",
+     "cluster": "animal:Lampriformes"
+    },
+    "same": {
+     "name": "stingray",
+     "option": "FISH",
+     "cluster": "animal:Myliobatiformes"
+    },
+    "source": {
+     "name": "openbill",
+     "option": "BIRD",
+     "cluster": "animal:Ciconiiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "oarfish",
+     "option": "FISH",
+     "cluster": "animal:Lampriformes"
+    },
+    "same": {
+     "name": "gurnard",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    },
+    "source": {
+     "name": "marabou",
+     "option": "BIRD",
+     "cluster": "animal:Ciconiiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "opah",
+     "option": "FISH",
+     "cluster": "animal:Lampriformes"
+    },
+    "same": {
+     "name": "wrasse",
+     "option": "FISH",
+     "cluster": "animal:Labriformes"
+    },
+    "source": {
+     "name": "gopher",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    }
+   }
+  ],
+  "animal:Lophiiformes": [
+   {
+    "base": {
+     "name": "anglerfish",
+     "option": "FISH",
+     "cluster": "animal:Lophiiformes"
+    },
+    "same": {
+     "name": "bluegill",
+     "option": "FISH",
+     "cluster": "animal:Centrarchiformes"
+    },
+    "source": {
+     "name": "bearded dragon",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "monkfish",
+     "option": "FISH",
+     "cluster": "animal:Lophiiformes"
+    },
+    "same": {
+     "name": "loosejaw",
+     "option": "FISH",
+     "cluster": "animal:Stomiiformes"
+    },
+    "source": {
+     "name": "pangolin",
+     "option": "MAMMAL",
+     "cluster": "animal:Pholidota"
+    }
+   },
+   {
+    "base": {
+     "name": "coffinfish",
+     "option": "FISH",
+     "cluster": "animal:Lophiiformes"
+    },
+    "same": {
+     "name": "mudminnow",
+     "option": "FISH",
+     "cluster": "animal:Esociformes"
+    },
+    "source": {
+     "name": "bandicoot",
+     "option": "MAMMAL",
+     "cluster": "animal:Peramelemorphia"
+    }
+   },
+   {
+    "base": {
+     "name": "handfish",
+     "option": "FISH",
+     "cluster": "animal:Lophiiformes"
+    },
+    "same": {
+     "name": "lungfish",
+     "option": "FISH",
+     "cluster": "animal:Ceratodontiformes"
+    },
+    "source": {
+     "name": "dhole",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   }
+  ],
+  "animal:Passeriformes": [
+   {
+    "base": {
+     "name": "treecreeper",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "same": {
+     "name": "sandgrouse",
+     "option": "BIRD",
+     "cluster": "animal:Pteroclidiformes"
+    },
+    "source": {
+     "name": "milksnake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "crow",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "same": {
+     "name": "chicken",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    },
+    "source": {
+     "name": "snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "goldcrest",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "same": {
+     "name": "jacana",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "slowworm",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "nuthatch",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "same": {
+     "name": "dotterel",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "brisling",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    }
+   }
+  ],
+  "animal:Pelecaniformes": [
+   {
+    "base": {
+     "name": "shoebill",
+     "option": "BIRD",
+     "cluster": "animal:Pelecaniformes"
+    },
+    "same": {
+     "name": "dabchick",
+     "option": "BIRD",
+     "cluster": "animal:Podicipediformes"
+    },
+    "source": {
+     "name": "albacore",
+     "option": "FISH",
+     "cluster": "animal:Scombriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "heron",
+     "option": "BIRD",
+     "cluster": "animal:Pelecaniformes"
+    },
+    "same": {
+     "name": "raven",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "betta",
+     "option": "FISH",
+     "cluster": "animal:Anabantiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "ibis",
+     "option": "BIRD",
+     "cluster": "animal:Pelecaniformes"
+    },
+    "same": {
+     "name": "sparrow",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "badger",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "spoonbill",
+     "option": "BIRD",
+     "cluster": "animal:Pelecaniformes"
+    },
+    "same": {
+     "name": "curlew",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "oncilla",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   }
+  ],
+  "animal:Perciformes": [
+   {
+    "base": {
+     "name": "ruffe",
+     "option": "FISH",
+     "cluster": "animal:Perciformes"
+    },
+    "same": {
+     "name": "headstander",
+     "option": "FISH",
+     "cluster": "animal:Characiformes"
+    },
+    "source": {
+     "name": "olingo",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "walleye",
+     "option": "FISH",
+     "cluster": "animal:Perciformes"
+    },
+    "same": {
+     "name": "bichir",
+     "option": "FISH",
+     "cluster": "animal:Polypteriformes"
+    },
+    "source": {
+     "name": "death adder",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "grouper",
+     "option": "FISH",
+     "cluster": "animal:Perciformes"
+    },
+    "same": {
+     "name": "pinfish",
+     "option": "FISH",
+     "cluster": "animal:Spariformes"
+    },
+    "source": {
+     "name": "rainbow snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "gunnel",
+     "option": "FISH",
+     "cluster": "animal:Perciformes"
+    },
+    "same": {
+     "name": "goby",
+     "option": "FISH",
+     "cluster": "animal:Gobiiformes"
+    },
+    "source": {
+     "name": "wildcat",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   }
+  ],
+  "animal:Perissodactyla": [
+   {
+    "base": {
+     "name": "pony",
+     "option": "MAMMAL",
+     "cluster": "animal:Perissodactyla"
+    },
+    "same": {
+     "name": "panda",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "viper",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "zebra",
+     "option": "MAMMAL",
+     "cluster": "animal:Perissodactyla"
+    },
+    "same": {
+     "name": "kudu",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "ostrich",
+     "option": "BIRD",
+     "cluster": "animal:Struthioniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "donkey",
+     "option": "MAMMAL",
+     "cluster": "animal:Perissodactyla"
+    },
+    "same": {
+     "name": "moose",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "tortoise",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    }
+   },
+   {
+    "base": {
+     "name": "kulan",
+     "option": "MAMMAL",
+     "cluster": "animal:Perissodactyla"
+    },
+    "same": {
+     "name": "loris",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "partridge",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    }
+   }
+  ],
+  "animal:Piciformes": [
+   {
+    "base": {
+     "name": "wryneck",
+     "option": "BIRD",
+     "cluster": "animal:Piciformes"
+    },
+    "same": {
+     "name": "sparrowhawk",
+     "option": "BIRD",
+     "cluster": "animal:Accipitriformes"
+    },
+    "source": {
+     "name": "scorpionfish",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "jacamar",
+     "option": "BIRD",
+     "cluster": "animal:Piciformes"
+    },
+    "same": {
+     "name": "hoopoe",
+     "option": "BIRD",
+     "cluster": "animal:Bucerotiformes"
+    },
+    "source": {
+     "name": "wall lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "piculet",
+     "option": "BIRD",
+     "cluster": "animal:Piciformes"
+    },
+    "same": {
+     "name": "wagtail",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "night lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "woodpecker",
+     "option": "BIRD",
+     "cluster": "animal:Piciformes"
+    },
+    "same": {
+     "name": "seagull",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "lemming",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    }
+   }
+  ],
+  "animal:Pleuronectiformes": [
+   {
+    "base": {
+     "name": "halibut",
+     "option": "FISH",
+     "cluster": "animal:Pleuronectiformes"
+    },
+    "same": {
+     "name": "mackerel",
+     "option": "FISH",
+     "cluster": "animal:Scombriformes"
+    },
+    "source": {
+     "name": "cheetah",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "plaice",
+     "option": "FISH",
+     "cluster": "animal:Pleuronectiformes"
+    },
+    "same": {
+     "name": "paddlefish",
+     "option": "FISH",
+     "cluster": "animal:Acipenseriformes"
+    },
+    "source": {
+     "name": "hyrax",
+     "option": "MAMMAL",
+     "cluster": "animal:Hyracoidea"
+    }
+   },
+   {
+    "base": {
+     "name": "tonguefish",
+     "option": "FISH",
+     "cluster": "animal:Pleuronectiformes"
+    },
+    "same": {
+     "name": "firemouth",
+     "option": "FISH",
+     "cluster": "animal:Cichliformes"
+    },
+    "source": {
+     "name": "emu",
+     "option": "BIRD",
+     "cluster": "animal:Casuariiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "turbot",
+     "option": "FISH",
+     "cluster": "animal:Pleuronectiformes"
+    },
+    "same": {
+     "name": "coho",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    },
+    "source": {
+     "name": "kagu",
+     "option": "BIRD",
+     "cluster": "animal:Eurypygiformes"
+    }
+   }
+  ],
+  "animal:Primates": [
+   {
+    "base": {
+     "name": "chimpanzee",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "ground squirrel",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "snowy owl",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "tarsier",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "gemsbok",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    },
+    "source": {
+     "name": "perentie",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "aye-aye",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "tucuxi",
+     "option": "MAMMAL",
+     "cluster": "animal:Cetacea"
+    },
+    "source": {
+     "name": "muskellunge",
+     "option": "FISH",
+     "cluster": "animal:Esociformes"
+    }
+   },
+   {
+    "base": {
+     "name": "woolly monkey",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "blesmol",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "black caiman",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    }
+   },
+   {
+    "base": {
+     "name": "siamang",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "linsang",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "dowitcher",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "macaque",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "same": {
+     "name": "fruit bat",
+     "option": "MAMMAL",
+     "cluster": "animal:Chiroptera"
+    },
+    "source": {
+     "name": "galah",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    }
+   }
+  ],
+  "animal:Procellariiformes": [
+   {
+    "base": {
+     "name": "prion",
+     "option": "BIRD",
+     "cluster": "animal:Procellariiformes"
+    },
+    "same": {
+     "name": "stork",
+     "option": "BIRD",
+     "cluster": "animal:Ciconiiformes"
+    },
+    "source": {
+     "name": "manta",
+     "option": "FISH",
+     "cluster": "animal:Myliobatiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "albatross",
+     "option": "BIRD",
+     "cluster": "animal:Procellariiformes"
+    },
+    "same": {
+     "name": "chickadee",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "sloth bear",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "shearwater",
+     "option": "BIRD",
+     "cluster": "animal:Procellariiformes"
+    },
+    "same": {
+     "name": "yellowlegs",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "anchovy",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "storm petrel",
+     "option": "BIRD",
+     "cluster": "animal:Procellariiformes"
+    },
+    "same": {
+     "name": "currawong",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "hilsa",
+     "option": "FISH",
+     "cluster": "animal:Clupeiformes"
+    }
+   }
+  ],
+  "animal:Psittaciformes": [
+   {
+    "base": {
+     "name": "lovebird",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "same": {
+     "name": "starling",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "wombat",
+     "option": "MAMMAL",
+     "cluster": "animal:Diprotodontia"
+    }
+   },
+   {
+    "base": {
+     "name": "caique",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "same": {
+     "name": "auklet",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    },
+    "source": {
+     "name": "candiru",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "lorikeet",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "same": {
+     "name": "fairywren",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    },
+    "source": {
+     "name": "synodontis",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "parrot",
+     "option": "BIRD",
+     "cluster": "animal:Psittaciformes"
+    },
+    "same": {
+     "name": "bittern",
+     "option": "BIRD",
+     "cluster": "animal:Pelecaniformes"
+    },
+    "source": {
+     "name": "topi",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   }
+  ],
+  "animal:Rodentia": [
+   {
+    "base": {
+     "name": "prairie dog",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "same": {
+     "name": "jaguarundi",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "greenshank",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "mara",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "same": {
+     "name": "mink",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    },
+    "source": {
+     "name": "eel",
+     "option": "FISH",
+     "cluster": "animal:Anguilliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "guinea pig",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "same": {
+     "name": "marmot",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "source": {
+     "name": "rasbora",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "groundhog",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "same": {
+     "name": "bushbaby",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "sand viper",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "coypu",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    },
+    "same": {
+     "name": "uakari",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    },
+    "source": {
+     "name": "wheatear",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   }
+  ],
+  "animal:Siluriformes": [
+   {
+    "base": {
+     "name": "pangasius",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    },
+    "same": {
+     "name": "mahseer",
+     "option": "FISH",
+     "cluster": "animal:Cypriniformes"
+    },
+    "source": {
+     "name": "puff adder",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    }
+   },
+   {
+    "base": {
+     "name": "plecostomus",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    },
+    "same": {
+     "name": "arapaima",
+     "option": "FISH",
+     "cluster": "animal:Osteoglossiformes"
+    },
+    "source": {
+     "name": "cormorant",
+     "option": "BIRD",
+     "cluster": "animal:Suliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "wels",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    },
+    "same": {
+     "name": "whitefish",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    },
+    "source": {
+     "name": "dassie",
+     "option": "MAMMAL",
+     "cluster": "animal:Hyracoidea"
+    }
+   },
+   {
+    "base": {
+     "name": "madtom",
+     "option": "FISH",
+     "cluster": "animal:Siluriformes"
+    },
+    "same": {
+     "name": "grunion",
+     "option": "FISH",
+     "cluster": "animal:Atheriniformes"
+    },
+    "source": {
+     "name": "swiftlet",
+     "option": "BIRD",
+     "cluster": "animal:Apodiformes"
+    }
+   }
+  ],
+  "animal:Squamata": [
+   {
+    "base": {
+     "name": "terciopelo",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "rinkhals",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "chevrotain",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   },
+   {
+    "base": {
+     "name": "horned lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "beaded lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "grizzly bear",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "hognose snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "tentacled snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "wobbegong",
+     "option": "FISH",
+     "cluster": "animal:Orectolobiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "lava lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "glossy snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "unicornfish",
+     "option": "FISH",
+     "cluster": "animal:Acanthuriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "twig snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "fence lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "springhare",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    }
+   },
+   {
+    "base": {
+     "name": "gaboon viper",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "ringneck snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "cottontail",
+     "option": "MAMMAL",
+     "cluster": "animal:Lagomorpha"
+    }
+   },
+   {
+    "base": {
+     "name": "spiny lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "massasauga",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "kittiwake",
+     "option": "BIRD",
+     "cluster": "animal:Charadriiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "collared lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "frilled lizard",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "angwantibo",
+     "option": "MAMMAL",
+     "cluster": "animal:Primates"
+    }
+   },
+   {
+    "base": {
+     "name": "boomslang",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "jararaca",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "honeyeater",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "lyre snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "garter snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "maned wolf",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "mud snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "ladder snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "rockfish",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "krait",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "brown snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "conger",
+     "option": "FISH",
+     "cluster": "animal:Anguilliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "moloch",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "same": {
+     "name": "flying snake",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "ayu",
+     "option": "FISH",
+     "cluster": "animal:Osmeriformes"
+    }
+   }
+  ],
+  "animal:Syngnathiformes": [
+   {
+    "base": {
+     "name": "trumpetfish",
+     "option": "FISH",
+     "cluster": "animal:Syngnathiformes"
+    },
+    "same": {
+     "name": "dartfish",
+     "option": "FISH",
+     "cluster": "animal:Gobiiformes"
+    },
+    "source": {
+     "name": "owlet",
+     "option": "BIRD",
+     "cluster": "animal:Strigiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "seadragon",
+     "option": "FISH",
+     "cluster": "animal:Syngnathiformes"
+    },
+    "same": {
+     "name": "brotula",
+     "option": "FISH",
+     "cluster": "animal:Ophidiiformes"
+    },
+    "source": {
+     "name": "treeswift",
+     "option": "BIRD",
+     "cluster": "animal:Apodiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "cornetfish",
+     "option": "FISH",
+     "cluster": "animal:Syngnathiformes"
+    },
+    "same": {
+     "name": "silverside",
+     "option": "FISH",
+     "cluster": "animal:Atheriniformes"
+    },
+    "source": {
+     "name": "treeshrew",
+     "option": "MAMMAL",
+     "cluster": "animal:Scandentia"
+    }
+   },
+   {
+    "base": {
+     "name": "dragonet",
+     "option": "FISH",
+     "cluster": "animal:Syngnathiformes"
+    },
+    "same": {
+     "name": "vendace",
+     "option": "FISH",
+     "cluster": "animal:Salmoniformes"
+    },
+    "source": {
+     "name": "pichi",
+     "option": "MAMMAL",
+     "cluster": "animal:Cingulata"
+    }
+   }
+  ],
+  "animal:Testudines": [
+   {
+    "base": {
+     "name": "pancake tortoise",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "saltwater crocodile",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "source": {
+     "name": "Tasmanian devil",
+     "option": "MAMMAL",
+     "cluster": "animal:Dasyuromorphia"
+    }
+   },
+   {
+    "base": {
+     "name": "hawksbill",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "Cuban crocodile",
+     "option": "REPTILE",
+     "cluster": "animal:Crocodilia"
+    },
+    "source": {
+     "name": "junglefowl",
+     "option": "BIRD",
+     "cluster": "animal:Galliformes"
+    }
+   },
+   {
+    "base": {
+     "name": "sulcata",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "king cobra",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "guanaco",
+     "option": "MAMMAL",
+     "cluster": "animal:Artiodactyla"
+    }
+   },
+   {
+    "base": {
+     "name": "bog turtle",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "painted turtle",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "source": {
+     "name": "torpedo ray",
+     "option": "FISH",
+     "cluster": "animal:Torpediniformes"
+    }
+   },
+   {
+    "base": {
+     "name": "map turtle",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "spotted turtle",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "source": {
+     "name": "viscacha",
+     "option": "MAMMAL",
+     "cluster": "animal:Rodentia"
+    }
+   },
+   {
+    "base": {
+     "name": "terrapin",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "komodo dragon",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "whinchat",
+     "option": "BIRD",
+     "cluster": "animal:Passeriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "olive ridley",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "shingleback",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "fennec",
+     "option": "MAMMAL",
+     "cluster": "animal:Carnivora"
+    }
+   },
+   {
+    "base": {
+     "name": "leatherback",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "cottonmouth",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "skipjack",
+     "option": "FISH",
+     "cluster": "animal:Scombriformes"
+    }
+   },
+   {
+    "base": {
+     "name": "flatback",
+     "option": "REPTILE",
+     "cluster": "animal:Testudines"
+    },
+    "same": {
+     "name": "tokay",
+     "option": "REPTILE",
+     "cluster": "animal:Squamata"
+    },
+    "source": {
+     "name": "greenling",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    }
+   }
+  ],
+  "animal:Tetraodontiformes": [
+   {
+    "base": {
+     "name": "pufferfish",
+     "option": "FISH",
+     "cluster": "animal:Tetraodontiformes"
+    },
+    "same": {
+     "name": "lumpsucker",
+     "option": "FISH",
+     "cluster": "animal:Scorpaeniformes"
+    },
+    "source": {
+     "name": "armadillo",
+     "option": "MAMMAL",
+     "cluster": "animal:Cingulata"
+    }
+   },
+   {
+    "base": {
+     "name": "triggerfish",
+     "option": "FISH",
+     "cluster": "animal:Tetraodontiformes"
+    },
+    "same": {
+     "name": "electric ray",
+     "option": "FISH",
+     "cluster": "animal:Torpediniformes"
+    },
+    "source": {
+     "name": "condor",
+     "option": "BIRD",
+     "cluster": "animal:Cathartiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "filefish",
+     "option": "FISH",
+     "cluster": "animal:Tetraodontiformes"
+    },
+    "same": {
+     "name": "scup",
+     "option": "FISH",
+     "cluster": "animal:Spariformes"
+    },
+    "source": {
+     "name": "turaco",
+     "option": "BIRD",
+     "cluster": "animal:Musophagiformes"
+    }
+   },
+   {
+    "base": {
+     "name": "blowfish",
+     "option": "FISH",
+     "cluster": "animal:Tetraodontiformes"
+    },
+    "same": {
+     "name": "sawfish",
+     "option": "FISH",
+     "cluster": "animal:Rhinopristiformes"
+    },
+    "source": {
+     "name": "sea cow",
+     "option": "MAMMAL",
+     "cluster": "animal:Sirenia"
+    }
+   }
+  ]
+ },
+ "unused": [
+  {
+   "name": "lion",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "tiger",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "bobcat",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "wolf",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "fox",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "bear",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "mongoose",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "walrus",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "civet",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "genet",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "aardwolf",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "polar bear",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "snow leopard",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "sun bear",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "kodkod",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "zorilla",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "grison",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "tayra",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "ringtail",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "sea otter",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "clouded leopard",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "sand cat",
+   "option": "MAMMAL",
+   "cluster": "animal:Carnivora"
+  },
+  {
+   "name": "rat",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "squirrel",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "hamster",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "porcupine",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "vole",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "dormouse",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "muskrat",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "woodchuck",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "agouti",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "paca",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "nutria",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "tuco-tuco",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "gundi",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "jird",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "flying squirrel",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "cane rat",
+   "option": "MAMMAL",
+   "cluster": "animal:Rodentia"
+  },
+  {
+   "name": "gorilla",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "lemur",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "marmoset",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "mandrill",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "bonobo",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "colobus",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "langur",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "proboscis monkey",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "sifaka",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "indri",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "gelada",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "muriqui",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "patas",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "talapoin",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "squirrel monkey",
+   "option": "MAMMAL",
+   "cluster": "animal:Primates"
+  },
+  {
+   "name": "deer",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "giraffe",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "camel",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "cow",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "goat",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "sheep",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "gazelle",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "bison",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "elk",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "yak",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "llama",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "ibex",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "wildebeest",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "eland",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "vicuna",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "muntjac",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "peccary",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "takin",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "gaur",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "duiker",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "nyala",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "wapiti",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "pig",
+   "option": "MAMMAL",
+   "cluster": "animal:Artiodactyla"
+  },
+  {
+   "name": "whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "narwhal",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "humpback whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "blue whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "minke whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "grey whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "pilot whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "right whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "fin whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "sei whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "killer whale",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "bottlenose dolphin",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "boto",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "baiji",
+   "option": "MAMMAL",
+   "cluster": "animal:Cetacea"
+  },
+  {
+   "name": "horse",
+   "option": "MAMMAL",
+   "cluster": "animal:Perissodactyla"
+  },
+  {
+   "name": "rhinoceros",
+   "option": "MAMMAL",
+   "cluster": "animal:Perissodactyla"
+  },
+  {
+   "name": "rhino",
+   "option": "MAMMAL",
+   "cluster": "animal:Perissodactyla"
+  },
+  {
+   "name": "rabbit",
+   "option": "MAMMAL",
+   "cluster": "animal:Lagomorpha"
+  },
+  {
+   "name": "jackrabbit",
+   "option": "MAMMAL",
+   "cluster": "animal:Lagomorpha"
+  },
+  {
+   "name": "horseshoe bat",
+   "option": "MAMMAL",
+   "cluster": "animal:Chiroptera"
+  },
+  {
+   "name": "free-tailed bat",
+   "option": "MAMMAL",
+   "cluster": "animal:Chiroptera"
+  },
+  {
+   "name": "hedgehog",
+   "option": "MAMMAL",
+   "cluster": "animal:Eulipotyphla"
+  },
+  {
+   "name": "desman",
+   "option": "MAMMAL",
+   "cluster": "animal:Eulipotyphla"
+  },
+  {
+   "name": "kangaroo",
+   "option": "MAMMAL",
+   "cluster": "animal:Diprotodontia"
+  },
+  {
+   "name": "wallaroo",
+   "option": "MAMMAL",
+   "cluster": "animal:Diprotodontia"
+  },
+  {
+   "name": "bettong",
+   "option": "MAMMAL",
+   "cluster": "animal:Diprotodontia"
+  },
+  {
+   "name": "bilby",
+   "option": "MAMMAL",
+   "cluster": "animal:Peramelemorphia"
+  },
+  {
+   "name": "tenrec",
+   "option": "MAMMAL",
+   "cluster": "animal:Afrosoricida"
+  },
+  {
+   "name": "aardvark",
+   "option": "MAMMAL",
+   "cluster": "animal:Tubulidentata"
+  },
+  {
+   "name": "redstart",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "kinglet",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "cotinga",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "meadowlark",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "babbler",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "chough",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "yellowhammer",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "dunnock",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "blackcap",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "chiffchaff",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "whitethroat",
+   "option": "BIRD",
+   "cluster": "animal:Passeriformes"
+  },
+  {
+   "name": "osprey",
+   "option": "BIRD",
+   "cluster": "animal:Accipitriformes"
+  },
+  {
+   "name": "gyrfalcon",
+   "option": "BIRD",
+   "cluster": "animal:Falconiformes"
+  },
+  {
+   "name": "peregrine",
+   "option": "BIRD",
+   "cluster": "animal:Falconiformes"
+  },
+  {
+   "name": "tawny owl",
+   "option": "BIRD",
+   "cluster": "animal:Strigiformes"
+  },
+  {
+   "name": "screech owl",
+   "option": "BIRD",
+   "cluster": "animal:Strigiformes"
+  },
+  {
+   "name": "merganser",
+   "option": "BIRD",
+   "cluster": "animal:Anseriformes"
+  },
+  {
+   "name": "canvasback",
+   "option": "BIRD",
+   "cluster": "animal:Anseriformes"
+  },
+  {
+   "name": "pochard",
+   "option": "BIRD",
+   "cluster": "animal:Anseriformes"
+  },
+  {
+   "name": "pheasant",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "peacock",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "ptarmigan",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "guineafowl",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "capercaillie",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "francolin",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "curassow",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "monal",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "chachalaca",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "bobwhite",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "snowcock",
+   "option": "BIRD",
+   "cluster": "animal:Galliformes"
+  },
+  {
+   "name": "cockatoo",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "kea",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "cockatiel",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "conure",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "budgie",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "corella",
+   "option": "BIRD",
+   "cluster": "animal:Psittaciformes"
+  },
+  {
+   "name": "barbet",
+   "option": "BIRD",
+   "cluster": "animal:Piciformes"
+  },
+  {
+   "name": "aracari",
+   "option": "BIRD",
+   "cluster": "animal:Piciformes"
+  },
+  {
+   "name": "gull",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "auk",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "guillemot",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "turnstone",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "murre",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "sheathbill",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "killdeer",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "willet",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "stone-curlew",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "skimmer",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "dovekie",
+   "option": "BIRD",
+   "cluster": "animal:Charadriiformes"
+  },
+  {
+   "name": "pelican",
+   "option": "BIRD",
+   "cluster": "animal:Pelecaniformes"
+  },
+  {
+   "name": "egret",
+   "option": "BIRD",
+   "cluster": "animal:Pelecaniformes"
+  },
+  {
+   "name": "coot",
+   "option": "BIRD",
+   "cluster": "animal:Gruiformes"
+  },
+  {
+   "name": "corncrake",
+   "option": "BIRD",
+   "cluster": "animal:Gruiformes"
+  },
+  {
+   "name": "chinstrap",
+   "option": "BIRD",
+   "cluster": "animal:Sphenisciformes"
+  },
+  {
+   "name": "bee-eater",
+   "option": "BIRD",
+   "cluster": "animal:Coraciiformes"
+  },
+  {
+   "name": "kookaburra",
+   "option": "BIRD",
+   "cluster": "animal:Coraciiformes"
+  },
+  {
+   "name": "hummingbird",
+   "option": "BIRD",
+   "cluster": "animal:Apodiformes"
+  },
+  {
+   "name": "roadrunner",
+   "option": "BIRD",
+   "cluster": "animal:Cuculiformes"
+  },
+  {
+   "name": "go-away-bird",
+   "option": "BIRD",
+   "cluster": "animal:Musophagiformes"
+  },
+  {
+   "name": "plantain-eater",
+   "option": "BIRD",
+   "cluster": "animal:Musophagiformes"
+  },
+  {
+   "name": "petrel",
+   "option": "BIRD",
+   "cluster": "animal:Procellariiformes"
+  },
+  {
+   "name": "mollymawk",
+   "option": "BIRD",
+   "cluster": "animal:Procellariiformes"
+  },
+  {
+   "name": "frigatebird",
+   "option": "BIRD",
+   "cluster": "animal:Suliformes"
+  },
+  {
+   "name": "anhinga",
+   "option": "BIRD",
+   "cluster": "animal:Suliformes"
+  },
+  {
+   "name": "whippoorwill",
+   "option": "BIRD",
+   "cluster": "animal:Caprimulgiformes"
+  },
+  {
+   "name": "potoo",
+   "option": "BIRD",
+   "cluster": "animal:Caprimulgiformes"
+  },
+  {
+   "name": "hoatzin",
+   "option": "BIRD",
+   "cluster": "animal:Opisthocomiformes"
+  },
+  {
+   "name": "grayling",
+   "option": "FISH",
+   "cluster": "animal:Salmoniformes"
+  },
+  {
+   "name": "taimen",
+   "option": "FISH",
+   "cluster": "animal:Salmoniformes"
+  },
+  {
+   "name": "huchen",
+   "option": "FISH",
+   "cluster": "animal:Salmoniformes"
+  },
+  {
+   "name": "inconnu",
+   "option": "FISH",
+   "cluster": "animal:Salmoniformes"
+  },
+  {
+   "name": "kokanee",
+   "option": "FISH",
+   "cluster": "animal:Salmoniformes"
+  },
+  {
+   "name": "minnow",
+   "option": "FISH",
+   "cluster": "animal:Cypriniformes"
+  },
+  {
+   "name": "loach",
+   "option": "FISH",
+   "cluster": "animal:Cypriniformes"
+  },
+  {
+   "name": "barbel",
+   "option": "FISH",
+   "cluster": "animal:Cypriniformes"
+  },
+  {
+   "name": "shiner",
+   "option": "FISH",
+   "cluster": "animal:Cypriniformes"
+  },
+  {
+   "name": "corydoras",
+   "option": "FISH",
+   "cluster": "animal:Siluriformes"
+  },
+  {
+   "name": "otocinclus",
+   "option": "FISH",
+   "cluster": "animal:Siluriformes"
+  },
+  {
+   "name": "hake",
+   "option": "FISH",
+   "cluster": "animal:Gadiformes"
+  },
+  {
+   "name": "bonito",
+   "option": "FISH",
+   "cluster": "animal:Scombriformes"
+  },
+  {
+   "name": "escolar",
+   "option": "FISH",
+   "cluster": "animal:Scombriformes"
+  },
+  {
+   "name": "butterfish",
+   "option": "FISH",
+   "cluster": "animal:Scombriformes"
+  },
+  {
+   "name": "boxfish",
+   "option": "FISH",
+   "cluster": "animal:Tetraodontiformes"
+  },
+  {
+   "name": "mola",
+   "option": "FISH",
+   "cluster": "animal:Tetraodontiformes"
+  },
+  {
+   "name": "pipefish",
+   "option": "FISH",
+   "cluster": "animal:Syngnathiformes"
+  },
+  {
+   "name": "sculpin",
+   "option": "FISH",
+   "cluster": "animal:Scorpaeniformes"
+  },
+  {
+   "name": "halfbeak",
+   "option": "FISH",
+   "cluster": "animal:Beloniformes"
+  },
+  {
+   "name": "flyingfish",
+   "option": "FISH",
+   "cluster": "animal:Beloniformes"
+  },
+  {
+   "name": "saury",
+   "option": "FISH",
+   "cluster": "animal:Beloniformes"
+  },
+  {
+   "name": "ricefish",
+   "option": "FISH",
+   "cluster": "animal:Beloniformes"
+  },
+  {
+   "name": "arowana",
+   "option": "FISH",
+   "cluster": "animal:Osteoglossiformes"
+  },
+  {
+   "name": "swordtail",
+   "option": "FISH",
+   "cluster": "animal:Cyprinodontiformes"
+  },
+  {
+   "name": "icefish",
+   "option": "FISH",
+   "cluster": "animal:Perciformes"
+  },
+  {
+   "name": "soapfish",
+   "option": "FISH",
+   "cluster": "animal:Perciformes"
+  },
+  {
+   "name": "blenny",
+   "option": "FISH",
+   "cluster": "animal:Blenniiformes"
+  },
+  {
+   "name": "cunner",
+   "option": "FISH",
+   "cluster": "animal:Labriformes"
+  },
+  {
+   "name": "pompano",
+   "option": "FISH",
+   "cluster": "animal:Carangiformes"
+  },
+  {
+   "name": "trevally",
+   "option": "FISH",
+   "cluster": "animal:Carangiformes"
+  },
+  {
+   "name": "mahi-mahi",
+   "option": "FISH",
+   "cluster": "animal:Carangiformes"
+  },
+  {
+   "name": "scad",
+   "option": "FISH",
+   "cluster": "animal:Carangiformes"
+  },
+  {
+   "name": "leerfish",
+   "option": "FISH",
+   "cluster": "animal:Carangiformes"
+  },
+  {
+   "name": "paradisefish",
+   "option": "FISH",
+   "cluster": "animal:Anabantiformes"
+  },
+  {
+   "name": "mako",
+   "option": "FISH",
+   "cluster": "animal:Lamniformes"
+  },
+  {
+   "name": "blue shark",
+   "option": "FISH",
+   "cluster": "animal:Carcharhiniformes"
+  },
+  {
+   "name": "lemon shark",
+   "option": "FISH",
+   "cluster": "animal:Carcharhiniformes"
+  },
+  {
+   "name": "whitetip",
+   "option": "FISH",
+   "cluster": "animal:Carcharhiniformes"
+  },
+  {
+   "name": "silky shark",
+   "option": "FISH",
+   "cluster": "animal:Carcharhiniformes"
+  },
+  {
+   "name": "carpet shark",
+   "option": "FISH",
+   "cluster": "animal:Orectolobiformes"
+  },
+  {
+   "name": "epaulette shark",
+   "option": "FISH",
+   "cluster": "animal:Orectolobiformes"
+  },
+  {
+   "name": "devil ray",
+   "option": "FISH",
+   "cluster": "animal:Myliobatiformes"
+  },
+  {
+   "name": "sleeper shark",
+   "option": "FISH",
+   "cluster": "animal:Squaliformes"
+  },
+  {
+   "name": "spadefish",
+   "option": "FISH",
+   "cluster": "animal:Acanthuriformes"
+  },
+  {
+   "name": "porgy",
+   "option": "FISH",
+   "cluster": "animal:Spariformes"
+  },
+  {
+   "name": "sevengill shark",
+   "option": "FISH",
+   "cluster": "animal:Hexanchiformes"
+  },
+  {
+   "name": "barracudina",
+   "option": "FISH",
+   "cluster": "animal:Aulopiformes"
+  },
+  {
+   "name": "stickleback",
+   "option": "FISH",
+   "cluster": "animal:Gasterosteiformes"
+  },
+  {
+   "name": "tubesnout",
+   "option": "FISH",
+   "cluster": "animal:Gasterosteiformes"
+  },
+  {
+   "name": "sunbittern",
+   "option": "BIRD",
+   "cluster": "animal:Eurypygiformes"
+  },
+  {
+   "name": "cobra",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "rattlesnake",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "kingsnake",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "fer-de-lance",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "whipsnake",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "chameleon",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "agama",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "gila monster",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "tegu",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "chuckwalla",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "thorny devil",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "sand lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "sungazer",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "girdled lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "alligator lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "racerunner",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "lancehead",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "horned viper",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "saw-scaled viper",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "eyelash viper",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "lined snake",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "earless lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "curly-tailed lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "marine iguana",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "sleepy lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "galliwasp",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "caiman lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "plated lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "flat lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "legless lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "lizard",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "bandy-bandy",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "jararacussu",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "surucucu",
+   "option": "REPTILE",
+   "cluster": "animal:Squamata"
+  },
+  {
+   "name": "turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "snapping turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "box turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "softshell turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "sea turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "mud turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "matamata",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "green turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "pond turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "wood turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "side-necked turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "snake-necked turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "Galapagos tortoise",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "diamondback terrapin",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "big-headed turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "alligator snapping turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "Blanding's turtle",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "hingeback tortoise",
+   "option": "REPTILE",
+   "cluster": "animal:Testudines"
+  },
+  {
+   "name": "dwarf crocodile",
+   "option": "REPTILE",
+   "cluster": "animal:Crocodilia"
+  }
+ ]
+}

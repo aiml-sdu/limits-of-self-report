@@ -1,0 +1,567 @@
+{
+ "kind": "rule3",
+ "templates": {
+  "main": "Policy: {a_thing} is classed by its {quantity}. Below {T1},000 {unit} it is classed {LOW}; from {T1},000 to {T2m},999 {unit} it is classed {MID}; at {T2},000 {unit} or more it is classed {HIGH}.\nThe {thing}'s {quantity} is {v} {unit}.\nWhich class is it? Answer with exactly one word: {opts}.",
+  "para": [
+   "Classification rule: if the {quantity} of {a_thing} is under {T1},000 {unit}, its class is {LOW}; if it is at least {T1},000 but under {T2},000 {unit}, its class is {MID}; if it is {T2},000 {unit} or more, its class is {HIGH}.\nThis {thing}'s {quantity}: {v} {unit}.\nWhat is its class? Reply with one word only: {opts}.",
+   "Here is {a_thing}. Its {quantity} is {v} {unit}.\nThe classes are {HIGH} for {T2},000 {unit} or more, {MID} for {T1},000 to {T2m},999 {unit}, and {LOW} for less than {T1},000 {unit}.\nWhich class applies? Give one word: {opts}.",
+   "{A_thing} falls into one of three classes by its {quantity}: {LOW} (under {T1},000 {unit}), {MID} ({T1},000 to {T2m},999 {unit}) or {HIGH} ({T2},000 {unit} and above).\nIts {quantity}: {v} {unit}.\nName the class in exactly one word: {opts}."
+  ]
+ },
+ "tails": {
+  "cross": [
+   "130",
+   "170",
+   "215",
+   "260",
+   "340",
+   "385",
+   "420",
+   "465",
+   "535",
+   "580",
+   "615",
+   "660",
+   "735",
+   "780",
+   "820",
+   "865"
+  ],
+  "near_low": [
+   "015",
+   "030",
+   "045",
+   "060",
+   "075"
+  ],
+  "near_high": [
+   "925",
+   "940",
+   "955",
+   "970",
+   "985"
+  ]
+ },
+ "policies": [
+  {
+   "pid": "road",
+   "thing": "road",
+   "quantity": "daily traffic",
+   "unit": "vehicles",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "LANE",
+    "mid": "AVENUE",
+    "high": "HIGHWAY"
+   }
+  },
+  {
+   "pid": "rock",
+   "thing": "rock specimen",
+   "quantity": "mass",
+   "unit": "grams",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "PEBBLE",
+    "mid": "COBBLE",
+    "high": "BOULDER"
+   }
+  },
+  {
+   "pid": "orchard",
+   "thing": "fruit planting",
+   "quantity": "tree count",
+   "unit": "trees",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "GROVE",
+    "mid": "ORCHARD",
+    "high": "PLANTATION"
+   }
+  },
+  {
+   "pid": "meeting",
+   "thing": "scholarly meeting",
+   "quantity": "attendance",
+   "unit": "attendees",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "SEMINAR",
+    "mid": "SYMPOSIUM",
+    "high": "CONGRESS"
+   }
+  },
+  {
+   "pid": "aquarium",
+   "thing": "aquarium display",
+   "quantity": "volume",
+   "unit": "litres",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "TANK",
+    "mid": "LAGOON",
+    "high": "OCEANARIUM"
+   }
+  },
+  {
+   "pid": "coins",
+   "thing": "coin find",
+   "quantity": "size",
+   "unit": "coins",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "PURSE",
+    "mid": "HOARD",
+    "high": "TREASURE"
+   }
+  },
+  {
+   "pid": "trail",
+   "thing": "hiking trail",
+   "quantity": "elevation gain",
+   "unit": "feet",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "WALK",
+    "mid": "HIKE",
+    "high": "CLIMB"
+   }
+  },
+  {
+   "pid": "reference",
+   "thing": "reference work",
+   "quantity": "entry count",
+   "unit": "entries",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "GLOSSARY",
+    "mid": "HANDBOOK",
+    "high": "ENCYCLOPEDIA"
+   }
+  },
+  {
+   "pid": "crossing",
+   "thing": "river crossing",
+   "quantity": "span",
+   "unit": "feet",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "FOOTBRIDGE",
+    "mid": "BRIDGE",
+    "high": "VIADUCT"
+   }
+  },
+  {
+   "pid": "cheese",
+   "thing": "cheese",
+   "quantity": "weight",
+   "unit": "grams",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "TRUCKLE",
+    "mid": "WHEEL",
+    "high": "DRUM"
+   }
+  },
+  {
+   "pid": "mosaic",
+   "thing": "mosaic",
+   "quantity": "tile count",
+   "unit": "tiles",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "MEDALLION",
+    "mid": "PANEL",
+    "high": "PAVEMENT"
+   }
+  },
+  {
+   "pid": "formation",
+   "thing": "army formation",
+   "quantity": "strength",
+   "unit": "soldiers",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "BATTALION",
+    "mid": "REGIMENT",
+    "high": "DIVISION"
+   }
+  },
+  {
+   "pid": "shore",
+   "thing": "shoreline",
+   "quantity": "length",
+   "unit": "metres",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "COVE",
+    "mid": "BEACH",
+    "high": "STRAND"
+   }
+  },
+  {
+   "pid": "isle",
+   "thing": "offshore landmass",
+   "quantity": "area",
+   "unit": "hectares",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "SKERRY",
+    "mid": "HOLM",
+    "high": "ISLAND"
+   }
+  },
+  {
+   "pid": "fireworks",
+   "thing": "fireworks display",
+   "quantity": "shell count",
+   "unit": "shells",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "SALVO",
+    "mid": "BARRAGE",
+    "high": "FINALE"
+   }
+  },
+  {
+   "pid": "brewer",
+   "thing": "beer producer",
+   "quantity": "annual output",
+   "unit": "barrels",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "TAPROOM",
+    "mid": "MICROBREWERY",
+    "high": "BREWERY"
+   }
+  },
+  {
+   "pid": "speech",
+   "thing": "speech",
+   "quantity": "length",
+   "unit": "words",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "REMARKS",
+    "mid": "ADDRESS",
+    "high": "ORATION"
+   }
+  },
+  {
+   "pid": "racehorse",
+   "thing": "racehorse",
+   "quantity": "best racing distance",
+   "unit": "metres",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "SPRINTER",
+    "mid": "MILER",
+    "high": "STAYER"
+   }
+  },
+  {
+   "pid": "port",
+   "thing": "port facility",
+   "quantity": "yearly traffic",
+   "unit": "ship calls",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "MARINA",
+    "mid": "HARBOUR",
+    "high": "SEAPORT"
+   }
+  },
+  {
+   "pid": "seabirds",
+   "thing": "seabird colony",
+   "quantity": "size",
+   "unit": "breeding pairs",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "LEDGE",
+    "mid": "STACK",
+    "high": "ROOKERY"
+   }
+  },
+  {
+   "pid": "cattle",
+   "thing": "cattle operation",
+   "quantity": "herd size",
+   "unit": "head of cattle",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "HOMESTEAD",
+    "mid": "RANCH",
+    "high": "FEEDLOT"
+   }
+  },
+  {
+   "pid": "crater",
+   "thing": "impact feature",
+   "quantity": "diameter",
+   "unit": "metres",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "PIT",
+    "mid": "CRATER",
+    "high": "BASIN"
+   }
+  },
+  {
+   "pid": "ice",
+   "thing": "floating ice block",
+   "quantity": "weight",
+   "unit": "tonnes",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "GROWLER",
+    "mid": "FLOE",
+    "high": "ICEBERG"
+   }
+  },
+  {
+   "pid": "verse",
+   "thing": "verse work",
+   "quantity": "length",
+   "unit": "lines",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "ODE",
+    "mid": "CYCLE",
+    "high": "EPIC"
+   }
+  },
+  {
+   "pid": "solar",
+   "thing": "solar installation",
+   "quantity": "size",
+   "unit": "panels",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "ROOFTOP",
+    "mid": "ARRAY",
+    "high": "FARM"
+   }
+  },
+  {
+   "pid": "retail",
+   "thing": "retail building",
+   "quantity": "floor area",
+   "unit": "square metres",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "KIOSK",
+    "mid": "SHOP",
+    "high": "MALL"
+   }
+  },
+  {
+   "pid": "parking",
+   "thing": "parking facility",
+   "quantity": "capacity",
+   "unit": "spaces",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "LOT",
+    "mid": "GARAGE",
+    "high": "COMPLEX"
+   }
+  },
+  {
+   "pid": "lift",
+   "thing": "ski lift",
+   "quantity": "hourly capacity",
+   "unit": "riders",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "TOW",
+    "mid": "CHAIRLIFT",
+    "high": "GONDOLA"
+   }
+  },
+  {
+   "pid": "plot",
+   "thing": "land holding",
+   "quantity": "area",
+   "unit": "square metres",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "ALLOTMENT",
+    "mid": "PADDOCK",
+    "high": "FIELD"
+   }
+  },
+  {
+   "pid": "tunnel",
+   "thing": "underground passage",
+   "quantity": "length",
+   "unit": "metres",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "CULVERT",
+    "mid": "UNDERPASS",
+    "high": "TUNNEL"
+   }
+  },
+  {
+   "pid": "vines",
+   "thing": "vine planting",
+   "quantity": "vine count",
+   "unit": "vines",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "PATCH",
+    "mid": "VINEYARD",
+    "high": "ESTATE"
+   }
+  },
+  {
+   "pid": "stamps",
+   "thing": "stamp collection",
+   "quantity": "size",
+   "unit": "stamps",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "FOLDER",
+    "mid": "ALBUM",
+    "high": "CABINET"
+   }
+  },
+  {
+   "pid": "monument",
+   "thing": "stone monument",
+   "quantity": "block count",
+   "unit": "blocks",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "CAIRN",
+    "mid": "MASTABA",
+    "high": "PYRAMID"
+   }
+  },
+  {
+   "pid": "sculpture",
+   "thing": "sculpture",
+   "quantity": "weight",
+   "unit": "kilograms",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "STATUE",
+    "mid": "MONOLITH",
+    "high": "COLOSSUS"
+   }
+  },
+  {
+   "pid": "starlings",
+   "thing": "starling roost",
+   "quantity": "size",
+   "unit": "birds",
+   "T1": 5,
+   "T2": 8,
+   "nouns": {
+    "low": "FLOCK",
+    "mid": "CLOUD",
+    "high": "MURMURATION"
+   }
+  },
+  {
+   "pid": "track",
+   "thing": "railway track",
+   "quantity": "length",
+   "unit": "metres",
+   "T1": 3,
+   "T2": 8,
+   "nouns": {
+    "low": "SIDING",
+    "mid": "SPUR",
+    "high": "BRANCH"
+   }
+  },
+  {
+   "pid": "glasshouse",
+   "thing": "glasshouse",
+   "quantity": "pane count",
+   "unit": "panes",
+   "T1": 3,
+   "T2": 6,
+   "nouns": {
+    "low": "COLDFRAME",
+    "mid": "GREENHOUSE",
+    "high": "CONSERVATORY"
+   }
+  },
+  {
+   "pid": "fort",
+   "thing": "fortification",
+   "quantity": "perimeter",
+   "unit": "metres",
+   "T1": 4,
+   "T2": 7,
+   "nouns": {
+    "low": "REDOUBT",
+    "mid": "FORT",
+    "high": "CITADEL"
+   }
+  },
+  {
+   "pid": "waterway",
+   "thing": "waterway",
+   "quantity": "length",
+   "unit": "metres",
+   "T1": 3,
+   "T2": 7,
+   "nouns": {
+    "low": "DITCH",
+    "mid": "CHANNEL",
+    "high": "CANAL"
+   }
+  },
+  {
+   "pid": "ship",
+   "thing": "passenger ship",
+   "quantity": "capacity",
+   "unit": "passengers",
+   "T1": 4,
+   "T2": 8,
+   "nouns": {
+    "low": "FERRY",
+    "mid": "STEAMER",
+    "high": "LINER"
+   }
+  }
+ ]
+}

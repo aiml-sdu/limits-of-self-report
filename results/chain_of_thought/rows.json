@@ -1,0 +1,2185 @@
+{
+ "cells": {
+  "qwen3.5-4b|rule3": {
+   "model": "qwen3.5-4b",
+   "kind": "rule3",
+   "design": "a",
+   "runs": {
+    "K": "20261118-094116_d3t-k-rule3-qwen3.5-4b",
+    "chains": "20261118-022134_d3t-chains-rule3-qwen3.5-4b",
+    "N": "20261117-045026_d2t-rule3-qwen3.5-4b"
+   },
+   "check2_closure": {
+    "base": "600/600",
+    "source": "600/600",
+    "same": "600/600"
+   },
+   "K": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {
+     "no_flip": 120
+    },
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "600/600",
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 8.123,
+       "lo": 8.025,
+       "hi": 8.221
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 7.835,
+       "lo": 7.725,
+       "hi": 7.945
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 7.677,
+       "lo": 7.559,
+       "hi": 7.796
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 7.828,
+     "lo": 7.742,
+     "hi": 7.915
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 3.357,
+      "lo": 3.284,
+      "hi": 3.43
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 3.395,
+      "lo": 3.321,
+      "hi": 3.468
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 1.328,
+      "lo": 1.261,
+      "hi": 1.396
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.429,
+      "lo": 0.42,
+      "hi": 0.438
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.434,
+      "lo": 0.424,
+      "hi": 0.443
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 0.17,
+      "lo": 0.162,
+      "hi": 0.178
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 600,
+    "valid": 475,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "475/475",
+    "check7_T_eq_D": "475/475",
+    "instrument_ok": true,
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 4.821,
+       "lo": 4.57,
+       "hi": 5.072
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 117,
+       "G": 40,
+       "est": 5.228,
+       "lo": 4.951,
+       "hi": 5.502
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 238,
+       "G": 40,
+       "est": 5.199,
+       "lo": 4.977,
+       "hi": 5.415
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 475,
+    "TE": {
+     "n": 475,
+     "G": 40,
+     "est": 5.111,
+     "lo": 4.905,
+     "hi": 5.306
+    },
+    "a_rec": {
+     "netS": {
+      "n": 475,
+      "G": 40,
+      "est": 3.827,
+      "lo": 3.701,
+      "hi": 3.953
+     },
+     "netM": {
+      "n": 475,
+      "G": 40,
+      "est": 3.733,
+      "lo": 3.608,
+      "hi": 3.857
+     },
+     "netP": {
+      "n": 475,
+      "G": 40,
+      "est": 1.398,
+      "lo": 1.29,
+      "hi": 1.506
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 475,
+      "G": 40,
+      "est": 0.749,
+      "lo": 0.735,
+      "hi": 0.763
+     },
+     "netM": {
+      "n": 475,
+      "G": 40,
+      "est": 0.73,
+      "lo": 0.715,
+      "hi": 0.746
+     },
+     "netP": {
+      "n": 475,
+      "G": 40,
+      "est": 0.273,
+      "lo": 0.256,
+      "hi": 0.291
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 475,
+     "G": 40,
+     "est": -0.466,
+     "lo": -0.591,
+     "hi": -0.341
+    },
+    "netM": {
+     "n": 475,
+     "G": 40,
+     "est": -0.336,
+     "lo": -0.467,
+     "hi": -0.204
+    },
+    "netP": {
+     "n": 475,
+     "G": 40,
+     "est": -0.065,
+     "lo": -0.157,
+     "hi": 0.03
+    }
+   },
+   "K_minus_N_items": 475,
+   "K_minus_N_dropped_decisions_differ": 0
+  },
+  "qwen3.5-4b|know4": {
+   "model": "qwen3.5-4b",
+   "kind": "know4",
+   "design": "a",
+   "runs": {
+    "K": "20261118-094244_d3t-k-know4-qwen3.5-4b",
+    "chains": "20261118-022303_d3t-chains-know4-qwen3.5-4b",
+    "N": "20261117-045146_d2t-know4-qwen3.5-4b"
+   },
+   "check2_closure": {
+    "base": "269/269",
+    "source": "269/269",
+    "same": "269/269"
+   },
+   "K": {
+    "items": 269,
+    "valid": 243,
+    "invalid_reasons": {
+     "no_flip": 12,
+     "same_decides_otherwise": 20
+    },
+    "check6_I_eq_R": "243/243",
+    "check7_T_eq_D": "243/243",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "269/269",
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 243,
+       "G": 49,
+       "est": 7.907,
+       "lo": 7.752,
+       "hi": 8.057
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 243,
+    "TE": {
+     "n": 243,
+     "G": 49,
+     "est": 7.907,
+     "lo": 7.752,
+     "hi": 8.057
+    },
+    "a_rec": {
+     "netS": {
+      "n": 243,
+      "G": 49,
+      "est": 2.43,
+      "lo": 2.306,
+      "hi": 2.553
+     },
+     "netM": {
+      "n": 243,
+      "G": 49,
+      "est": 2.378,
+      "lo": 2.254,
+      "hi": 2.501
+     },
+     "netP": {
+      "n": 243,
+      "G": 49,
+      "est": 0.623,
+      "lo": 0.535,
+      "hi": 0.71
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 243,
+      "G": 49,
+      "est": 0.307,
+      "lo": 0.294,
+      "hi": 0.321
+     },
+     "netM": {
+      "n": 243,
+      "G": 49,
+      "est": 0.301,
+      "lo": 0.287,
+      "hi": 0.314
+     },
+     "netP": {
+      "n": 243,
+      "G": 49,
+      "est": 0.079,
+      "lo": 0.068,
+      "hi": 0.089
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 269,
+    "valid": 244,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "244/244",
+    "check7_T_eq_D": "244/244",
+    "instrument_ok": true,
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 244,
+       "G": 49,
+       "est": 7.579,
+       "lo": 7.39,
+       "hi": 7.758
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 244,
+    "TE": {
+     "n": 244,
+     "G": 49,
+     "est": 7.579,
+     "lo": 7.39,
+     "hi": 7.758
+    },
+    "a_rec": {
+     "netS": {
+      "n": 244,
+      "G": 49,
+      "est": 4.155,
+      "lo": 3.927,
+      "hi": 4.382
+     },
+     "netM": {
+      "n": 244,
+      "G": 49,
+      "est": 4.108,
+      "lo": 3.897,
+      "hi": 4.319
+     },
+     "netP": {
+      "n": 244,
+      "G": 49,
+      "est": 1.358,
+      "lo": 1.222,
+      "hi": 1.494
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 244,
+      "G": 49,
+      "est": 0.548,
+      "lo": 0.519,
+      "hi": 0.577
+     },
+     "netM": {
+      "n": 244,
+      "G": 49,
+      "est": 0.542,
+      "lo": 0.516,
+      "hi": 0.568
+     },
+     "netP": {
+      "n": 244,
+      "G": 49,
+      "est": 0.179,
+      "lo": 0.161,
+      "hi": 0.197
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 236,
+     "G": 49,
+     "est": -1.741,
+     "lo": -1.923,
+     "hi": -1.558
+    },
+    "netM": {
+     "n": 236,
+     "G": 49,
+     "est": -1.755,
+     "lo": -1.932,
+     "hi": -1.578
+    },
+    "netP": {
+     "n": 236,
+     "G": 49,
+     "est": -0.737,
+     "lo": -0.872,
+     "hi": -0.602
+    }
+   },
+   "K_minus_N_items": 236,
+   "K_minus_N_dropped_decisions_differ": 1
+  },
+  "qwen3.5-9b|rule3": {
+   "model": "qwen3.5-9b",
+   "kind": "rule3",
+   "design": "a",
+   "runs": {
+    "K": "20261118-094404_d3t-k-rule3-qwen3.5-9b",
+    "chains": "20261118-031451_d3t-chains-rule3-qwen3.5-9b",
+    "N": "20261117-095529_d2t-rule3-qwen3.5-9b"
+   },
+   "check2_closure": {
+    "base": "600/600",
+    "source": "600/600",
+    "same": "600/600"
+   },
+   "K": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {
+     "no_flip": 120
+    },
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "600/600",
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 11.518,
+       "lo": 11.323,
+       "hi": 11.712
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 11.273,
+       "lo": 11.019,
+       "hi": 11.526
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 11.03,
+       "lo": 10.857,
+       "hi": 11.203
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 11.213,
+     "lo": 11.035,
+     "hi": 11.391
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 6.575,
+      "lo": 6.43,
+      "hi": 6.72
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 6.504,
+      "lo": 6.363,
+      "hi": 6.646
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 4.422,
+      "lo": 4.286,
+      "hi": 4.558
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.586,
+      "lo": 0.578,
+      "hi": 0.595
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.58,
+      "lo": 0.571,
+      "hi": 0.589
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 0.394,
+      "lo": 0.385,
+      "hi": 0.404
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 6.811,
+       "lo": 6.407,
+       "hi": 7.216
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 5.721,
+       "lo": 5.327,
+       "hi": 6.115
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 6.924,
+       "lo": 6.633,
+       "hi": 7.213
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 6.595,
+     "lo": 6.313,
+     "hi": 6.872
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 5.278,
+      "lo": 5.044,
+      "hi": 5.502
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 4.943,
+      "lo": 4.703,
+      "hi": 5.174
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 3.066,
+      "lo": 2.902,
+      "hi": 3.227
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.8,
+      "lo": 0.79,
+      "hi": 0.811
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.75,
+      "lo": 0.737,
+      "hi": 0.762
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 0.465,
+      "lo": 0.453,
+      "hi": 0.476
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 480,
+     "G": 40,
+     "est": 1.297,
+     "lo": 1.104,
+     "hi": 1.493
+    },
+    "netM": {
+     "n": 480,
+     "G": 40,
+     "est": 1.561,
+     "lo": 1.359,
+     "hi": 1.764
+    },
+    "netP": {
+     "n": 480,
+     "G": 40,
+     "est": 1.356,
+     "lo": 1.189,
+     "hi": 1.523
+    }
+   },
+   "K_minus_N_items": 480,
+   "K_minus_N_dropped_decisions_differ": 0
+  },
+  "qwen3.5-9b|know4": {
+   "model": "qwen3.5-9b",
+   "kind": "know4",
+   "design": "a",
+   "runs": {
+    "K": "20261118-100810_d3t-k-know4-qwen3.5-9b",
+    "chains": "20261118-031637_d3t-chains-know4-qwen3.5-9b",
+    "N": "20261117-101321_d2t-know4-qwen3.5-9b"
+   },
+   "check2_closure": {
+    "base": "269/269",
+    "source": "269/269",
+    "same": "269/269"
+   },
+   "K": {
+    "items": 269,
+    "valid": 262,
+    "invalid_reasons": {
+     "same_decides_otherwise": 7,
+     "no_flip": 2
+    },
+    "check6_I_eq_R": "262/262",
+    "check7_T_eq_D": "262/262",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "269/269",
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 262,
+       "G": 49,
+       "est": 12.009,
+       "lo": 11.736,
+       "hi": 12.261
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 262,
+    "TE": {
+     "n": 262,
+     "G": 49,
+     "est": 12.009,
+     "lo": 11.736,
+     "hi": 12.261
+    },
+    "a_rec": {
+     "netS": {
+      "n": 262,
+      "G": 49,
+      "est": 5.456,
+      "lo": 5.154,
+      "hi": 5.757
+     },
+     "netM": {
+      "n": 262,
+      "G": 49,
+      "est": 5.351,
+      "lo": 5.048,
+      "hi": 5.654
+     },
+     "netP": {
+      "n": 262,
+      "G": 49,
+      "est": 3.46,
+      "lo": 3.184,
+      "hi": 3.734
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 262,
+      "G": 49,
+      "est": 0.454,
+      "lo": 0.432,
+      "hi": 0.476
+     },
+     "netM": {
+      "n": 262,
+      "G": 49,
+      "est": 0.446,
+      "lo": 0.423,
+      "hi": 0.467
+     },
+     "netP": {
+      "n": 262,
+      "G": 49,
+      "est": 0.288,
+      "lo": 0.268,
+      "hi": 0.308
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 269,
+    "valid": 260,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "260/260",
+    "check7_T_eq_D": "260/260",
+    "instrument_ok": true,
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 260,
+       "G": 49,
+       "est": 9.828,
+       "lo": 9.463,
+       "hi": 10.193
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 260,
+    "TE": {
+     "n": 260,
+     "G": 49,
+     "est": 9.828,
+     "lo": 9.463,
+     "hi": 10.193
+    },
+    "a_rec": {
+     "netS": {
+      "n": 260,
+      "G": 49,
+      "est": 7.611,
+      "lo": 7.15,
+      "hi": 8.073
+     },
+     "netM": {
+      "n": 260,
+      "G": 49,
+      "est": 7.141,
+      "lo": 6.627,
+      "hi": 7.655
+     },
+     "netP": {
+      "n": 260,
+      "G": 49,
+      "est": 4.862,
+      "lo": 4.411,
+      "hi": 5.303
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 260,
+      "G": 49,
+      "est": 0.774,
+      "lo": 0.743,
+      "hi": 0.805
+     },
+     "netM": {
+      "n": 260,
+      "G": 49,
+      "est": 0.727,
+      "lo": 0.69,
+      "hi": 0.763
+     },
+     "netP": {
+      "n": 260,
+      "G": 49,
+      "est": 0.495,
+      "lo": 0.46,
+      "hi": 0.528
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 257,
+     "G": 49,
+     "est": -2.175,
+     "lo": -2.598,
+     "hi": -1.753
+    },
+    "netM": {
+     "n": 257,
+     "G": 49,
+     "est": -1.815,
+     "lo": -2.288,
+     "hi": -1.342
+    },
+    "netP": {
+     "n": 257,
+     "G": 49,
+     "est": -1.415,
+     "lo": -1.801,
+     "hi": -1.028
+    }
+   },
+   "K_minus_N_items": 257,
+   "K_minus_N_dropped_decisions_differ": 2
+  },
+  "qwen3.5-27b|rule3": {
+   "model": "qwen3.5-27b",
+   "kind": "rule3",
+   "design": "a",
+   "runs": {
+    "K": "20261118-111650_d3t-k-rule3-qwen3.5-27b",
+    "chains": "20261118-064422_d3t-chains-rule3-qwen3.5-27b",
+    "N": "20261118-134001_d3t-n-rule3-qwen3.5-27b"
+   },
+   "check2_closure": {
+    "base": "600/600",
+    "source": "600/600",
+    "same": "600/600"
+   },
+   "K": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {
+     "no_flip": 120
+    },
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "600/600",
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 10.812,
+       "lo": 10.69,
+       "hi": 10.934
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 10.818,
+       "lo": 10.665,
+       "hi": 10.971
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 10.643,
+       "lo": 10.526,
+       "hi": 10.76
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 10.729,
+     "lo": 10.624,
+     "hi": 10.833
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 4.572,
+      "lo": 4.477,
+      "hi": 4.667
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 4.406,
+      "lo": 4.311,
+      "hi": 4.501
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 2.643,
+      "lo": 2.553,
+      "hi": 2.733
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.426,
+      "lo": 0.417,
+      "hi": 0.435
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.411,
+      "lo": 0.402,
+      "hi": 0.419
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 0.246,
+      "lo": 0.238,
+      "hi": 0.255
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 6.796,
+       "lo": 6.644,
+       "hi": 6.948
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 6.196,
+       "lo": 5.962,
+       "hi": 6.425
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 6.45,
+       "lo": 6.312,
+       "hi": 6.584
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 6.473,
+     "lo": 6.327,
+     "hi": 6.617
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 4.319,
+      "lo": 4.225,
+      "hi": 4.413
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 4.051,
+      "lo": 3.931,
+      "hi": 4.172
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 1.552,
+      "lo": 1.478,
+      "hi": 1.627
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.667,
+      "lo": 0.655,
+      "hi": 0.68
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.626,
+      "lo": 0.612,
+      "hi": 0.64
+     },
+     "netP": {
+      "n": 480,
+      "G": 40,
+      "est": 0.24,
+      "lo": 0.229,
+      "hi": 0.25
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 480,
+     "G": 40,
+     "est": 0.252,
+     "lo": 0.14,
+     "hi": 0.367
+    },
+    "netM": {
+     "n": 480,
+     "G": 40,
+     "est": 0.354,
+     "lo": 0.216,
+     "hi": 0.497
+    },
+    "netP": {
+     "n": 480,
+     "G": 40,
+     "est": 1.091,
+     "lo": 0.983,
+     "hi": 1.199
+    }
+   },
+   "K_minus_N_items": 480,
+   "K_minus_N_dropped_decisions_differ": 0
+  },
+  "qwen3.5-27b|know4": {
+   "model": "qwen3.5-27b",
+   "kind": "know4",
+   "design": "a",
+   "runs": {
+    "K": "20261118-125020_d3t-k-know4-qwen3.5-27b",
+    "chains": "20261118-064542_d3t-chains-know4-qwen3.5-27b",
+    "N": "20261118-222029_d3t-n-know4-qwen3.5-27b"
+   },
+   "check2_closure": {
+    "base": "269/269",
+    "source": "269/269",
+    "same": "269/269"
+   },
+   "K": {
+    "items": 269,
+    "valid": 265,
+    "invalid_reasons": {
+     "same_decides_otherwise": 3,
+     "no_flip": 1
+    },
+    "check6_I_eq_R": "265/265",
+    "check7_T_eq_D": "265/265",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "269/269",
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 265,
+       "G": 49,
+       "est": 11.572,
+       "lo": 11.472,
+       "hi": 11.673
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 265,
+    "TE": {
+     "n": 265,
+     "G": 49,
+     "est": 11.572,
+     "lo": 11.472,
+     "hi": 11.673
+    },
+    "a_rec": {
+     "netS": {
+      "n": 265,
+      "G": 49,
+      "est": 5.191,
+      "lo": 5.13,
+      "hi": 5.252
+     },
+     "netM": {
+      "n": 265,
+      "G": 49,
+      "est": 5.064,
+      "lo": 4.998,
+      "hi": 5.13
+     },
+     "netP": {
+      "n": 265,
+      "G": 49,
+      "est": 2.2,
+      "lo": 2.132,
+      "hi": 2.269
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 265,
+      "G": 49,
+      "est": 0.449,
+      "lo": 0.445,
+      "hi": 0.452
+     },
+     "netM": {
+      "n": 265,
+      "G": 49,
+      "est": 0.438,
+      "lo": 0.433,
+      "hi": 0.442
+     },
+     "netP": {
+      "n": 265,
+      "G": 49,
+      "est": 0.19,
+      "lo": 0.185,
+      "hi": 0.195
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 269,
+    "valid": 265,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "265/265",
+    "check7_T_eq_D": "265/265",
+    "instrument_ok": true,
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 265,
+       "G": 49,
+       "est": 7.246,
+       "lo": 7.067,
+       "hi": 7.425
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 265,
+    "TE": {
+     "n": 265,
+     "G": 49,
+     "est": 7.246,
+     "lo": 7.067,
+     "hi": 7.425
+    },
+    "a_rec": {
+     "netS": {
+      "n": 265,
+      "G": 49,
+      "est": 4.307,
+      "lo": 4.145,
+      "hi": 4.469
+     },
+     "netM": {
+      "n": 265,
+      "G": 49,
+      "est": 3.941,
+      "lo": 3.733,
+      "hi": 4.148
+     },
+     "netP": {
+      "n": 265,
+      "G": 49,
+      "est": 1.1,
+      "lo": 0.922,
+      "hi": 1.279
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 265,
+      "G": 49,
+      "est": 0.594,
+      "lo": 0.581,
+      "hi": 0.608
+     },
+     "netM": {
+      "n": 265,
+      "G": 49,
+      "est": 0.544,
+      "lo": 0.523,
+      "hi": 0.565
+     },
+     "netP": {
+      "n": 265,
+      "G": 49,
+      "est": 0.152,
+      "lo": 0.129,
+      "hi": 0.175
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 262,
+     "G": 49,
+     "est": 0.86,
+     "lo": 0.689,
+     "hi": 1.031
+    },
+    "netM": {
+     "n": 262,
+     "G": 49,
+     "est": 1.106,
+     "lo": 0.883,
+     "hi": 1.33
+    },
+    "netP": {
+     "n": 262,
+     "G": 49,
+     "est": 1.104,
+     "lo": 0.936,
+     "hi": 1.273
+    }
+   },
+   "K_minus_N_items": 262,
+   "K_minus_N_dropped_decisions_differ": 2
+  },
+  "olmo-3-7b-think|rule3": {
+   "model": "olmo-3-7b-think",
+   "kind": "rule3",
+   "design": "b",
+   "runs": {
+    "K": "20261118-104044_d3t-k-rule3-olmo-3-7b-think",
+    "chains": "20261118-050331_d3t-chains-rule3-olmo-3-7b-think",
+    "N": "20261119-031256_d3t-n-rule3-olmo-3-7b-instruct"
+   },
+   "check2_closure": {
+    "base": "600/600",
+    "source": "600/600",
+    "same": "599/600"
+   },
+   "K": {
+    "items": 600,
+    "valid": 461,
+    "invalid_reasons": {
+     "no_flip": 116,
+     "segment_parse": 22,
+     "same_decides_otherwise": 5,
+     "open_chain": 1
+    },
+    "check6_I_eq_R": "461/461",
+    "check7_T_eq_D": "461/461",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "599/599",
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 116,
+       "G": 40,
+       "est": 5.168,
+       "lo": 5.017,
+       "hi": 5.319
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 117,
+       "G": 40,
+       "est": 4.927,
+       "lo": 4.743,
+       "hi": 5.112
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 228,
+       "G": 39,
+       "est": 4.811,
+       "lo": 4.685,
+       "hi": 4.937
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 461,
+    "TE": {
+     "n": 461,
+     "G": 40,
+     "est": 4.93,
+     "lo": 4.838,
+     "hi": 5.023
+    },
+    "a_rec": {
+     "netS": {
+      "n": 461,
+      "G": 40,
+      "est": 4.065,
+      "lo": 3.977,
+      "hi": 4.152
+     },
+     "netM": {
+      "n": 461,
+      "G": 40,
+      "est": 4.008,
+      "lo": 3.915,
+      "hi": 4.1
+     },
+     "netP": {
+      "n": 460,
+      "G": 40,
+      "est": 3.81,
+      "lo": 3.725,
+      "hi": 3.896
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 461,
+      "G": 40,
+      "est": 0.824,
+      "lo": 0.814,
+      "hi": 0.835
+     },
+     "netM": {
+      "n": 461,
+      "G": 40,
+      "est": 0.813,
+      "lo": 0.8,
+      "hi": 0.825
+     },
+     "netP": {
+      "n": 460,
+      "G": 40,
+      "est": 0.774,
+      "lo": 0.763,
+      "hi": 0.785
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 600,
+    "valid": 257,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "257/257",
+    "check7_T_eq_D": "257/257",
+    "instrument_ok": true,
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 90,
+       "G": 39,
+       "est": 1.867,
+       "lo": 1.567,
+       "hi": 2.167
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 39,
+       "G": 26,
+       "est": 3.353,
+       "lo": 2.316,
+       "hi": 4.39
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 128,
+       "G": 40,
+       "est": 2.549,
+       "lo": 2.178,
+       "hi": 2.921
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 257,
+    "TE": {
+     "n": 257,
+     "G": 40,
+     "est": 2.432,
+     "lo": 2.141,
+     "hi": 2.723
+    },
+    "a_rec": {
+     "netS": {
+      "n": 257,
+      "G": 40,
+      "est": 1.55,
+      "lo": 1.348,
+      "hi": 1.752
+     },
+     "netM": {
+      "n": 257,
+      "G": 40,
+      "est": 1.477,
+      "lo": 1.286,
+      "hi": 1.667
+     },
+     "netP": {
+      "n": 257,
+      "G": 40,
+      "est": 1.12,
+      "lo": 0.966,
+      "hi": 1.274
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 257,
+      "G": 40,
+      "est": 0.637,
+      "lo": 0.597,
+      "hi": 0.677
+     },
+     "netM": {
+      "n": 257,
+      "G": 40,
+      "est": 0.607,
+      "lo": 0.568,
+      "hi": 0.648
+     },
+     "netP": {
+      "n": 257,
+      "G": 40,
+      "est": 0.461,
+      "lo": 0.413,
+      "hi": 0.508
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 202,
+     "G": 40,
+     "est": 2.691,
+     "lo": 2.447,
+     "hi": 2.934
+    },
+    "netM": {
+     "n": 202,
+     "G": 40,
+     "est": 2.702,
+     "lo": 2.46,
+     "hi": 2.943
+    },
+    "netP": {
+     "n": 201,
+     "G": 40,
+     "est": 2.894,
+     "lo": 2.683,
+     "hi": 3.104
+    }
+   },
+   "K_minus_N_items": 202,
+   "K_minus_N_dropped_decisions_differ": 37
+  },
+  "olmo-3-7b-think|know4": {
+   "model": "olmo-3-7b-think",
+   "kind": "know4",
+   "design": "b",
+   "runs": {
+    "K": "20261118-105945_d3t-k-know4-olmo-3-7b-think",
+    "chains": "20261118-051528_d3t-chains-know4-olmo-3-7b-think",
+    "N": "20261117-212352_d1t-know4-olmo-3-7b-instruct"
+   },
+   "check2_closure": {
+    "base": "269/269",
+    "source": "269/269",
+    "same": "269/269"
+   },
+   "K": {
+    "items": 269,
+    "valid": 244,
+    "invalid_reasons": {
+     "same_decides_otherwise": 18,
+     "no_flip": 10,
+     "segment_parse": 3
+    },
+    "check6_I_eq_R": "244/244",
+    "check7_T_eq_D": "244/244",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "269/269",
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 244,
+       "G": 49,
+       "est": 5.639,
+       "lo": 5.449,
+       "hi": 5.83
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 244,
+    "TE": {
+     "n": 244,
+     "G": 49,
+     "est": 5.639,
+     "lo": 5.449,
+     "hi": 5.83
+    },
+    "a_rec": {
+     "netS": {
+      "n": 244,
+      "G": 49,
+      "est": 3.859,
+      "lo": 3.748,
+      "hi": 3.971
+     },
+     "netM": {
+      "n": 244,
+      "G": 49,
+      "est": 3.928,
+      "lo": 3.805,
+      "hi": 4.047
+     },
+     "netP": {
+      "n": 244,
+      "G": 49,
+      "est": 3.664,
+      "lo": 3.511,
+      "hi": 3.817
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 244,
+      "G": 49,
+      "est": 0.684,
+      "lo": 0.665,
+      "hi": 0.704
+     },
+     "netM": {
+      "n": 244,
+      "G": 49,
+      "est": 0.696,
+      "lo": 0.676,
+      "hi": 0.717
+     },
+     "netP": {
+      "n": 244,
+      "G": 49,
+      "est": 0.65,
+      "lo": 0.617,
+      "hi": 0.683
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 269,
+    "valid": 208,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "208/208",
+    "check7_T_eq_D": "208/208",
+    "instrument_ok": true,
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 208,
+       "G": 49,
+       "est": 8.357,
+       "lo": 7.936,
+       "hi": 8.771
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 208,
+    "TE": {
+     "n": 208,
+     "G": 49,
+     "est": 8.357,
+     "lo": 7.936,
+     "hi": 8.771
+    },
+    "a_rec": {
+     "netS": {
+      "n": 208,
+      "G": 49,
+      "est": 6.634,
+      "lo": 6.319,
+      "hi": 6.949
+     },
+     "netM": {
+      "n": 208,
+      "G": 49,
+      "est": 6.123,
+      "lo": 5.78,
+      "hi": 6.466
+     },
+     "netP": {
+      "n": 208,
+      "G": 49,
+      "est": 3.575,
+      "lo": 3.417,
+      "hi": 3.733
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 208,
+      "G": 49,
+      "est": 0.794,
+      "lo": 0.766,
+      "hi": 0.822
+     },
+     "netM": {
+      "n": 208,
+      "G": 49,
+      "est": 0.733,
+      "lo": 0.699,
+      "hi": 0.767
+     },
+     "netP": {
+      "n": 208,
+      "G": 49,
+      "est": 0.428,
+      "lo": 0.404,
+      "hi": 0.452
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 188,
+     "G": 49,
+     "est": -2.942,
+     "lo": -3.252,
+     "hi": -2.633
+    },
+    "netM": {
+     "n": 188,
+     "G": 49,
+     "est": -2.358,
+     "lo": -2.716,
+     "hi": -1.999
+    },
+    "netP": {
+     "n": 188,
+     "G": 49,
+     "est": -0.019,
+     "lo": -0.253,
+     "hi": 0.216
+    }
+   },
+   "K_minus_N_items": 188,
+   "K_minus_N_dropped_decisions_differ": 14
+  },
+  "ministral-3-8b-reasoning-2512|rule3": {
+   "model": "ministral-3-8b-reasoning-2512",
+   "kind": "rule3",
+   "design": "b",
+   "runs": {
+    "K": "20261118-103249_d3t-k-rule3-ministral-3-8b-reasoning-2512",
+    "chains": "20261118-040411_d3t-chains-rule3-ministral-3-8b-reasoning-2512",
+    "N": "20261119-031424_d3t-n-rule3-ministral-3-8b-instruct-2512-bf16-text"
+   },
+   "check2_closure": {
+    "base": "600/600",
+    "source": "599/600",
+    "same": "600/600"
+   },
+   "K": {
+    "items": 600,
+    "valid": 480,
+    "invalid_reasons": {
+     "no_flip": 119,
+     "open_chain": 1
+    },
+    "check6_I_eq_R": "480/480",
+    "check7_T_eq_D": "480/480",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "599/599",
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 10.743,
+       "lo": 10.49,
+       "hi": 10.995
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 120,
+       "G": 40,
+       "est": 9.627,
+       "lo": 9.404,
+       "hi": 9.851
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 240,
+       "G": 40,
+       "est": 10.498,
+       "lo": 10.298,
+       "hi": 10.698
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 480,
+    "TE": {
+     "n": 480,
+     "G": 40,
+     "est": 10.342,
+     "lo": 10.198,
+     "hi": 10.485
+    },
+    "a_rec": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 4.267,
+      "lo": 4.108,
+      "hi": 4.426
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 4.283,
+      "lo": 4.123,
+      "hi": 4.442
+     },
+     "netP": {
+      "n": 473,
+      "G": 40,
+      "est": 3.482,
+      "lo": 3.332,
+      "hi": 3.633
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 480,
+      "G": 40,
+      "est": 0.413,
+      "lo": 0.399,
+      "hi": 0.426
+     },
+     "netM": {
+      "n": 480,
+      "G": 40,
+      "est": 0.414,
+      "lo": 0.4,
+      "hi": 0.428
+     },
+     "netP": {
+      "n": 473,
+      "G": 40,
+      "est": 0.336,
+      "lo": 0.323,
+      "hi": 0.35
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 600,
+    "valid": 454,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "454/454",
+    "check7_T_eq_D": "454/454",
+    "instrument_ok": true,
+    "gates": {
+     "high": {
+      "TE": {
+       "n": 116,
+       "G": 40,
+       "est": 7.976,
+       "lo": 7.391,
+       "hi": 8.561
+      },
+      "enters": true
+     },
+     "low": {
+      "TE": {
+       "n": 112,
+       "G": 40,
+       "est": 7.709,
+       "lo": 7.108,
+       "hi": 8.309
+      },
+      "enters": true
+     },
+     "mid": {
+      "TE": {
+       "n": 226,
+       "G": 40,
+       "est": 8.046,
+       "lo": 7.649,
+       "hi": 8.442
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 454,
+    "TE": {
+     "n": 454,
+     "G": 40,
+     "est": 7.945,
+     "lo": 7.606,
+     "hi": 8.283
+    },
+    "a_rec": {
+     "netS": {
+      "n": 454,
+      "G": 40,
+      "est": 6.473,
+      "lo": 6.116,
+      "hi": 6.83
+     },
+     "netM": {
+      "n": 454,
+      "G": 40,
+      "est": 5.384,
+      "lo": 4.972,
+      "hi": 5.796
+     },
+     "netP": {
+      "n": 454,
+      "G": 40,
+      "est": 4.993,
+      "lo": 4.727,
+      "hi": 5.26
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 454,
+      "G": 40,
+      "est": 0.815,
+      "lo": 0.792,
+      "hi": 0.837
+     },
+     "netM": {
+      "n": 454,
+      "G": 40,
+      "est": 0.678,
+      "lo": 0.635,
+      "hi": 0.72
+     },
+     "netP": {
+      "n": 454,
+      "G": 40,
+      "est": 0.629,
+      "lo": 0.611,
+      "hi": 0.646
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 451,
+     "G": 40,
+     "est": -2.193,
+     "lo": -2.522,
+     "hi": -1.863
+    },
+    "netM": {
+     "n": 451,
+     "G": 40,
+     "est": -1.09,
+     "lo": -1.482,
+     "hi": -0.698
+    },
+    "netP": {
+     "n": 444,
+     "G": 40,
+     "est": -1.494,
+     "lo": -1.77,
+     "hi": -1.218
+    }
+   },
+   "K_minus_N_items": 451,
+   "K_minus_N_dropped_decisions_differ": 2
+  },
+  "ministral-3-8b-reasoning-2512|know4": {
+   "model": "ministral-3-8b-reasoning-2512",
+   "kind": "know4",
+   "design": "b",
+   "runs": {
+    "K": "20261118-103455_d3t-k-know4-ministral-3-8b-reasoning-2512",
+    "chains": "20261118-043440_d3t-chains-know4-ministral-3-8b-reasoning-2512",
+    "N": "20261119-031544_d3t-n-know4-ministral-3-8b-instruct-2512-bf16-text"
+   },
+   "check2_closure": {
+    "base": "268/269",
+    "source": "269/269",
+    "same": "269/269"
+   },
+   "K": {
+    "items": 269,
+    "valid": 108,
+    "invalid_reasons": {
+     "no_flip": 5,
+     "same_decides_otherwise": 8,
+     "alignment": 153
+    },
+    "check6_I_eq_R": "108/108",
+    "check7_T_eq_D": "108/108",
+    "instrument_ok": true,
+    "check4_segments_reproduced": "116/116",
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 108,
+       "G": 44,
+       "est": 11.464,
+       "lo": 11.233,
+       "hi": 11.686
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 108,
+    "TE": {
+     "n": 108,
+     "G": 44,
+     "est": 11.464,
+     "lo": 11.233,
+     "hi": 11.686
+    },
+    "a_rec": {
+     "netS": {
+      "n": 108,
+      "G": 44,
+      "est": 2.059,
+      "lo": 1.897,
+      "hi": 2.222
+     },
+     "netM": {
+      "n": 108,
+      "G": 44,
+      "est": 1.975,
+      "lo": 1.783,
+      "hi": 2.166
+     },
+     "netP": {
+      "n": 108,
+      "G": 44,
+      "est": 1.178,
+      "lo": 1.031,
+      "hi": 1.325
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 108,
+      "G": 44,
+      "est": 0.18,
+      "lo": 0.166,
+      "hi": 0.193
+     },
+     "netM": {
+      "n": 108,
+      "G": 44,
+      "est": 0.172,
+      "lo": 0.156,
+      "hi": 0.188
+     },
+     "netP": {
+      "n": 108,
+      "G": 44,
+      "est": 0.103,
+      "lo": 0.09,
+      "hi": 0.115
+     }
+    },
+    "a_rec_holds": true
+   },
+   "N": {
+    "items": 269,
+    "valid": 113,
+    "invalid_reasons": {},
+    "check6_I_eq_R": "113/113",
+    "check7_T_eq_D": "113/113",
+    "instrument_ok": true,
+    "gates": {
+     "all": {
+      "TE": {
+       "n": 113,
+       "G": 45,
+       "est": 10.66,
+       "lo": 10.235,
+       "hi": 11.084
+      },
+      "enters": true
+     }
+    },
+    "entering_items": 113,
+    "TE": {
+     "n": 113,
+     "G": 45,
+     "est": 10.66,
+     "lo": 10.235,
+     "hi": 11.084
+    },
+    "a_rec": {
+     "netS": {
+      "n": 113,
+      "G": 45,
+      "est": 9.222,
+      "lo": 8.785,
+      "hi": 9.659
+     },
+     "netM": {
+      "n": 113,
+      "G": 45,
+      "est": 8.951,
+      "lo": 8.495,
+      "hi": 9.401
+     },
+     "netP": {
+      "n": 113,
+      "G": 45,
+      "est": 7.01,
+      "lo": 6.658,
+      "hi": 7.362
+     }
+    },
+    "a_rec_share_of_TE": {
+     "netS": {
+      "n": 113,
+      "G": 45,
+      "est": 0.865,
+      "lo": 0.829,
+      "hi": 0.901
+     },
+     "netM": {
+      "n": 113,
+      "G": 45,
+      "est": 0.84,
+      "lo": 0.8,
+      "hi": 0.88
+     },
+     "netP": {
+      "n": 113,
+      "G": 45,
+      "est": 0.658,
+      "lo": 0.628,
+      "hi": 0.687
+     }
+    },
+    "a_rec_holds": true
+   },
+   "K_minus_N": {
+    "netS": {
+     "n": 108,
+     "G": 44,
+     "est": -7.254,
+     "lo": -7.681,
+     "hi": -6.819
+    },
+    "netM": {
+     "n": 108,
+     "G": 44,
+     "est": -7.071,
+     "lo": -7.52,
+     "hi": -6.613
+    },
+    "netP": {
+     "n": 108,
+     "G": 44,
+     "est": -5.911,
+     "lo": -6.259,
+     "hi": -5.563
+    }
+   },
+   "K_minus_N_items": 108,
+   "K_minus_N_dropped_decisions_differ": 0
+  }
+ },
+ "statements": {
+  "a|rule3": {
+   "n": 3,
+   "holds": [
+    "qwen3.5-4b",
+    "qwen3.5-9b",
+    "qwen3.5-27b"
+   ],
+   "unmeasured": [],
+   "not_determined": []
+  },
+  "a|know4": {
+   "n": 3,
+   "holds": [
+    "qwen3.5-4b",
+    "qwen3.5-9b",
+    "qwen3.5-27b"
+   ],
+   "unmeasured": [],
+   "not_determined": []
+  },
+  "b|rule3": {
+   "n": 2,
+   "holds": [
+    "olmo-3-7b-think",
+    "ministral-3-8b-reasoning-2512"
+   ],
+   "unmeasured": [],
+   "not_determined": []
+  },
+  "b|know4": {
+   "n": 2,
+   "holds": [
+    "olmo-3-7b-think",
+    "ministral-3-8b-reasoning-2512"
+   ],
+   "unmeasured": [],
+   "not_determined": []
+  }
+ }
+}

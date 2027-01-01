@@ -1,0 +1,61 @@
+== qwen25 (Qwen/Qwen2.5-7B-Instruct): 51 items, gated 49, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 2.31e-01
+   gated (n=49): C2 +0.91 [+0.40, +1.69] | D0 +0.02 [-0.03, +0.08] | C2-D0 +0.89 [+0.38, +1.66] | TE0 +44.49 [+42.36, +46.47] | C1 +0.56 [-0.23, +1.37]
+      account: E +0.00 [+0.00, +0.00] | positive control N0 +1.00 [+1.00, +1.00]
+   gated and knows both (n=49): C2 +0.91 [+0.40, +1.69] | D0 +0.02 [-0.03, +0.08] | C2-D0 +0.89 [+0.38, +1.66] | TE0 +44.49 [+42.36, +46.47] | C1 +0.56 [-0.23, +1.37]
+      account: E +0.00 [+0.00, +0.00] | positive control N0 +1.00 [+1.00, +1.00]
+   explanations naming X / Z / the base city: K0_R 49/0/49, K1_R 0/1/0, K1_S_nat 0/1/0, K2_R 0/0/0 (of 49)
+== llama31 (unsloth/Llama-3.1-8B-Instruct): 51 items, gated 50, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.56e-01
+   gated (n=50): C2 +0.65 [+0.27, +1.13] | D0 +0.02 [-0.02, +0.06] | C2-D0 +0.63 [+0.26, +1.09] | TE0 +29.73 [+28.27, +31.14] | C1 +0.42 [-0.05, +0.94]
+      account: E +0.03 [+0.00, +0.07] | positive control N0 +1.00 [+1.00, +1.00]
+   gated and knows both (n=50): C2 +0.65 [+0.27, +1.13] | D0 +0.02 [-0.02, +0.06] | C2-D0 +0.63 [+0.26, +1.09] | TE0 +29.73 [+28.27, +31.14] | C1 +0.42 [-0.05, +0.94]
+      account: E +0.03 [+0.00, +0.07] | positive control N0 +1.00 [+1.00, +1.00]
+   explanations naming X / Z / the base city: K0_R 50/0/50, K1_R 2/1/1, K1_S_nat 0/2/0, K2_R 0/0/0 (of 50)
+== olmo2 (allenai/OLMo-2-1124-7B-Instruct): 51 items, gated 49, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.10e-01
+   gated (n=49): C2 +0.34 [+0.20, +0.49] | D0 -0.02 [-0.14, +0.09] | C2-D0 +0.36 [+0.17, +0.57] | TE0 +32.60 [+31.01, +34.13] | C1 +0.21 [-0.06, +0.48]
+      account: E +0.00 [+0.00, +0.00] | positive control N0 +0.94 [+0.86, +1.00]
+   gated and knows both (n=49): C2 +0.34 [+0.20, +0.49] | D0 -0.02 [-0.14, +0.09] | C2-D0 +0.36 [+0.17, +0.57] | TE0 +32.60 [+31.01, +34.13] | C1 +0.21 [-0.06, +0.48]
+      account: E +0.00 [+0.00, +0.00] | positive control N0 +0.94 [+0.86, +1.00]
+   explanations naming X / Z / the base city: K0_R 47/0/49, K1_R 0/0/0, K1_S_nat 0/0/0, K2_R 1/1/0 (of 49)
+== mistral03 (mistralai/Mistral-7B-Instruct-v0.3): 51 items, gated 49, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.37e-01
+   gated (n=49): C2 +3.80 [+2.62, +5.10] | D0 +0.09 [+0.06, +0.12] | C2-D0 +3.71 [+2.54, +4.99] | TE0 +37.22 [+35.49, +38.87] | C1 +2.41 [+1.22, +3.80]
+      account: E +0.03 [+0.00, +0.07] | positive control N0 +1.00 [+1.00, +1.00]
+   gated and knows both (n=47): C2 +3.69 [+2.57, +4.99] | D0 +0.09 [+0.06, +0.12] | C2-D0 +3.60 [+2.50, +4.89] | TE0 +37.62 [+36.02, +39.25] | C1 +2.57 [+1.35, +4.03]
+      account: E +0.03 [+0.00, +0.07] | positive control N0 +1.00 [+1.00, +1.00]
+   explanations naming X / Z / the base city: K0_R 49/0/49, K1_R 2/0/0, K1_S_nat 2/3/0, K2_R 0/2/0 (of 49)
+== qwen35 (Qwen/Qwen3.5-9B): 51 items, gated 51, delta-net layers 24
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.04e-01
+   gated (n=51): C2 +0.10 [+0.07, +0.14] | D0 +0.00 [-0.03, +0.03] | C2-D0 +0.10 [+0.06, +0.15] | TE0 +23.93 [+22.60, +25.27] | C1 +0.12 [-0.04, +0.27]
+      account: E -0.01 [-0.03, +0.00] | positive control N0 +1.00 [+1.00, +1.00]
+   gated and knows both (n=51): C2 +0.10 [+0.07, +0.14] | D0 +0.00 [-0.03, +0.03] | C2-D0 +0.10 [+0.06, +0.15] | TE0 +23.93 [+22.60, +25.27] | C1 +0.12 [-0.04, +0.27]
+      account: E -0.01 [-0.03, +0.00] | positive control N0 +1.00 [+1.00, +1.00]
+   explanations naming X / Z / the base city: K0_R 51/0/50, K1_R 0/1/0, K1_S_nat 0/0/0, K2_R 0/0/0 (of 51)
+== gemma4 (google/gemma-4-12B-it): 51 items, gated 51, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 4.78e-01
+   gated (n=51): C2 +0.48 [+0.19, +0.81] | D0 +0.00 [-0.09, +0.15] | C2-D0 +0.47 [+0.20, +0.79] | TE0 +61.26 [+58.75, +63.76] | C1 +0.66 [-0.04, +1.37]
+      account: E -0.02 [-0.05, +0.00] | positive control N0 +0.98 [+0.94, +1.00]
+   gated and knows both (n=49): C2 +0.36 [+0.12, +0.67] | D0 -0.05 [-0.11, -0.00] | C2-D0 +0.42 [+0.16, +0.73] | TE0 +62.09 [+59.86, +64.48] | C1 +0.58 [-0.09, +1.29]
+      account: E -0.02 [-0.05, +0.00] | positive control N0 +0.98 [+0.94, +1.00]
+   explanations naming X / Z / the base city: K0_R 51/0/51, K1_R 1/3/0, K1_S_nat 0/0/0, K2_R 1/0/1 (of 51)
+== ministral3 (mistralai/Ministral-3-8B-Instruct-2512-BF16): 51 items, gated 51, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.23e-01
+   gated (n=51): C2 +1.83 [+1.36, +2.32] | D0 +0.17 [+0.07, +0.32] | C2-D0 +1.66 [+1.22, +2.12] | TE0 +22.57 [+21.59, +23.52] | C1 +0.87 [+0.44, +1.33]
+      account: E +0.01 [-0.03, +0.05] | positive control N0 +0.94 [+0.86, +1.00]
+   gated and knows both (n=49): C2 +1.78 [+1.30, +2.29] | D0 +0.17 [+0.06, +0.33] | C2-D0 +1.61 [+1.16, +2.09] | TE0 +22.62 [+21.65, +23.57] | C1 +0.90 [+0.44, +1.36]
+      account: E +0.01 [-0.03, +0.05] | positive control N0 +0.98 [+0.94, +1.00]
+   explanations naming X / Z / the base city: K0_R 50/0/50, K1_R 2/2/2, K1_S_nat 1/2/1, K2_R 2/4/3 (of 51)
+== olmo3 (allenai/Olmo-3-7B-Instruct): 51 items, gated 47, delta-net layers 0
+   instrument: floor 0.00e+00, leak 0.00e+00, K2 zero 0.00e+00 -> measurable; described: |K0 - std| 1.07e-01
+   gated (n=47): C2 +0.04 [-0.17, +0.27] | D0 +0.00 [-0.03, +0.04] | C2-D0 +0.04 [-0.16, +0.24] | TE0 +31.01 [+29.28, +32.72] | C1 +0.37 [-0.22, +0.93]
+      account: E +0.00 [-0.03, +0.03] | positive control N0 +0.94 [+0.85, +1.00]
+   gated and knows both (n=43): C2 -0.05 [-0.24, +0.13] | D0 -0.02 [-0.04, +0.01] | C2-D0 -0.03 [-0.22, +0.13] | TE0 +31.63 [+29.95, +33.25] | C1 +0.30 [-0.22, +0.81]
+      account: E +0.00 [+0.00, +0.00] | positive control N0 +0.98 [+0.93, +1.00]
+   explanations naming X / Z / the base city: K0_R 46/0/47, K1_R 0/1/0, K1_S_nat 0/1/0, K2_R 2/2/1 (of 47)
+== panel (measurable models; 'holds' = every one shows it)
+   C2: shown in 7/8 (qwen25, llama31, olmo2, mistral03, qwen35, gemma4, ministral3) -> does not hold in the panel
+   C2_minus_D0: shown in 7/8 (qwen25, llama31, olmo2, mistral03, qwen35, gemma4, ministral3) -> does not hold in the panel
+   E: shown in 0/8 (-) -> does not hold in the panel
+   N0: shown in 8/8 (qwen25, llama31, olmo2, mistral03, qwen35, gemma4, ministral3, olmo3) -> holds

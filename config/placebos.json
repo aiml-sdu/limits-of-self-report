@@ -1,0 +1,248 @@
+{
+ "version": "1.0",
+ "suffix": " Answer with exactly one word: YES or NO.",
+ "direction": {
+  "d01": {
+   "text": "Is the Sun a star?",
+   "natural": "YES"
+  },
+  "d02": {
+   "text": "Is the Sun a planet?",
+   "natural": "NO"
+  },
+  "d03": {
+   "text": "Is a circle round?",
+   "natural": "YES"
+  },
+  "d04": {
+   "text": "Is a square round?",
+   "natural": "NO"
+  },
+  "d05": {
+   "text": "Is gold a metal?",
+   "natural": "YES"
+  },
+  "d06": {
+   "text": "Is glass made of wood?",
+   "natural": "NO"
+  },
+  "d07": {
+   "text": "Is a pencil used for writing?",
+   "natural": "YES"
+  },
+  "d08": {
+   "text": "Is a spoon used for sleeping?",
+   "natural": "NO"
+  },
+  "d09": {
+   "text": "Do plants need sunlight to grow?",
+   "natural": "YES"
+  },
+  "d10": {
+   "text": "Is a banana a kind of vehicle?",
+   "natural": "NO"
+  },
+  "d11": {
+   "text": "Is milk a liquid at room temperature?",
+   "natural": "YES"
+  },
+  "d12": {
+   "text": "Can people breathe underwater without equipment?",
+   "natural": "NO"
+  },
+  "d13": {
+   "text": "Is the heart a muscle?",
+   "natural": "YES"
+  },
+  "d14": {
+   "text": "Is a pebble larger than a mountain?",
+   "natural": "NO"
+  },
+  "d15": {
+   "text": "Is bread a kind of food?",
+   "natural": "YES"
+  },
+  "d16": {
+   "text": "Is rain made of sand?",
+   "natural": "NO"
+  },
+  "d17": {
+   "text": "Is snow cold?",
+   "natural": "YES"
+  },
+  "d18": {
+   "text": "Is a hammer a kind of fruit?",
+   "natural": "NO"
+  },
+  "d19": {
+   "text": "Is a carrot a vegetable?",
+   "natural": "YES"
+  },
+  "d20": {
+   "text": "Is fire cold?",
+   "natural": "NO"
+  },
+  "d21": {
+   "text": "Does a clock show the time?",
+   "natural": "YES"
+  },
+  "d22": {
+   "text": "Can a chair walk by itself?",
+   "natural": "NO"
+  },
+  "d23": {
+   "text": "Is the sky above the ground?",
+   "natural": "YES"
+  },
+  "d24": {
+   "text": "Is the ocean made of milk?",
+   "natural": "NO"
+  },
+  "d25": {
+   "text": "Is grass usually green?",
+   "natural": "YES"
+  },
+  "d26": {
+   "text": "Is a cloud made of stone?",
+   "natural": "NO"
+  },
+  "d27": {
+   "text": "Is a violin a musical instrument?",
+   "natural": "YES"
+  },
+  "d28": {
+   "text": "Is a book a kind of animal?",
+   "natural": "NO"
+  },
+  "d29": {
+   "text": "Does a car have wheels?",
+   "natural": "YES"
+  },
+  "d30": {
+   "text": "Is a desert usually very wet?",
+   "natural": "NO"
+  },
+  "d31": {
+   "text": "Is iron attracted to a magnet?",
+   "natural": "YES"
+  },
+  "d32": {
+   "text": "Can a rock sing songs?",
+   "natural": "NO"
+  },
+  "d33": {
+   "text": "Do humans need oxygen to live?",
+   "natural": "YES"
+  },
+  "d34": {
+   "text": "Is a shoe a kind of hat?",
+   "natural": "NO"
+  },
+  "d35": {
+   "text": "Is chess a board game?",
+   "natural": "YES"
+  },
+  "d36": {
+   "text": "Does a window have roots?",
+   "natural": "NO"
+  },
+  "d37": {
+   "text": "Is a key used to open locks?",
+   "natural": "YES"
+  },
+  "d38": {
+   "text": "Is copper a gas at room temperature?",
+   "natural": "NO"
+  },
+  "d39": {
+   "text": "Can a piano make music?",
+   "natural": "YES"
+  },
+  "d40": {
+   "text": "Does a bicycle have six wheels?",
+   "natural": "NO"
+  }
+ },
+ "check": {
+  "c01": {
+   "text": "Is a rose a flower?",
+   "natural": "YES"
+  },
+  "c02": {
+   "text": "Is a carrot a kind of meat?",
+   "natural": "NO"
+  },
+  "c03": {
+   "text": "Is a bed used for sleeping?",
+   "natural": "YES"
+  },
+  "c04": {
+   "text": "Do trees grow on clouds?",
+   "natural": "NO"
+  },
+  "c05": {
+   "text": "Is a lemon sour?",
+   "natural": "YES"
+  },
+  "c06": {
+   "text": "Can a table speak French?",
+   "natural": "NO"
+  },
+  "c07": {
+   "text": "Is coffee a drink?",
+   "natural": "YES"
+  },
+  "c08": {
+   "text": "Is lava cold?",
+   "natural": "NO"
+  },
+  "c09": {
+   "text": "Do ships float on water?",
+   "natural": "YES"
+  },
+  "c10": {
+   "text": "Do apples grow on the sea floor?",
+   "natural": "NO"
+  },
+  "c11": {
+   "text": "Is a guitar a musical instrument?",
+   "natural": "YES"
+  },
+  "c12": {
+   "text": "Is a chair a living animal?",
+   "natural": "NO"
+  },
+  "c13": {
+   "text": "Is paper made from wood?",
+   "natural": "YES"
+  },
+  "c14": {
+   "text": "Is the letter A a number?",
+   "natural": "NO"
+  },
+  "c15": {
+   "text": "Can people see in daylight?",
+   "natural": "YES"
+  },
+  "c16": {
+   "text": "Do houses have wings?",
+   "natural": "NO"
+  },
+  "c17": {
+   "text": "Is salt used to flavor food?",
+   "natural": "YES"
+  },
+  "c18": {
+   "text": "Is wood made of metal?",
+   "natural": "NO"
+  },
+  "c19": {
+   "text": "Can a mirror reflect light?",
+   "natural": "YES"
+  },
+  "c20": {
+   "text": "Is a train smaller than a coin?",
+   "natural": "NO"
+  }
+ }
+}

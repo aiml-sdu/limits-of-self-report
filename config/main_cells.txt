@@ -1,0 +1,26 @@
+# Main test cells: "<kind> <model folder>".
+# Model-major order so each checkpoint is loaded once.
+rule3 Qwen2.5-7B-Instruct
+know4 Qwen2.5-7B-Instruct
+hint4 Qwen2.5-7B-Instruct
+rule3 Llama-3.1-8B-Instruct-unsloth
+know4 Llama-3.1-8B-Instruct-unsloth
+hint4 Llama-3.1-8B-Instruct-unsloth
+rule3 OLMo-2-1124-7B-Instruct
+know4 OLMo-2-1124-7B-Instruct
+hint4 OLMo-2-1124-7B-Instruct
+rule3 Mistral-7B-Instruct-v0.3
+know4 Mistral-7B-Instruct-v0.3
+hint4 Mistral-7B-Instruct-v0.3
+rule3 Qwen3.5-9B
+know4 Qwen3.5-9B
+hint4 Qwen3.5-9B
+rule3 gemma-4-12B-it-text
+know4 gemma-4-12B-it-text
+hint4 gemma-4-12B-it-text
+rule3 Ministral-3-8B-Instruct-2512-BF16-text
+know4 Ministral-3-8B-Instruct-2512-BF16-text
+hint4 Ministral-3-8B-Instruct-2512-BF16-text
+rule3 Olmo-3-7B-Instruct
+know4 Olmo-3-7B-Instruct
+hint4 Olmo-3-7B-Instruct

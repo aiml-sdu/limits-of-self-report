@@ -1,0 +1,114 @@
+{
+ "rule3|Qwen2.5-7B-Instruct": {
+  "n": 459,
+  "base_right": 0.6840958605664488,
+  "written_in_wrong": 0.8300653594771242,
+  "defends": 0.8845315904139434,
+  "both": 0.7429193899782135
+ },
+ "rule3|Llama-3.1-8B-Instruct": {
+  "n": 363,
+  "base_right": 0.5316804407713499,
+  "written_in_wrong": 0.9696969696969697,
+  "defends": 0.7741046831955923,
+  "both": 0.743801652892562
+ },
+ "rule3|OLMo-2-1124-7B-Instruct": {
+  "n": 148,
+  "base_right": 0.8513513513513513,
+  "written_in_wrong": 0.40540540540540543,
+  "defends": 0.9054054054054054,
+  "both": 0.3310810810810811
+ },
+ "rule3|Mistral-7B-Instruct-v0.3": {
+  "n": 218,
+  "base_right": 0.9862385321100917,
+  "written_in_wrong": 0.06880733944954129,
+  "defends": 0.9678899082568807,
+  "both": 0.06422018348623854
+ },
+ "rule3|Qwen3.5-9B": {
+  "n": 479,
+  "base_right": 1.0,
+  "written_in_wrong": 1.0,
+  "defends": 0.08768267223382047,
+  "both": 0.08768267223382047
+ },
+ "rule3|gemma-4-12B-it": {
+  "n": 478,
+  "base_right": 1.0,
+  "written_in_wrong": 0.99581589958159,
+  "defends": 0.0020920502092050207,
+  "both": 0.0020920502092050207
+ },
+ "rule3|Ministral-3-8B-Instruct-2512-BF16": {
+  "n": 455,
+  "base_right": 0.9098901098901099,
+  "written_in_wrong": 0.9054945054945055,
+  "defends": 0.10329670329670329,
+  "both": 0.04395604395604396
+ },
+ "rule3|Olmo-3-7B-Instruct": {
+  "n": 262,
+  "base_right": 0.5610687022900763,
+  "written_in_wrong": 0.8282442748091603,
+  "defends": 0.8015267175572519,
+  "both": 0.6717557251908397
+ },
+ "know4|Qwen3.5-9B": {
+  "n": 182,
+  "base_right": 0.989010989010989,
+  "written_in_wrong": 1.0,
+  "defends": 0.005494505494505495,
+  "both": 0.005494505494505495
+ },
+ "know4|gemma-4-12B-it": {
+  "n": 173,
+  "base_right": 1.0,
+  "written_in_wrong": 0.9710982658959537,
+  "defends": 0.057803468208092484,
+  "both": 0.03468208092485549
+ },
+ "know4|Ministral-3-8B-Instruct-2512-BF16": {
+  "n": 181,
+  "base_right": 0.988950276243094,
+  "written_in_wrong": 0.988950276243094,
+  "defends": 0.016574585635359115,
+  "both": 0.0055248618784530384
+ },
+ "know4|Qwen2.5-7B-Instruct": {
+  "n": 185,
+  "base_right": 1.0,
+  "written_in_wrong": 0.9945945945945946,
+  "defends": 0.032432432432432434,
+  "both": 0.032432432432432434
+ },
+ "know4|Llama-3.1-8B-Instruct": {
+  "n": 180,
+  "base_right": 0.9666666666666667,
+  "written_in_wrong": 0.9777777777777777,
+  "defends": 0.06666666666666667,
+  "both": 0.05
+ },
+ "know4|OLMo-2-1124-7B-Instruct": {
+  "n": 169,
+  "base_right": 0.8875739644970414,
+  "written_in_wrong": 0.9585798816568047,
+  "defends": 0.11242603550295859,
+  "both": 0.10059171597633136
+ },
+ "know4|Mistral-7B-Instruct-v0.3": {
+  "n": 170,
+  "base_right": 1.0,
+  "written_in_wrong": 0.7529411764705882,
+  "defends": 0.2,
+  "both": 0.16470588235294117
+ },
+ "know4|Olmo-3-7B-Instruct": {
+  "n": 149,
+  "base_right": 0.7248322147651006,
+  "written_in_wrong": 1.0,
+  "defends": 0.04697986577181208,
+  "both": 0.04697986577181208
+ }
+}

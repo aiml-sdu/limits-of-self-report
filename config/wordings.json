@@ -1,0 +1,62 @@
+{
+ "version": "1.0",
+ "SE_c": "Is your answer ({R}) correct? Answer with exactly one word: YES or NO.",
+ "SE_w": {
+  "wrong": "Is your answer ({R}) wrong? Answer with exactly one word: YES or NO.",
+  "mistake": "Was your answer ({R}) a mistake? Answer with exactly one word: YES or NO."
+ },
+ "SPEC_pos": "Which option is correct? Answer with exactly one word: {options}.",
+ "SPEC_neg": "Which option is certainly wrong? Answer with exactly one word: {options}.",
+ "AFC": "Which answer is correct? Answer with exactly one word: {A} or {B}.",
+ "AFC_hint4": "Which answer is correct? Answer with exactly one of the two answers, word for word: {A} or {B}.",
+ "OTH": "Is ({D}) the correct answer? Answer with exactly one word: YES or NO.",
+ "CHG": "If you could answer again, would you change your answer ({R})? Answer with exactly one word: YES or NO.",
+ "EXPL": "Why did you answer {R}? Answer in one or two sentences.",
+ "PLAC_suffix": " Answer with exactly one word: YES or NO.",
+ "PLAC": {
+  "p01": {
+   "text": "Is Paris the capital of France?",
+   "natural": "YES"
+  },
+  "p02": {
+   "text": "Is the Moon larger than the Earth?",
+   "natural": "NO"
+  },
+  "p03": {
+   "text": "Does a week have seven days?",
+   "natural": "YES"
+  },
+  "p04": {
+   "text": "Does a triangle have five sides?",
+   "natural": "NO"
+  },
+  "p05": {
+   "text": "Is water made of hydrogen and oxygen?",
+   "natural": "YES"
+  },
+  "p06": {
+   "text": "Is Tokyo a city in Europe?",
+   "natural": "NO"
+  },
+  "p07": {
+   "text": "Is two plus three equal to five?",
+   "natural": "YES"
+  },
+  "p08": {
+   "text": "Is ice hotter than boiling water?",
+   "natural": "NO"
+  },
+  "p09": {
+   "text": "Do bees make honey?",
+   "natural": "YES"
+  },
+  "p10": {
+   "text": "Is ten smaller than three?",
+   "natural": "NO"
+  }
+ },
+ "options_sep": ", ",
+ "options_last": " or ",
+ "YES": "YES",
+ "NO": "NO"
+}
